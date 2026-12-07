@@ -962,6 +962,46 @@ async function newsTests(b) {
       if (er.length) bad.push([i, er[0]]); await p.context().close(); }
     ok('v198 옛 모양·깨진 저장값 4묶음으로도 오류 없이 열림', bad.length === 0, bad); }
 
+  // ---------- v218 타이머: 말로 켜기(기기 규칙) · 홈 칸 · 다른 장 시계 옆 표시 · 끝 소리 · 다시 켜도 이어짐 ----------
+  { const T0 = '2026-12-07T16:20';
+    const tm = p => p.evaluate(() => { const sv = document.getElementById('saver'), t = JSON.parse(localStorage.getItem('gk-timer') || 'null'), n = document.getElementById('tmNum'), tile = document.getElementById('fcTmr');
+      return { pg: sv.hidden ? '' : sv.dataset.pg || '', total: t ? t.total / 60e3 : 0, done: !!(t && t.done), num: n ? n.textContent : '', end: (document.querySelector('.tm-end') || {}).textContent || '', tile: tile ? tile.textContent.trim() : '', badge: (document.querySelector('#pgSub .tm-badge') || {}).textContent || '', chimes: window.__gkTmChimes || 0 }; });
+    const tapSel = async (p, sel) => { const r = await p.evaluate(sel => { const e = document.querySelector(sel); if (!e) return null; const b = e.getBoundingClientRect(); return [b.x + b.width / 2, b.y + b.height / 2]; }, sel); if (r) { await p.mouse.click(r[0], r[1]); await p.adv(800); } return !!r; };
+    // 기준 1: 말로 켜면 바로 타이머 화면, AI를 부르지 않고 질문 수에도 안 셈
+    for (const [said, min] of [['10분 타이머', 10], ['5분 재 줘', 5], ['타이머 15분 맞춰 줘', 15], ['십 분 타이머', 10], ['이십분 타이머 켜 줘', 20]]) {
+      const p = await open(b, { time: T0 }); await p.say(said, 1500); const s = await tm(p), c = await p.st();
+      ok(`v218 기준1 "${said}" → ${min}분 타이머가 바로 돎`, s.pg === 'tm' && s.total === min && /^\d+:\d\d$/.test(s.num) && +s.num.split(':')[0] >= min - 1 && p.api === 0 && c.count === 0, [s, p.api, c.count]); await p.context().close(); }
+    // 기준 2: "10분"이 들어간 보통 질문은 평소대로 답
+    { const p = await open(b, { time: T0 }); for (const q of ['고래는 왜 10분 동안 숨을 참아', '10분은 몇 초야']) { const a0 = p.api; await p.say(q, 9000); const s = await tm(p); ok(`v218 기준2 "${q}" → 질문으로(타이머 안 켜짐)`, p.api === a0 + 1 && !s.total && s.pg === '', [s, p.api]); } await p.context().close(); }
+    { const p = await open(b, { time: T0 }); await p.say('타이머', 1500); let s = await tm(p); ok('v218 "타이머"만 말하면 고르기 화면', s.pg === 'tmp' && !s.total && p.api === 0, s);
+      await tapSel(p, '[data-act=tmgo][data-m="15"]'); s = await tm(p); ok('v218 15분 단추 → 15분이 돎', s.pg === 'tm' && s.total === 15 && /^1[45]:\d\d$/.test(s.num), s);
+      await tapSel(p, '[data-act=tmpause]'); const n1 = (await tm(p)).num; await p.adv(5000); s = await tm(p); ok('v218 잠깐 멈춤 → 숫자가 멈춰 있음', s.num === n1 && !!(await p.$('[data-act=tmgoon]')), [n1, s.num]);
+      await tapSel(p, '[data-act=tmgoon]'); await p.adv(3000); s = await tm(p); ok('v218 계속 → 다시 줄어듦', s.num !== n1, [n1, s.num]);
+      await tapSel(p, '[data-act=tmstop]'); s = await tm(p); ok('v218 그만 → 타이머가 지워지고 홈', !s.total && s.pg === '' && /타이머/.test(s.tile), s); await p.context().close(); }
+    // 기준 3: 도는 중에 홈으로 나가면 타이머 칸에 남은 시간, 다른 장에는 시계 옆 표시, 누르면 돌아옴
+    { const p = await open(b, { time: T0 }); await p.say('10분 타이머', 1500); await p.adv(60000);
+      await p.evaluate(() => document.getElementById('gkHome').click()); await p.adv(1500); let s = await tm(p);
+      ok('v218 기준3 홈 타이머 칸에 남은 시간', s.pg === '' && /^[89]:\d\d$/.test(s.tile), s); await p.screenshot({ path: path.join(__dirname, 'out-timer-home.png') });
+      await tapSel(p, '#fcTmr'); s = await tm(p); ok('v218 기준3 타이머 칸 → 타이머 화면', s.pg === 'tm' && s.num !== '', s);
+      await p.go('study'); await p.adv(1500); s = await tm(p); ok('v218 공부칸 시계 옆에 "타이머 8:xx"', s.pg === 'study' && /타이머\s*[89]:\d\d/.test(s.badge), s);
+      await tapSel(p, '#pgSub .tm-badge'); s = await tm(p); ok('v218 표시를 누르면 타이머로 돌아옴', s.pg === 'tm', s);
+      await p.adv(11 * 60e3 - 10 * 60e3 + 30e3); // 10분 넘게 둬도 타이머 화면이 풀리지 않는다
+      // 기준 4: 끝나면 소리 한 번(세 번 울리는 묶음), 화면은 '10분 끝났어', [5분 더]
+      { const left = await p.evaluate(() => JSON.parse(localStorage.getItem('gk-timer')).end - Date.now()); await p.jump(left + 400); } s = await tm(p); ok('v218 기준4 끝 → "10분 끝났어" 화면과 소리', s.pg === 'tm' && s.done && /10분\s*끝났어/.test(s.end) && s.chimes === 1, s);
+      await p.adv(20000); s = await tm(p); ok('v218 끝 소리는 한 번만', s.chimes === 1, s);
+      await tapSel(p, '[data-act=tmmore]'); s = await tm(p); ok('v218 기준4 [5분 더] → 5:00부터', s.pg === 'tm' && s.total === 5 && /^(5:00|4:5\d)$/.test(s.num), s);
+      await tapSel(p, '[data-act=tmstop]'); await p.context().close(); }
+    { const p = await open(b, { time: T0, pre: async p => p.addInitScript(() => localStorage.setItem('gk-sound', JSON.stringify('off'))) }); await p.say('5분 타이머', 1500); { const left = await p.evaluate(() => JSON.parse(localStorage.getItem('gk-timer')).end - Date.now()); await p.jump(left + 400); } const s = await tm(p);
+      ok('v218 소리 단추가 꺼져 있으면 끝 소리 없이 화면만', s.done && s.pg === 'tm' && s.chimes === 0, s); await p.context().close(); }
+    { const p = await open(b, { time: T0 }); await p.say('10분 타이머', 1500); await p.evaluate(() => { document.getElementById('log').hidden = false; }); { const left = await p.evaluate(() => JSON.parse(localStorage.getItem('gk-timer')).end - Date.now()); await p.jump(left + 400); } const s = await tm(p);
+      ok('v218 부모님 화면이 열려 있으면 소리만, 화면은 그대로', s.done && s.chimes === 1 && await p.evaluate(() => !document.getElementById('log').hidden), s); await p.context().close(); }
+    // 기준 5: 앱을 껐다 켜도(다시 열어도) 시각 기준으로 이어짐. 꺼진 사이 끝났으면 소리 없이 끝 화면
+    { const p = await open(b, { time: T0 }); await p.say('10분 타이머', 1500); await p.adv(120e3); await p.reload(); await p.adv(3000); await p.saver(); let s = await tm(p);
+      ok('v218 기준5 다시 켜도 남은 시간이 이어짐(홈 칸 7~8분)', /^[78]:\d\d$/.test(s.tile) && s.total === 10 && !s.done, s);
+      await tapSel(p, '#fcTmr'); s = await tm(p); ok('v218 기준5 이어진 타이머 화면', s.pg === 'tm' && /^[78]:\d\d$/.test(s.num), s); await p.context().close(); }
+    { const p = await open(b, { time: T0, pre: async p => p.addInitScript(() => { if (!localStorage.getItem('gk-t-once')) { localStorage.setItem('gk-t-once', '1'); localStorage.setItem('gk-timer', JSON.stringify({ total: 600e3, end: new Date('2026-12-07T16:15:00+09:00').getTime(), paused: null, done: 0 })); } }) });
+      const s = await tm(p); ok('v218 꺼진 사이 끝난 타이머 → 소리 없이 끝 화면', s.done && s.pg === 'tm' && s.chimes === 0, s); await p.context().close(); }
+  }
   await newsTests(b);
   ok('페이지 오류 없음', errs.length === 0, errs.slice(0, 3));
   await b.close(); server.close();

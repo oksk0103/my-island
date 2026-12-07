@@ -1365,6 +1365,7 @@ body{ word-break: keep-all; overflow-wrap: break-word; }
       <section class="pg-s pg-wx" id="pgWx"></section>
       <section class="pg-s pg-todo" id="pgTodo"></section>
       <section class="pg-s pg-study" id="pgStudy"></section>
+      <section class="pg-s pg-tm" id="pgTm"></section>
     </div>
     <div class="sv-face" id="svFace"><div class="fc-grid" id="fcGrid">
       <section class="fc-t fc-clock" data-tile="cal"><div class="cl-l"><div class="fc-date" id="fcDate"></div><div class="fc-tip" id="fcTip"></div></div><div class="fc-time" id="fcTime"></div><div class="fc-tm" id="fcTm"></div></section>
@@ -1375,6 +1376,7 @@ body{ word-break: keep-all; overflow-wrap: break-word; }
       <section class="fc-t fc-app" data-tile="sky"><svg viewBox="0 0 24 24"><path class="f" d="M14.800 15.200A7 7 0 0 1 8.600 4.300a8.300 8.300 0 1 0 11.100 11.100 7 7 0 0 1-4.900-.2z"/><path class="f" d="M17.300 2.800l.9 2.300 2.300.9-2.300.9-.9 2.300-.9-2.300-2.300-.9 2.300-.9z"/></svg><div class="fc-lab">밤하늘</div><div class="fc-sub" id="fcSkyS"></div></section>
       <section class="fc-t fc-app" data-tile="ask"><div class="mic"><svg class="ds-ic" viewBox="0 0 28 28" aria-hidden="true"><rect x="10.2" y="3.2" width="7.6" height="12" rx="3.8"/><path d="M7 12.6a7 7 0 0 0 14 0"/><circle class="ds-dot" cx="14" cy="23.6" r="1.9"/></svg></div><div class="tx2"><div class="fc-lab">궁금한 걸 물어 봐</div><div class="fc-sub">눌러서 말해</div></div></section>
       <section class="fc-t fc-app" data-tile="study"><svg class="ds-ic" viewBox="0 0 28 28" aria-hidden="true"><path d="M14 8.4C11.6 6.6 8.5 5.8 4.6 6v14.2c3.9-.2 7 .6 9.4 2.4 2.4-1.8 5.5-2.6 9.4-2.4V6c-3.9-.2-7 .6-9.4 2.4z"/><path d="M14 8.4v14.2"/></svg><div class="fc-lab" id="fcStudyL">공부칸</div><div class="fc-sub">모은 말 다시 보기</div></section>
+      <section class="fc-t fc-app fc-tmr" data-tile="tmr" id="fcTmr"></section>
       <section class="fc-t fc-app" data-tile="word"><div class="big ko" id="fcWordN"></div><div class="fc-lab">오늘의 낱말</div><div class="fc-sub" id="fcWordS"></div></section>
       <section class="fc-t fc-app" data-tile="cal"><div class="big" id="fcCalN"></div><div class="fc-lab">달력</div><div class="fc-sub" id="fcCalS"></div></section>
     </div><div class="fc-msg" id="fcMsg" hidden></div></div>
@@ -1410,13 +1412,13 @@ body{ word-break: keep-all; overflow-wrap: break-word; }
       <div class="note" id="pinNote"></div>
     </form>
   </div>
-  <footer class="foot"><div class="inner"><i></i> 모르는 낱말은 눌러 보기 <b>·</b> 답은 소리로도 들려줘 <b>·</b> <span style="opacity:.6">v217</span></div></footer>
+  <footer class="foot"><div class="inner"><i></i> 모르는 낱말은 눌러 보기 <b>·</b> 답은 소리로도 들려줘 <b>·</b> <span style="opacity:.6">v218</span></div></footer>
 </div>
 
 <section class="log" id="log" hidden>
   <div class="log-in">
     <div class="log-head">
-      <h2>부모님 화면 <small style="font-size:.6em;opacity:.55;font-weight:400">v217</small></h2>
+      <h2>부모님 화면 <small style="font-size:.6em;opacity:.55;font-weight:400">v218</small></h2>
       <div class="row"><button class="chip" id="fsBtn" type="button">전체 화면으로</button><button class="chip" id="logClose" type="button">닫기</button></div>
     </div>
     <div class="card" id="installCard">
@@ -2340,7 +2342,7 @@ ${items.join('\n')}` }], { maxTokens: 2500 });
   }
   function svPage(dir) {
     const pg = svPages(); if (pg.length < 2) return;
-    if (['front', 'sky', 'wx', 'study', 'todo'].includes(saverEl.dataset.pg)) return; // 들어가는 화면에서는 넘기지 않는다 (홈 단추로 나감)
+    if (['front', 'sky', 'wx', 'study', 'todo', 'tm', 'tmp'].includes(saverEl.dataset.pg)) return; // 들어가는 화면에서는 넘기지 않는다 (홈 단추로 나감)
     const cur = svCur(); let i = pg.indexOf(cur); if (i < 0) i = pg.findIndex(x => x !== 'front' && x !== 'sky');
     const nx = pg[(i + dir + pg.length) % pg.length];
     window.__gkForce = { s: nx, at: Date.now() }; window.__gkSaverAt = Date.now();
@@ -2395,6 +2397,8 @@ ${items.join('\n')}` }], { maxTokens: 2500 });
   function svAct(d) {
     { const ng = d.el && d.el.closest && d.el.closest('[data-ns]'); if (ng && saverEl.classList.contains('nsky')) { svTaps = []; diag('saver', '밤하늘 → 홈'); // v193·v195: 밤하늘 왼쪽 위 루아 동그라미 = 홈(10분 뒤 다시 밤하늘)
         window.__gkForce = { s: 'face', at: Date.now() }; window.__gkSaverAt = Date.now(); renderSaver(); return; } }
+    { const tb = saverEl.classList.contains('pgx') && document.querySelector('#pgSub .tm-badge'), r = tb && tb.getBoundingClientRect(); if (r && r.width && d.x >= r.left - 8 && d.x <= r.right + 8 && d.y >= r.top - 12 && d.y <= r.bottom + 12) d.el = tb; } // 장 본문이 머리줄 위를 덮고 있어서 자리로 찾는다
+    if (d.el && d.el.closest && d.el.closest('[data-tmb]')) { svTaps = []; tmOpen(); diag('saver', '타이머 표시 → 타이머'); return; } // v218: 다른 장의 시계 옆 '타이머 7:42'
     if (d.el && d.el.closest && d.el.closest('#pgSub, .ds-clock')) { svTaps = []; if (saverEl.classList.contains('rnp')) { delete window.__gkForce; window.__gkSaverAt = Date.now(); renderSaver(); } else goHome(); diag('saver', '시계 → 홈'); return; } // v186: 어느 화면이든 오른쪽 위 시계를 누르면 홈
     diag('saver', '톡: ' + (d.cv ? '탭 ' + d.cv : d.tile || d.np || (d.todo ? '할 일' : '빈 곳')) + ' · 폭 ' + innerWidth + ' · ' + (news ? '신문 ' + news.date + (newsFresh() ? '' : ' (지난 신문)') : '신문 없음')); // v129: 전화에서 신문이 안 열리는 원인 찾기
     if (d.todo) { todoToggle(d.todo); return; }
@@ -2406,6 +2410,7 @@ ${items.join('\n')}` }], { maxTokens: 2500 });
     if (d.cv) { const ft = $('fcFeat'), cur = ft.classList.contains('pair') ? 'pair' : ft.classList.contains('moon') ? 'moon' : ft.classList.contains('sci') ? 'sci' : ['news', 'word', 'piece'].find(c => ft.classList.contains(c));
       if (d.cv !== cur) { svTaps = []; coverPick(d.cv); renderSaver(); return; }
       d.tile = ft.dataset.tile; d.cv = ''; diag('saver', '켜진 탭을 한 번 더 → 그 장 열기'); } // v126: 이미 켜진 탭(예: '신문')을 누르면 그 장의 내용으로 간다
+    if (d.tile === 'tmr') { svTaps = []; tmOpen(); diag('saver', '타이머 칸 → 타이머'); return; } // v218
     if (d.tile === 'study' || d.tile === 'studyw') { svTaps = []; // v138: 공부칸 앱을 크게 연다(예전 '공부 모드' 켜고 끄기는 없앰). 표지의 '오늘의 낱말'에서 오면 그 낱말을 펴서
       if (d.tile === 'studyw') { const W = faceWord(); if (W) wordNews(W); } else { const top = wordLoad().items[0]; stSel = top ? top.k : ''; }
       stView = 'hero'; stPage = 0; window.__gkForce = { s: 'study', at: Date.now() }; window.__gkSaverAt = Date.now(); delete window.__gkCover; renderSaver(); diag('saver', '공부칸 열림'); return; }
@@ -2522,7 +2527,7 @@ ${items.join('\n')}` }], { maxTokens: 2500 });
   }
   function bodyHtml(t) { return escN(t).replace(/《([^》]+)》/g, '<mark>$1</mark>'); }
   function renderFront() {
-    const fz = window.__gkForce && Date.now() - window.__gkForce.at < (window.__gkForce.s === 'cal' ? 180e3 : 10 * 60e3) ? window.__gkForce.s : ''; // 달력은 90초 // 부모님 화면의 미리 보기 (10분 뒤 저절로 풀림)
+    const fz = window.__gkForce && (Date.now() - window.__gkForce.at < (window.__gkForce.s === 'cal' ? 180e3 : 10 * 60e3) || (window.__gkForce.s === 'tm' && tmLoad())) ? window.__gkForce.s : ''; // v218: 타이머가 도는 동안은 타이머 화면이 풀리지 않는다 // 달력은 90초 // 부모님 화면의 미리 보기 (10분 뒤 저절로 풀림)
     const el = $('svPaper'), on = !!(news && newsFresh()) && fz !== 'plain';
     const read = fz === 'hero' ? false : fz === 'done' ? true : newsRead();
     const hr = new Date().getHours(), night = fz ? fz === 'night' : (window.__gkNight ?? ((nightScreen() && nightHours()) || restDarkNow()));
@@ -2536,6 +2541,7 @@ ${items.join('\n')}` }], { maxTokens: 2500 });
     saverEl.classList.remove('rnp'); $('rnFront').hidden = true;
     if (wide && fz === 'todo') { el.hidden = true; ['has-paper', 'night', 'paper-hero', 'paper-done', 'plain', 'face', 'sky', 'cal'].forEach(c => saverEl.classList.remove(c)); pgPre('todo'); renderTodoPg(); return true; } // v135: 할 일 화면(달력처럼 따로)
     if (wide && fz === 'study') { el.hidden = true; ['has-paper', 'night', 'paper-hero', 'paper-done', 'plain', 'face', 'sky', 'cal'].forEach(c => saverEl.classList.remove(c)); pgPre('study'); renderStudyPg(); return true; } // v138: 공부칸(모은 말)
+    if (wide && fz === 'tm') { el.hidden = true; ['has-paper', 'night', 'paper-hero', 'paper-done', 'plain', 'face', 'sky', 'cal'].forEach(c => saverEl.classList.remove(c)); pgPre(tmLoad() ? 'tm' : 'tmp'); renderTimerPg(); return true; } // v218: 타이머(고르기 tmp · 도는 중·끝 tm)
     if (wide && fz === 'wx') { el.hidden = true; ['has-paper', 'night', 'paper-hero', 'paper-done', 'plain', 'face', 'sky', 'cal'].forEach(c => saverEl.classList.remove(c)); pgPre('wx'); renderWx(); return true; } // 날씨 화면
     { const ns = wide && !night && !cal ? (fz ? (fz === 'nsky' ? 'eve' : '') : nskyPhase()) : ''; saverEl.classList.toggle('nsky', !!ns); $('svNsky').hidden = !ns; if (!ns) saverEl.classList.remove('quiet');
       if (ns) { el.hidden = true; ['has-paper', 'night', 'paper-hero', 'paper-done', 'plain', 'face', 'sky', 'cal'].forEach(c => saverEl.classList.remove(c)); pgPre(''); renderNsky(ns); return true; } }
@@ -2993,7 +2999,7 @@ ${items.join('\n')}` }], { maxTokens: 2500 });
     document.body.dataset.scr = sv ? (saverEl.classList.contains('pgx') ? saverEl.dataset.pg : saverEl.classList.contains('rnp') ? 'front' : saverEl.classList.contains('sky') ? 'sky' : saverEl.classList.contains('nsky') ? 'nsky' : 'face') : app.dataset.paper ? 'paper' : 'ask'; // 조작부 재질이 화면을 따라가게
     { const h = new Date().getHours(), nt = h >= 22 || h < 6, sc = document.body.dataset.scr; // v136: 부품 재질은 테마 하나로 정한다(토큰은 body 에서만)
       $('askName').hidden = sc !== 'ask'; tbClock();
-      document.body.dataset.theme = sc === 'sky' || sc === 'nsky' ? 'night' : (sc === 'face' || sc === 'wx') ? (nt ? 'night' : h >= 18 ? 'dusk' : 'sky') : (sc === 'front' || sc === 'paper') ? 'paper' : nt ? 'night' : 'paper'; }
+      document.body.dataset.theme = sc === 'sky' || sc === 'nsky' ? 'night' : (sc === 'face' || sc === 'wx' || sc === 'tm') ? (nt ? 'night' : h >= 18 ? 'dusk' : 'sky') : (sc === 'front' || sc === 'paper') ? 'paper' : nt ? 'night' : 'paper'; }
   }
   function goHome() {
     if (!pinEl.hidden || !logEl.hidden) return;
@@ -3020,7 +3026,7 @@ ${items.join('\n')}` }], { maxTokens: 2500 });
     homeSync();
   }
   const MIC = '<svg class="ds-ic" viewBox="0 0 28 28" aria-hidden="true"><rect x="10.2" y="3.2" width="7.6" height="12" rx="3.8"/><path d="M7 12.6a7 7 0 0 0 14 0"/><circle class="ds-dot" cx="14" cy="23.6" r="1.9"/></svg>'; // v136: 마이크 = 캡슐 + 받침 + 주황 점(말해도 돼)
-  const zClock = () => { const d = new Date(); return `<small>${ampm(d.getHours())}</small>${d.getHours() % 12 || 12}:${pad(d.getMinutes())}`; };
+  const zClock = () => { const d = new Date(); return tmBadge() + `<small>${ampm(d.getHours())}</small>${d.getHours() % 12 || 12}:${pad(d.getMinutes())}`; };
   // v171: 공휴일(관공서 공휴일 규정 · 우주항공청 월력요항 2026·2027). 달력이 닿는 범위(2026-10 ~ 2027-12)만. 해마다 새 월력요항이 나오면 여기 덧붙인다
   const HOLI = { '2026-10-03': '개천절', '2026-10-05': '대체공휴일', '2026-10-09': '한글날', '2026-12-25': '성탄절',
     '2027-01-01': '새해 첫날', '2027-02-06': '설날 연휴', '2027-02-07': '설날', '2027-02-08': '설날 연휴', '2027-02-09': '대체공휴일', '2027-03-01': '삼일절', '2027-05-01': '노동절', '2027-05-03': '대체공휴일', '2027-05-05': '어린이날', '2027-05-13': '부처님오신날',
@@ -3281,6 +3287,85 @@ ${items.join('\n')}` }], { maxTokens: 2500 });
   }
   if (document.fonts && document.fonts.load) document.fonts.load('300 100px Pretendard').then(() => { bigKey = ''; if (saverEl.dataset.pg === 'cal') bigFit(); });
   addEventListener('resize', () => { bigKey = ''; if (!saverEl.hidden && saverEl.dataset.pg === 'cal') bigFit(); });
+
+  // ---------- v218: 타이머 — 숙제 시간을 스스로 건다 ----------
+  // 끝나는 시각을 저장해서 계산한다(앱을 껐다 켜도 이어짐). 말로 켜는 것은 기기 규칙이라 AI를 부르지 않고 질문 수에도 세지 않는다.
+  const TM_KEY = 'gk-timer';
+  function tmLoad() { try { const t = JSON.parse(localStorage.getItem(TM_KEY) || 'null'); return t && typeof t === 'object' && t.total > 0 && t.end > 0 ? t : null; } catch (e) { return null; } }
+  function tmSave(t) { try { if (t) localStorage.setItem(TM_KEY, JSON.stringify(t)); else localStorage.removeItem(TM_KEY); } catch (e) {} }
+  function tmLeft(t) { return !t ? 0 : t.done ? 0 : t.paused != null ? t.paused : Math.max(0, t.end - Date.now()); }
+  function tmFmt(ms) { const s = Math.ceil(ms / 1000); return Math.floor(s / 60) + ':' + pad(s % 60); }
+  function tmNum(s) { if (/^\d+$/.test(s)) return +s; const D = { 일: 1, 이: 2, 삼: 3, 사: 4, 오: 5, 육: 6, 칠: 7, 팔: 8, 구: 9 }, i = s.indexOf('십');
+    if (i < 0) return s.length === 1 ? D[s] || 0 : 0; const a = s.slice(0, i), b = s.slice(i + 1); if (a.length > 1 || b.length > 1) return 0; return (a ? D[a] || 0 : 1) * 10 + (b ? D[b] || 0 : 0); }
+  function tmSaid(t) { // t: 띄어쓰기·문장부호를 뺀 말
+    let m = t.match(/^(?:타이머)?([0-9]{1,2}|[일이삼사오육칠팔구십]{1,3})분(?:만)?(타이머)?(?:좀)?(맞춰줘|맞춰|켜줘|해줘|재줘|재줄래|재봐|세줘|시작|시작해|시작해줘)?$/);
+    if (m && (/^타이머/.test(t) || m[2] || m[3])) { const n = tmNum(m[1]); if (n >= 1 && n <= 60) { tmStart(n, true); return true; } }
+    if (/^타이머(좀)?(켜줘|열어줘|보여줘|맞춰줘|해줘|틀어줘)?$/.test(t)) { tmOpen(true); return true; }
+    if (/^타이머(그만|꺼|꺼줘|멈춰|멈춰줘|끝)$/.test(t)) { if (tmLoad()) { tmSave(null); diag('timer', '말로 그만'); } previewSaver('face'); return true; }
+    return false; }
+  function tmOpen(enter) { window.__gkForce = { s: 'tm', at: Date.now() }; window.__gkSaverAt = Date.now(); if (enter) previewSaver('tm'); else renderSaver(); }
+  function tmStart(min, enter) { tmAudio(); const now = Date.now(); tmSave({ total: min * 60e3, end: now + min * 60e3, paused: null, done: 0 }); diag('timer', min + '분 시작'); tmTickOn(); tmOpen(enter); }
+  let tmIv = null, tmKey = '';
+  function tmTickOn() { if (!tmIv) tmIv = setInterval(tmTick, 250); }
+  function tmTick() {
+    const t = tmLoad(); if (!t) { clearInterval(tmIv); tmIv = null; tmPaint(); return; }
+    if (!t.done && t.paused == null && Date.now() >= t.end) {
+      const late = Date.now() - t.end; if (late > 3 * 3600e3) { tmSave(null); tmPaint(); return; } // 오래전에 끝난 것(앱이 꺼져 있던 사이)은 조용히 치운다
+      t.done = Date.now(); tmSave(t); diag('timer', Math.round(t.total / 60e3) + '분 끝' + (late > 60e3 ? ' (늦게 알아챔, 소리 없음)' : ''));
+      if (late <= 60e3) tmChime();
+      if (logEl.hidden && pinEl.hidden && !pcFrame) previewSaver('tm'); else window.__gkForce = { s: 'tm', at: Date.now() };
+      if (!saverEl.hidden) renderSaver();
+    }
+    tmPaint(); if (t.done) { clearInterval(tmIv); tmIv = null; }
+  }
+  function tmBadge() { const t = tmLoad(); if (!t || ['tm', 'tmp'].includes(saverEl.dataset.pg)) return ''; return `<span class="tm-badge" data-tmb role="button">타이머 <b class="tm-bn">${t.done ? '끝' : tmFmt(tmLeft(t))}</b></span>`; }
+  const TM_C = 2 * Math.PI * 250, TM_IC = '<svg class="ds-ic" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="15.5" r="9"/><path d="M14 11.2v4.6l3 2"/><path d="M11 3.6h6"/></svg>';
+  function tmPaint() { // 1초마다 바뀌는 것만(글자·원). 화면 틀은 renderTimerPg 가 그린다
+    const t = tmLoad(), left = tmLeft(t), frac = t ? left / t.total : 0;
+    const n = $('tmNum'); if (n) n.textContent = tmFmt(left);
+    const a = $('tmArc'); if (a) a.style.strokeDasharray = `${(TM_C * frac).toFixed(1)} ${TM_C.toFixed(1)}`;
+    const r = document.querySelector('.tm-run'); if (r) r.classList.toggle('last', !!t && !t.done && t.paused == null && left <= 60e3);
+    document.querySelectorAll('.tm-bn').forEach(b => { b.textContent = t ? (t.done ? '끝' : tmFmt(left)) : ''; });
+    const tile = $('fcTmr'); if (tile) { const k = t ? (t.done ? 'done' : 'run') : 'idle', html = k === 'idle' ? `${TM_IC}<div class="fc-lab">타이머</div>` : `<svg class="tt-ring" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" class="k"/><circle cx="20" cy="20" r="16" class="a" id="tmTArc"/></svg><div class="fc-lab tt-n">${k === 'done' ? '끝' : tmFmt(left)}</div>`;
+      if (tile.dataset.k !== k) { tile.dataset.k = k; tile.innerHTML = html; } else if (k === 'run') tile.querySelector('.tt-n').textContent = tmFmt(left);
+      const ta = $('tmTArc'); if (ta) ta.style.strokeDasharray = `${(100.5 * frac).toFixed(1)} 200`; }
+    if (t && saverEl.dataset.pg === 'tm' && tmKey !== tmState(t)) renderTimerPg();
+  }
+  function tmState(t) { return !t ? 'pick' : t.done ? 'done' + t.total : t.paused != null ? 'pause' : 'run'; }
+  function renderTimerPg() {
+    const t = tmLoad(), box = $('pgTm'); setH($('pgTtl'), '타이머'); setH($('pgSub'), zClock()); if (!box) return;
+    const k = tmState(t); if (k === tmKey && box.firstChild) { tmPaint(); return; } tmKey = k;
+    if (k === 'pick') { box.innerHTML = `<div class="tm-pick"><h1>몇 분 할까?</h1><div class="tm-btns">${[5, 10, 15, 20, 30].map(n => `<span class="tm-mb" data-act="tmgo" data-m="${n}" role="button"><b>${n}</b>분</span>`).join('')}</div><p class="tm-hint">“10분 타이머”라고 말해도 돼.</p></div>`; return; }
+    const ring = `<svg class="tm-ring" viewBox="0 0 520 520" aria-hidden="true"><circle cx="260" cy="260" r="250" class="trk"/><circle cx="260" cy="260" r="250" class="arc" id="tmArc"/></svg>`;
+    const mid = k.startsWith('done') ? `<div class="tm-end">${Math.round(t.total / 60e3)}분<br>끝났어</div>` : `<div class="tm-num" id="tmNum"></div>`;
+    const btn = k.startsWith('done') ? `<span class="tm-b main" data-act="tmmore" role="button">5분 더</span><span class="tm-b" data-act="tmend" role="button">끝</span>`
+      : k === 'pause' ? `<span class="tm-b main" data-act="tmgoon" role="button">계속</span><span class="tm-b" data-act="tmstop" role="button">그만</span>`
+      : `<span class="tm-b" data-act="tmpause" role="button">잠깐 멈춤</span><span class="tm-b" data-act="tmstop" role="button">그만</span>`;
+    box.innerHTML = `<div class="tm-run${k === 'pause' ? ' paused' : ''}${k.startsWith('done') ? ' done' : ''}"><div class="tm-dial">${ring}${mid}</div><div class="tm-act">${btn}</div></div>`; tmPaint();
+  }
+  function tmAct(act, a) {
+    const t = tmLoad();
+    if (act === 'tmgo') { const n = +a.dataset.m; if (n >= 1 && n <= 60) tmStart(n); return; }
+    if (act === 'tmmore') { tmStart(5); return; }
+    if (act === 'tmpause' && t && !t.done && t.paused == null) { t.paused = Math.max(0, t.end - Date.now()); tmSave(t); diag('timer', '잠깐 멈춤'); }
+    else if (act === 'tmgoon' && t && t.paused != null) { t.end = Date.now() + t.paused; t.paused = null; tmSave(t); tmTickOn(); diag('timer', '계속'); }
+    else if (act === 'tmstop' || act === 'tmend') { tmSave(null); tmHush(); diag('timer', act === 'tmend' ? '끝 누름' : '그만'); delete window.__gkForce; window.__gkSaverAt = Date.now(); }
+    renderSaver();
+  }
+  // 끝 소리: 마림바 '도-미-솔'을 세 번(약 8초) 울리고 멈춘다. 파일 없이 기기에서 만든다. 소리 단추가 꺼져 있으면 울리지 않고, 밤 10시 뒤에는 작게.
+  let tmCtx = null, tmOut = null;
+  function tmAudio() { try { const AC = window.AudioContext || window.webkitAudioContext; if (!AC) return null; if (!tmCtx) tmCtx = new AC(); if (tmCtx.state === 'suspended') tmCtx.resume().catch(() => {}); return tmCtx; } catch (e) { return null; } }
+  addEventListener('pointerdown', () => { if (tmLoad()) tmAudio(); }, true); // 소리를 내려면 한 번은 손이 닿아야 하는 기기가 있다
+  function tmHush() { try { if (tmOut) { tmOut.disconnect(); tmOut = null; } } catch (e) {} }
+  function tmChime() {
+    if (!sound) return; const c = tmAudio(); if (!c) { diag('timer', '소리를 낼 수 없음'); return; }
+    try { tmHush(); const h = new Date().getHours(), vol = h >= 22 || h < 6 ? 0.18 : 0.5; tmOut = c.createGain(); tmOut.gain.value = vol; tmOut.connect(c.destination);
+      const t0 = c.currentTime + 0.05;
+      for (let k = 0; k < 3; k++) [523.25, 659.25, 783.99].forEach((f, i) => { const at = t0 + k * 2.4 + i * 0.22;
+        [[1, 1], [4, 0.25], [9.2, 0.05]].forEach(([r, g]) => { const o = c.createOscillator(), v = c.createGain(); o.frequency.value = f * r; v.gain.setValueAtTime(0, at); v.gain.linearRampToValueAtTime(g * 0.33, at + 0.004); v.gain.exponentialRampToValueAtTime(0.0001, at + 1.5);
+          o.connect(v); v.connect(tmOut); o.start(at); o.stop(at + 1.6); }); });
+      window.__gkTmChimes = (window.__gkTmChimes || 0) + 1; } catch (e) { diag('err', '타이머 소리 실패: ' + (e.message || e)); } }
+  setTimeout(() => { if (tmLoad()) tmTickOn(); tmPaint(); }, 0);
   function pgTap(el) { // 새 장 안에서 누른 곳 (data-act). 빈 곳을 눌러도 아무 일도 일어나지 않는다
     const a = el && el.closest && el.closest('[data-act]'); if (!a) return; const act = a.dataset.act;
     if (act === 'day') { calSel = calSel === a.dataset.k ? '' : a.dataset.k; agPage = 0; evFlash = null; evSel = ''; if (!(evPend && evPend.wait === 'yn')) evMsg = ''; renderSaver(); }
@@ -3299,6 +3384,7 @@ ${items.join('\n')}` }], { maxTokens: 2500 });
       else if (act === 'stpg') { if (a.classList.contains('off')) return; stPage += +a.dataset.d; }
       else if (act === 'stback') stView = 'hero';
       renderSaver(); }
+    else if (/^tm/.test(act)) tmAct(act, a); // v218: 타이머
     else if (act === 'tddone') { tdShowDone = !tdShowDone; renderSaver(); }
     else if (act === 'tdadd') { if (restNow()) { exitSaver(); return; } exitSaver(true); if (!saverEl.hidden) return; todoPend = { wait: true, from: 'todo', fresh: 1, until: Date.now() + 45e3 }; try { $('micBtn') && $('micBtn').click(); } catch (e) {} } // v140: 다음 말은 질문이 아니라 할 일로(달력의 일정 말하기와 같은 방식, 질문 수에 세지 않음)
     else if (act === 'monnow') { calOff = 0; calSel = ''; agPage = 0; renderSaver(); }
@@ -3329,6 +3415,7 @@ ${items.join('\n')}` }], { maxTokens: 2500 });
     if (/^(이번달|이달)?(달력|일정)(을|좀)?(보여줘|열어줘|볼래|보자|보여)$/.test(t)) { previewSaver('cal'); return true; }
     if (/^(오늘)?(할일|숙제|할일목록)(을|좀)?(보여줘|열어줘|볼래|보자|보여)$/.test(t)) { previewSaver('todo'); return true; }
     if (/^(공부칸|낱말장|단어장|모은말)(을|좀)?(보여줘|열어줘|볼래|보자|보여)$/.test(t)) { const top = wordLoad().items[0]; stSel = top ? top.k : ''; stView = 'hero'; previewSaver('study'); return true; }
+    if (tmSaid(t)) return true; // v218: "10분 타이머" — 기기 규칙, 질문 수에 세지 않음
     if (/^(오늘)?(밤하늘|달)(을|좀)?(보여줘|열어줘|볼래|보자|보여)$/.test(t)) { if (window.GKSky && innerWidth >= 900) previewSaver('nsky'); else todoShow(s, '밤하늘은 지금 못 보여 줘.', []); return true; }
     return false;
   }
@@ -3864,7 +3951,7 @@ ${lines.slice(-120).join('\n')}` }], { maxTokens: 600 });
   new MutationObserver(() => { const st = document.querySelector('.app').dataset.state; $('loCap').textContent = st === 'listen' ? '듣고 있어' : st === 'think' ? '생각하는 중…' : ''; }).observe(document.querySelector('.app'), { attributes: true, attributeFilter: ['data-state'] });
   // ---------- 진단 기록 (v67) ----------
   // 배터리·화면켜짐·대기화면·오류·서버 응답을 시간순으로 이 기기에 저장 (최근 400개)
-  const DIAG_KEY = 'gk-diag', BAT_KEY = 'gk-bat', APP_V = 'v217';
+  const DIAG_KEY = 'gk-diag', BAT_KEY = 'gk-bat', APP_V = 'v218';
   const pad2 = n => String(n).padStart(2, '0');
   const stamp = (t = new Date()) => `${t.getMonth() + 1}/${t.getDate()} ${pad2(t.getHours())}:${pad2(t.getMinutes())}:${pad2(t.getSeconds())}`;
   function diag(kind, msg) {
@@ -6594,6 +6681,62 @@ html body #tbClock::before{content:"";position:absolute;left:-10px;right:-10px;t
     border:0 !important;border-radius:50% !important;background:var(--pill) !important;color:var(--pill-ink) !important;box-shadow:var(--pill-edge),var(--pill-shadow) !important;
     -webkit-backdrop-filter:none !important;backdrop-filter:none !important}
   html body #app .iconbtn#soundBtn{margin-right:0 !important} /* 오른쪽 끝을 아래 '물어보기' 칸과 같은 선에 */
+}
+</style>
+<style id="tm218">
+/* ===== v218 타이머: 고르기(tmp, 밝은 안쪽 화면) · 도는 중·끝(tm, 홈과 같은 파란 바탕) ===== */
+#saver[data-pg=tm] .pg-tm,#saver[data-pg=tmp] .pg-tm{display:block !important;position:absolute;inset:0;font-family:"Pretendard",system-ui,sans-serif}
+#saver .pg-tm [data-act]{cursor:pointer;-webkit-user-select:none;user-select:none}
+#saver.pgx[data-pg=tmp]{background:var(--paperbg) !important;color:var(--zk)}
+#saver[data-pg=tmp] .pg-ttl,#saver[data-pg=tmp] .pg-sub{color:var(--zk)}
+#saver[data-pg=tmp] .pg-sub small{color:var(--zk2)}
+#saver[data-pg=tmp] .tm-hint{color:var(--zk2);opacity:1}
+#saver[data-pg=tmp] .tm-pick h1{color:var(--zk) !important}
+.tm-pick{padding:184px 136px 0}
+.tm-pick h1{font:800 60px/1.1 "Pretendard",sans-serif;letter-spacing:-.02em;margin:0 0 48px;color:inherit}
+.tm-btns{display:flex;gap:24px;flex-wrap:wrap}
+.tm-mb{box-sizing:border-box;width:200px;height:160px;border-radius:28px;background:#fff;color:#1D2A55;display:flex;align-items:baseline;justify-content:center;gap:6px;padding-top:40px;font:600 30px/1 "Pretendard",sans-serif;box-shadow:0 1px 0 rgba(29,42,85,.06),0 10px 24px -12px rgba(29,42,85,.35)}
+.tm-mb b{font:800 76px/1 "Pretendard",sans-serif;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.tm-mb:active,.tm-b:active{transform:scale(.97);transition:transform .08s}
+.tm-hint{margin:44px 0 0;font:500 26px/1.3 "Pretendard",sans-serif;opacity:.7}
+body[data-scr=tm]{--ctl:rgb(255 255 255 / .18); --ctlk:#fff; --ctltop:rgb(255 255 255 / .3)}
+#saver.pgx[data-pg=tm]{color:#fff;background:radial-gradient(120% 90% at 20% 0%,#4F69B3 0%,#334C95 45%,#243A7C 100%) !important}
+html body[data-night] #saver.pgx[data-pg=tm]{background:radial-gradient(120% 90% at 20% 0%,#25335E 0%,#18234A 50%,#101833 100%) !important}
+#saver[data-pg=tm] .pg-sub,#saver[data-pg=tm] .pg-sub small,#saver[data-pg=tm] .pg-ttl{color:#fff !important}
+body[data-scr=tm] .gk-home{background:rgb(10 24 70 / .45);color:#fff;box-shadow:inset 0 0 0 1px rgb(255 255 255 / .16)}
+.tm-run{position:absolute;inset:144px 0 0;display:flex;flex-direction:column;align-items:center;color:#fff}
+.tm-dial{position:relative;width:460px;height:460px;display:grid;place-items:center;margin-top:-30px}
+.tm-ring{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg)}
+.tm-ring circle{fill:none;stroke-width:9}
+.tm-ring .trk{stroke:rgba(255,255,255,.16)}
+.tm-ring .arc{stroke:#fff;stroke-linecap:round;transition:stroke-dasharray .25s linear}
+.tm-run.done .tm-ring .arc{display:none}
+.tm-num{font:700 176px/1 "Pretendard",sans-serif;font-variant-numeric:tabular-nums;letter-spacing:-.03em}
+.tm-run.last .tm-num{color:#F2B45E}.tm-run.last .tm-ring .arc{stroke:#F2B45E}
+.tm-run.paused .tm-num{opacity:.45}.tm-run.paused .tm-ring .arc{opacity:.45}
+.tm-end{font-family:var(--ds-buri,"Noto Serif KR",serif);font-size:88px;font-weight:700;text-align:center;line-height:1.18;letter-spacing:-.02em}
+.tm-act{display:flex;gap:24px;margin-top:28px}
+.tm-b{box-sizing:border-box;height:80px;min-width:220px;padding:0 40px;border-radius:40px;border:2px solid rgba(255,255,255,.5);color:#fff;display:flex;align-items:center;justify-content:center;font:700 30px/1 "Pretendard",sans-serif}
+.tm-b.main{background:#fff;color:#243A7C;border-color:#fff}
+.tm-badge{display:inline-flex;align-items:center;gap:8px;height:48px;padding:0 20px;margin-right:22px;border-radius:24px;background:rgb(29 42 85 / .1);font:600 22px/1 "Pretendard",sans-serif;vertical-align:middle;cursor:pointer}
+.tm-badge b{font:800 26px/1 "Pretendard",sans-serif;font-variant-numeric:tabular-nums}
+body[data-scr=wx] .tm-badge,body[data-theme=night] .tm-badge{background:rgb(255 255 255 / .16)}
+/* 홈 아래 줄: 묻기 | 공부칸 | 타이머 (넓은 화면만. 전화에서는 말로 켠다) */
+#saver .fc-app[data-tile="tmr"]{display:none !important}
+@media (min-width:900px){
+  #saver.saver.face .fc-app[data-tile="tmr"]{display:flex !important;grid-row:3 !important;grid-column:2 !important;position:relative;z-index:1;width:126px !important;justify-self:end !important;box-sizing:border-box;padding:24px 22px !important;border-radius:44px;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:0;
+    background:linear-gradient(180deg, rgb(var(--p1) / .80), rgb(var(--p2) / .84));box-shadow:inset 0 0 0 1px rgba(255,255,255,.16), 0 18px 32px -18px rgb(var(--sh) / .4)}
+  #saver.saver.face .fc-app[data-tile="ask"]{width:200px !important}
+  #saver.saver.face .fc-app[data-tile="ask"] .fc-lab{white-space:normal !important;font-size:27px !important;line-height:31px !important}
+  #saver.saver.face .fc-app[data-tile="ask"],#saver.saver.face .fc-app[data-tile="study"],#saver.saver.face .fc-app[data-tile="tmr"]{padding-top:22px !important;padding-bottom:22px !important}
+  #saver.saver.face .fc-app[data-tile="study"]{width:126px !important;justify-self:start !important;margin-left:221px !important;padding-left:22px !important;padding-right:22px !important}
+  #saver.saver.face .fc-app[data-tile="tmr"] .fc-lab{margin:auto 0 0;font-size:26px;font-weight:500;line-height:36px;color:var(--t2);white-space:nowrap}
+  #saver.saver.face .fc-app[data-tile="tmr"] svg.ds-ic{width:40px;height:40px;margin-left:-3px;opacity:.9}
+  #saver.saver.face .fc-app[data-tile="tmr"] .tt-ring{width:40px;height:40px;transform:rotate(-90deg)}
+  #saver.saver.face .fc-app[data-tile="tmr"] .tt-ring circle{fill:none;stroke-width:4.5}
+  #saver.saver.face .fc-app[data-tile="tmr"] .tt-ring .k{stroke:rgba(255,255,255,.22)}
+  #saver.saver.face .fc-app[data-tile="tmr"] .tt-ring .a{stroke:#fff;stroke-linecap:round}
+  #saver.saver.face .fc-app[data-tile="tmr"] .tt-n{font-size:40px;font-weight:700;color:var(--t1);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
 }
 </style>
 <script>
