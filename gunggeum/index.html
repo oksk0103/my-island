@@ -2397,6 +2397,7 @@ ${items.join('\n')}` }], { maxTokens: 2500 });
   function svAct(d) {
     { const ng = d.el && d.el.closest && d.el.closest('[data-ns]'); if (ng && saverEl.classList.contains('nsky')) { svTaps = []; diag('saver', '밤하늘 → 홈'); // v193·v195: 밤하늘 왼쪽 위 루아 동그라미 = 홈(10분 뒤 다시 밤하늘)
         window.__gkForce = { s: 'face', at: Date.now() }; window.__gkSaverAt = Date.now(); renderSaver(); return; } }
+    { const tb = saverEl.classList.contains('pgx') && document.querySelector('#pgSub .tm-badge'), r = tb && tb.getBoundingClientRect(); if (r && r.width && d.x >= r.left - 8 && d.x <= r.right + 8 && d.y >= r.top - 12 && d.y <= r.bottom + 12) d.el = tb; } // 장 본문이 머리줄 위를 덮고 있어서 자리로 찾는다
     if (d.el && d.el.closest && d.el.closest('[data-tmb]')) { svTaps = []; tmOpen(); diag('saver', '타이머 표시 → 타이머'); return; } // v218: 다른 장의 시계 옆 '타이머 7:42'
     if (d.el && d.el.closest && d.el.closest('#pgSub, .ds-clock')) { svTaps = []; if (saverEl.classList.contains('rnp')) { delete window.__gkForce; window.__gkSaverAt = Date.now(); renderSaver(); } else goHome(); diag('saver', '시계 → 홈'); return; } // v186: 어느 화면이든 오른쪽 위 시계를 누르면 홈
     diag('saver', '톡: ' + (d.cv ? '탭 ' + d.cv : d.tile || d.np || (d.todo ? '할 일' : '빈 곳')) + ' · 폭 ' + innerWidth + ' · ' + (news ? '신문 ' + news.date + (newsFresh() ? '' : ' (지난 신문)') : '신문 없음')); // v129: 전화에서 신문이 안 열리는 원인 찾기

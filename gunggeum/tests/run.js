@@ -987,19 +987,19 @@ async function newsTests(b) {
       await tapSel(p, '#pgSub .tm-badge'); s = await tm(p); ok('v218 표시를 누르면 타이머로 돌아옴', s.pg === 'tm', s);
       await p.adv(11 * 60e3 - 10 * 60e3 + 30e3); // 10분 넘게 둬도 타이머 화면이 풀리지 않는다
       // 기준 4: 끝나면 소리 한 번(세 번 울리는 묶음), 화면은 '10분 끝났어', [5분 더]
-      await p.jump(10 * 60e3); s = await tm(p); ok('v218 기준4 끝 → "10분 끝났어" 화면과 소리', s.pg === 'tm' && s.done && /10분\s*끝났어/.test(s.end) && s.chimes === 1, s);
+      { const left = await p.evaluate(() => JSON.parse(localStorage.getItem('gk-timer')).end - Date.now()); await p.jump(left + 400); } s = await tm(p); ok('v218 기준4 끝 → "10분 끝났어" 화면과 소리', s.pg === 'tm' && s.done && /10분\s*끝났어/.test(s.end) && s.chimes === 1, s);
       await p.adv(20000); s = await tm(p); ok('v218 끝 소리는 한 번만', s.chimes === 1, s);
       await tapSel(p, '[data-act=tmmore]'); s = await tm(p); ok('v218 기준4 [5분 더] → 5:00부터', s.pg === 'tm' && s.total === 5 && /^(5:00|4:5\d)$/.test(s.num), s);
       await tapSel(p, '[data-act=tmstop]'); await p.context().close(); }
-    { const p = await open(b, { time: T0, pre: async p => p.addInitScript(() => localStorage.setItem('gk-sound', 'off')) }); await p.say('5분 타이머', 1500); await p.jump(5 * 60e3 + 2000); const s = await tm(p);
+    { const p = await open(b, { time: T0, pre: async p => p.addInitScript(() => localStorage.setItem('gk-sound', JSON.stringify('off'))) }); await p.say('5분 타이머', 1500); { const left = await p.evaluate(() => JSON.parse(localStorage.getItem('gk-timer')).end - Date.now()); await p.jump(left + 400); } const s = await tm(p);
       ok('v218 소리 단추가 꺼져 있으면 끝 소리 없이 화면만', s.done && s.pg === 'tm' && s.chimes === 0, s); await p.context().close(); }
-    { const p = await open(b, { time: T0 }); await p.say('10분 타이머', 1500); await p.evaluate(() => { document.getElementById('log').hidden = false; }); await p.jump(10 * 60e3 + 2000); const s = await tm(p);
+    { const p = await open(b, { time: T0 }); await p.say('10분 타이머', 1500); await p.evaluate(() => { document.getElementById('log').hidden = false; }); { const left = await p.evaluate(() => JSON.parse(localStorage.getItem('gk-timer')).end - Date.now()); await p.jump(left + 400); } const s = await tm(p);
       ok('v218 부모님 화면이 열려 있으면 소리만, 화면은 그대로', s.done && s.chimes === 1 && await p.evaluate(() => !document.getElementById('log').hidden), s); await p.context().close(); }
     // 기준 5: 앱을 껐다 켜도(다시 열어도) 시각 기준으로 이어짐. 꺼진 사이 끝났으면 소리 없이 끝 화면
     { const p = await open(b, { time: T0 }); await p.say('10분 타이머', 1500); await p.adv(120e3); await p.reload(); await p.adv(3000); await p.saver(); let s = await tm(p);
       ok('v218 기준5 다시 켜도 남은 시간이 이어짐(홈 칸 7~8분)', /^[78]:\d\d$/.test(s.tile) && s.total === 10 && !s.done, s);
       await tapSel(p, '#fcTmr'); s = await tm(p); ok('v218 기준5 이어진 타이머 화면', s.pg === 'tm' && /^[78]:\d\d$/.test(s.num), s); await p.context().close(); }
-    { const p = await open(b, { time: T0, pre: async p => p.addInitScript(() => { if (!localStorage.getItem('gk-t-once')) { localStorage.setItem('gk-t-once', '1'); localStorage.setItem('gk-timer', JSON.stringify({ total: 600e3, end: Date.now() - 5 * 60e3, paused: null, done: 0 })); } }) });
+    { const p = await open(b, { time: T0, pre: async p => p.addInitScript(() => { if (!localStorage.getItem('gk-t-once')) { localStorage.setItem('gk-t-once', '1'); localStorage.setItem('gk-timer', JSON.stringify({ total: 600e3, end: new Date('2026-12-07T16:15:00+09:00').getTime(), paused: null, done: 0 })); } }) });
       const s = await tm(p); ok('v218 꺼진 사이 끝난 타이머 → 소리 없이 끝 화면', s.done && s.pg === 'tm' && s.chimes === 0, s); await p.context().close(); }
   }
   await newsTests(b);
