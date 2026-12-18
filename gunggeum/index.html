@@ -1367,7 +1367,7 @@ body{ word-break: keep-all; overflow-wrap: break-word; }
       <section class="pg-s pg-study" id="pgStudy"></section>
       <section class="pg-s pg-tm" id="pgTm"></section>
     </div>
-    <div class="sv-face" id="svFace"><div class="fc-grid" id="fcGrid">
+    <div class="sv-face" id="svFace"><div class="xm-snow" id="xmSnow" aria-hidden="true"></div><div class="xm-pc" id="xmPc" aria-hidden="true" hidden><svg class="xm-tree" viewBox="0 0 200 230" aria-hidden="true"><ellipse cx="100" cy="214" rx="96" ry="14" fill="#EAF4EE" opacity=".92"/><rect x="90" y="176" width="20" height="34" rx="4" fill="#7A5236"/><path d="M100 122 L164 188 Q100 204 36 188 Z" fill="#2F8F62"/><path d="M100 78 L152 142 Q100 156 48 142 Z" fill="#37A06F"/><path d="M100 36 L138 96 Q100 108 62 96 Z" fill="#41B07C"/><path d="M62 96 Q72 102 81 97 Q90 104 100 98 Q110 104 119 97 Q128 102 138 96 Q100 108 62 96Z" fill="#F4FAF6"/><path d="M48 142 Q60 149 71 143 Q82 151 100 144 Q118 151 129 143 Q140 149 152 142 Q100 156 48 142Z" fill="#F4FAF6"/><path d="M36 188 Q52 196 66 189 Q82 198 100 190 Q118 198 134 189 Q148 196 164 188 Q100 204 36 188Z" fill="#F4FAF6"/><path d="M100 10l6.200 13.800 15 1.600-11.200 10.100 3.200 14.800L100 42.600l-13.200 7.700 3.200-14.800-11.200-10.100 15-1.600z" fill="#F6C955"/><circle cx="88" cy="74" r="5" fill="#E8584C"/><circle cx="116" cy="84" r="4.500" fill="#F6C955"/><circle cx="76" cy="124" r="5.500" fill="#F6C955"/><circle cx="104" cy="118" r="5" fill="#E8584C"/><circle cx="130" cy="130" r="4.500" fill="#F4FAF6"/><circle cx="64" cy="170" r="5.500" fill="#E8584C"/><circle cx="96" cy="166" r="5" fill="#F4FAF6"/><circle cx="128" cy="174" r="5.500" fill="#F6C955"/></svg><div class="xm-tx"><span id="xmA"></span><b id="xmB"></b></div></div><div class="fc-grid" id="fcGrid">
       <section class="fc-t fc-clock" data-tile="cal"><div class="cl-l"><div class="fc-date" id="fcDate"></div><div class="fc-tip" id="fcTip"></div></div><div class="fc-time" id="fcTime"></div><div class="fc-tm" id="fcTm"></div></section>
       <section class="fc-t fc-wx" data-tile="wx" id="fcWx"></section>
       <section class="fc-t fc-feat" id="fcFeat"></section>
@@ -1412,13 +1412,13 @@ body{ word-break: keep-all; overflow-wrap: break-word; }
       <div class="note" id="pinNote"></div>
     </form>
   </div>
-  <footer class="foot"><div class="inner"><i></i> 모르는 낱말은 눌러 보기 <b>·</b> 답은 소리로도 들려줘 <b>·</b> <span style="opacity:.6">v218</span></div></footer>
+  <footer class="foot"><div class="inner"><i></i> 모르는 낱말은 눌러 보기 <b>·</b> 답은 소리로도 들려줘 <b>·</b> <span style="opacity:.6">v219</span></div></footer>
 </div>
 
 <section class="log" id="log" hidden>
   <div class="log-in">
     <div class="log-head">
-      <h2>부모님 화면 <small style="font-size:.6em;opacity:.55;font-weight:400">v218</small></h2>
+      <h2>부모님 화면 <small style="font-size:.6em;opacity:.55;font-weight:400">v219</small></h2>
       <div class="row"><button class="chip" id="fsBtn" type="button">전체 화면으로</button><button class="chip" id="logClose" type="button">닫기</button></div>
     </div>
     <div class="card" id="installCard">
@@ -2421,6 +2421,8 @@ ${items.join('\n')}` }], { maxTokens: 2500 });
     if (d.tile === 'sky' && saverEl.classList.contains('skyback')) { svTaps = []; delete window.__gkForce; window.__gkSaverAt = Date.now(); renderSaver(); diag('saver', '홈 → 밤하늘'); return; } // v196
     if (d.tile === 'sky') { svTaps = []; if (innerWidth >= 900 && skyReady()) { window.__gkForce = { s: 'nsky', at: Date.now() }; window.__gkSaverAt = Date.now(); renderSaver(); diag('saver', '달 → 밤하늘'); } return; } // v197: 달 카드·밤하늘 판은 새 밤하늘로(전화는 달 카드가 곧 밤하늘 정보라 넘어가지 않음)
     const hadNews = !!(news && newsFresh());
+    { const nat = d.el && d.el.closest && d.el.closest('[data-na]'); // v219: 표지의 작은 그림 → 그 기사로 바로
+      if (nat && hadNews && saverEl.classList.contains('face')) { svTaps = []; const i = +nat.dataset.na || 0; exitSaver(true); if (saverEl.hidden) openPaper(i); diag('saver', '표지 그림 → 기사 ' + (i + 1)); return; } }
     if (d.tile === 'news' && hadNews && innerWidth >= 900) { svTaps = []; window.__gkForce = { s: 'front', at: Date.now() }; window.__gkSaverAt = Date.now(); renderSaver(); diag('saver', '표지 → 신문 1면'); return; }
     if (d.tile === 'pair') { svTaps = []; pieceOpen(pairPiece()); return; } // v173: 오늘의 단어도 이야기·과학처럼 쉬는 시간에 본다
     if (d.tile === 'sci') { svTaps = []; pieceOpen(sciPiece()); return; } // v147: 과학 편도 쉬는 시간에 본다
@@ -2462,6 +2464,35 @@ ${items.join('\n')}` }], { maxTokens: 2500 });
   // v191: 오늘 신문이 아직 안 온 아침에 지난 호를 '오늘 새 소식'이라 부르지 않는다
   const newsAgo = () => { if (!news || !news.date) return 0; const a = new Date(); a.setHours(0, 0, 0, 0); return Math.max(0, Math.round((a - new Date(news.date + 'T00:00:00')) / 864e5)); };
   const newsWhen = () => { const n = newsAgo(); return n === 0 ? '오늘' : n === 1 ? '어제' : n + '일 전'; };
+  // ---------- v219: 표지에 그날 그림 — 검사를 통과한 그림(newsImg)만. 하나라도 못 쓰면 글자 표지 그대로 ----------
+  function newsPx(ft, key) {
+    if (innerWidth < 900) return;
+    Promise.all([0, 1, 2].map(newsImg)).then(P => {
+      if (fcFeatKey !== key || !ft.classList.contains('news') || !P[0] || !news) return;
+      const A = news.articles, top = ft.querySelector('.cc-top'), foot = ft.querySelector('.cc-foot');
+      const th = [1, 2].filter(i => A[i]).map(i => `<div class="nx-th" data-na="${i}">${P[i] ? `<i style="background-image:url(${P[i].src})"></i>` : '<i class="no"></i>'}<span><b>${i + 1}</b>${escN(A[i].short || A[i].tag)}</span></div>`).join('');
+      ft.innerHTML = `<div class="nx"><div class="nx-bg" style="background-image:url(${P[0].src})"></div><div class="nx-sc"></div>${top ? top.outerHTML : ''}<div class="nx-b"><div class="nx-l"><div class="nx-k">${escN(A[0].tag)}<i></i>${escN(A[0].short || '')}</div><h2 class="cc-h nx-lede">${escN(A[0].lede || A[0].title)}</h2>${foot ? foot.outerHTML : ''}</div><div class="nx-r">${th}</div></div></div>`;
+      ft.dataset.px = '1';
+    });
+  }
+  // ---------- v219: 크리스마스 철 — 12월 1~25일. 날짜로만 켜지고 26일 0시에 저절로 꺼진다(남는 상태 없음) ----------
+  const xmasLeft = () => { const d = new Date(); return settings.season !== 'off' && d.getMonth() === 11 && d.getDate() <= 25 ? 25 - d.getDate() : -1; };
+  const KNUM = ['', '한', '두', '세', '네', '다섯', '여섯', '일곱', '여덟', '아홉', '열', '열한', '열두', '열세', '열네', '열다섯', '열여섯', '열일곱', '열여덟', '열아홉', '스무', '스물한', '스물두', '스물세', '스물네'];
+  function xmasPaint() {
+    const n = xmasLeft(), pc = $('xmPc'); if (!pc) return;
+    if (n < 0) { if (saverEl.dataset.season) { delete saverEl.dataset.season; pc.hidden = true; $('xmSnow').innerHTML = ''; } return; }
+    saverEl.dataset.season = 'xmas';
+    const sn = $('xmSnow'); if (!sn.firstChild) { let h = '', z = 7; const r = () => (z = (z * 16807) % 2147483647) / 2147483647;
+      for (let i = 0; i < 26; i++) h += `<i style="left:${(r() * 100).toFixed(1)}%;--s:${(5 + r() * 6).toFixed(1)}px;--o:${(.2 + r() * .32).toFixed(2)};--d:${(22 + r() * 26).toFixed(0)}s;--w:${(-r() * 48).toFixed(0)}s;--x:${(r() * 60 - 30).toFixed(0)}px"></i>`; sn.innerHTML = h; }
+    const k = n === 0 ? '오늘은|크리스마스' : n === 1 ? '한 밤만 자면|크리스마스' : `크리스마스까지|${KNUM[n]} 밤`;
+    if (pc.dataset.k !== k) { pc.dataset.k = k; const [a, b] = k.split('|'); $('xmA').textContent = a; $('xmB').textContent = b; $('xmB').classList.toggle('s', b.length > 4); }
+    // 할 일 판과 아래 단추 사이 빈 자리에만 선다. 자리가 좁으면(할 일이 길거나 밤하늘 판이 있으면) 그리지 않는다
+    const td = document.querySelector('#fcGrid .fc-todo'), ak = document.querySelector('#fcGrid .fc-app[data-tile="ask"]'), fr = $('svFace').getBoundingClientRect();
+    if (!td || !ak || innerWidth < 900 || saverEl.classList.contains('skyback') || saverEl.classList.contains('study')) { pc.hidden = true; return; }
+    const a = td.getBoundingClientRect(), b = ak.getBoundingClientRect(), gap = b.top - a.bottom;
+    if (gap < 196 || !a.width) { pc.hidden = true; return; }
+    pc.hidden = false; pc.style.cssText = `left:${Math.round(a.left - fr.left)}px;width:${Math.round(a.width)}px;top:${Math.round(a.bottom - fr.top + 12)}px;height:${Math.round(gap - 24)}px`;
+  }
   function newsDate() { const d = new Date(news.date + 'T00:00:00'); return `${d.getFullYear()}년 ${d.getMonth() + 1}월 ${d.getDate()}일 ${DAYS[d.getDay()]}요일`; }
   const newsRead = () => !!news && LS.get(NEWS_READ, '') === news.date;
   // 기사 사진: 질문 답과 똑같은 안전 검사(분류 허용 목록 + 기기 안 선정성 검사)를 통과한 사진만
@@ -2600,6 +2631,7 @@ ${items.join('\n')}` }], { maxTokens: 2500 });
     const d = new Date();
     saverEl.dataset.tone = hr >= 5 && hr < 12 ? 'morn' : hr >= 12 && hr < 18 ? 'day' : 'eve'; // 밤에도 위젯 면 그대로: 자정~새벽 5시는 저녁 하늘
     saverEl.classList.toggle('rest', Date.now() - svTouchAt > 180e3); // 3분 손대지 않으면 얇은 어두운 막
+    xmasPaint(); // v219: 12월 1~25일 크리스마스 철
     saverEl.classList.toggle('late', nightScreen() && hr === 21); saverEl.style.setProperty('--late', nightScreen() && hr === 21 ? (d.getMinutes() / 60 * .45).toFixed(3) : '0'); // 밤 9~10시: 밤 화면으로 가는 낙차 줄이기
     setH($('fcDate'), `${d.getMonth() + 1}월 ${d.getDate()}일 ${DAYS[d.getDay()]}요일`);
     { const t = `${hr % 12 || 12}:${pad(d.getMinutes())}`, el = $('fcTime'), old = el.dataset.t || ''; if (old !== t) { el.dataset.t = t; el.innerHTML = [...t].map((ch, i) => `<i${old && old.length === t.length && old[i] !== ch ? ' class="chg"' : ''}>${ch}</i>`).join(''); } } // 바뀐 자리 숫자만 넘어감
@@ -2618,15 +2650,17 @@ ${items.join('\n')}` }], { maxTokens: 2500 });
     $('fcWordN').textContent = W ? W.w : '—'; $('fcWordS').textContent = W ? '눌러서 뜻 보기' : '신문이 오면 나와';
     const moonDay = !!(sk && (sk.moon.name === '보름달' || (sk.moon.phase >= 25 && sk.moon.phase <= 50))); // 보름 무렵·저녁 초승달 무렵만 달 카드
     const sciK = moonDay ? 'moon' : 'sci';
-    let auto = on && !read ? 'news' : hr >= 18 ? sciK : 'line'; // v147: 아침 신문 → 낮 이야기 → 저녁 과학 · v174: 오늘의 단어는 다시 설계할 때까지 내림(루아: 재미없음)
+    let auto = on && !read && !newsAgo() ? 'news' : hr >= 18 ? sciK : 'line'; // v219: 오늘 신문이 안 온 날에는 지난 호를 표지에 저절로 걸지 않는다(신문 탭으로는 볼 수 있다) // v147: 아침 신문 → 낮 이야기 → 저녁 과학 · v174: 오늘의 단어는 다시 설계할 때까지 내림(루아: 재미없음)
     if (faceAutoLast && auto !== faceAutoLast && auto !== 'news' && faceAutoLast !== 'news' && Date.now() - svTouchAt < 180e3) auto = faceAutoLast; else faceAutoLast = auto; // v173: 만진 지 3분 안에는 표지가 저절로 바뀌지 않는다
     const st = window.__gkStudyOn && window.__gkStudyOn(); saverEl.classList.toggle('study', !!st); if ($('fcStudyL')) $('fcStudyL').textContent = '공부칸';
     const ft = $('fcFeat'), kind = st ? 'study' : cvf === 'news' && on ? 'news' : cvf === 'word' && W ? 'word' : cvf === 'sci' ? 'sci' : cvf === 'moon' && sk ? 'moon' : cvf === 'piece' ? 'line' : auto; // v174: 저장된 'pair'(단어) 고름은 무시하고 자동으로
     if (kind === 'study') {
       if (fcFeatKey !== 'study') { fcFeatKey = 'study'; ft.className = 'fc-t fc-feat study'; ft.dataset.tile = 'clock'; ft.innerHTML = `<div class="cc"><div class="cc-top"><div class="cc-lab">공부 모드</div></div><div class="cc-mid"><div class="cc-l"><div class="cc-big">공부 중</div><div class="cc-s2">다 하면 공부 끝을 눌러.</div></div></div></div>`; }
     } else if (kind === 'news') {
-      const a = news.articles[0], key = 'news|' + news.no + '|' + a.pic;
-      if (fcFeatKey !== key) { fcFeatKey = key; ft.className = 'fc-t fc-feat news'; ft.dataset.tile = 'news'; ft.innerHTML = B_news(news); }
+      const a = news.articles[0], key = 'news|' + news.no + '|' + a.pic + '|' + newsAgo();
+      if (fcFeatKey !== key) { fcFeatKey = key; ft.className = 'fc-t fc-feat news'; ft.dataset.tile = 'news'; delete ft.dataset.px; ft.innerHTML = B_news(news);
+        if (newsAgo()) { const lb = ft.querySelector('.cc-lab'); if (lb) lb.innerHTML = `<b>${newsWhen()} 신문</b>제${escN(news.no)}호`; } // v219: 지난 호는 지난 호라고 적는다
+        newsPx(ft, key); }
 
 
     } else if (kind === 'word') {
@@ -3951,7 +3985,7 @@ ${lines.slice(-120).join('\n')}` }], { maxTokens: 600 });
   new MutationObserver(() => { const st = document.querySelector('.app').dataset.state; $('loCap').textContent = st === 'listen' ? '듣고 있어' : st === 'think' ? '생각하는 중…' : ''; }).observe(document.querySelector('.app'), { attributes: true, attributeFilter: ['data-state'] });
   // ---------- 진단 기록 (v67) ----------
   // 배터리·화면켜짐·대기화면·오류·서버 응답을 시간순으로 이 기기에 저장 (최근 400개)
-  const DIAG_KEY = 'gk-diag', BAT_KEY = 'gk-bat', APP_V = 'v218';
+  const DIAG_KEY = 'gk-diag', BAT_KEY = 'gk-bat', APP_V = 'v219';
   const pad2 = n => String(n).padStart(2, '0');
   const stamp = (t = new Date()) => `${t.getMonth() + 1}/${t.getDate()} ${pad2(t.getHours())}:${pad2(t.getMinutes())}:${pad2(t.getSeconds())}`;
   function diag(kind, msg) {
@@ -6682,6 +6716,53 @@ html body #tbClock::before{content:"";position:absolute;left:-10px;right:-10px;t
     -webkit-backdrop-filter:none !important;backdrop-filter:none !important}
   html body #app .iconbtn#soundBtn{margin-right:0 !important} /* 오른쪽 끝을 아래 '물어보기' 칸과 같은 선에 */
 }
+</style>
+<style id="v219">
+/* ===== v219: 표지에 그날 그림 ===== 그림이 판을 가득 채우고, 아래쪽 어두운 막 위에 첫 문장(주인공)과 다른 두 기사의 작은 그림.
+   그림은 newsImg 검사를 통과한 것만. 통과하지 못하면 data-px 가 붙지 않아 글자 표지 그대로다. 모니터(폭 900 이상)에서만. */
+@media (min-width:900px){
+  html body #saver.saver.face .fc-feat.news[data-px]{padding:0 !important;overflow:hidden !important}
+  .nx{position:absolute;inset:0;border-radius:inherit;overflow:hidden}
+  .nx-bg{position:absolute;inset:0;background-size:cover;background-position:50% 42%}
+  .nx-sc{position:absolute;inset:0;background:linear-gradient(180deg,rgba(9,14,30,.66) 0,rgba(9,14,30,.22) 17%,rgba(9,14,30,0) 34%,rgba(9,14,30,.34) 52%,rgba(9,14,30,.84) 76%,rgba(9,14,30,.93) 100%)}
+  html body #saver.saver.face .nx .cc-top{position:absolute !important;left:60px !important;right:46px !important;top:30px !important;height:60px !important;display:flex !important;align-items:center !important;justify-content:space-between !important;margin:0 !important;padding:0 !important}
+  .nx-b{position:absolute;left:60px;right:44px;bottom:44px;display:flex;align-items:flex-end;justify-content:space-between;gap:36px}
+  .nx-l{min-width:0;flex:1}
+  .nx-k{display:flex;align-items:center;gap:12px;font-size:24px;line-height:32px;font-weight:600;letter-spacing:-.01em;color:rgba(255,255,255,.88)}
+  .nx-k i{width:4px;height:4px;border-radius:50%;background:rgba(255,255,255,.7)}
+  html body #saver.saver.face .fc-feat.news[data-px] .cc-h.nx-lede{margin:10px 0 26px !important;max-width:510px !important;font-size:44px !important;line-height:58px !important;letter-spacing:-.02em !important;color:#fff !important;word-break:keep-all;text-wrap:balance;text-shadow:0 2px 16px rgba(4,8,20,.5);display:-webkit-box !important;-webkit-box-orient:vertical;-webkit-line-clamp:3 !important;overflow:hidden}
+  html body #saver.saver.face .nx .cc-foot.rd{position:static !important;display:inline-flex !important;align-items:center !important;margin:0 !important}
+  .nx-r{display:flex;gap:16px;flex:none}
+  .nx-th{width:172px;cursor:pointer}
+  .nx-th i{display:block;height:98px;border-radius:20px;background-size:cover;background-position:center;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.34),0 10px 24px -12px rgba(4,8,20,.6)}
+  .nx-th i.no{background:rgba(255,255,255,.12)}
+  .nx-th span{display:flex;gap:8px;text-align:left;margin-top:10px;height:56px;font-size:22px;line-height:28px;font-weight:600;letter-spacing:-.015em;color:#fff;word-break:keep-all}
+  .nx-th span b{flex:none;font-weight:700;color:rgba(255,255,255,.66);font-variant-numeric:tabular-nums}
+  .nx-th:active i{box-shadow:inset 0 0 0 3px #fff}
+}
+/* ===== v219: 크리스마스 철(12월 1~25일) ===== 바탕을 전나무 초록으로, 눈은 판 뒤에서 천천히, 할 일 아래 빈 자리에 트리와 남은 밤.
+   누르는 곳이 아니라서 판(상자)으로 그리지 않는다. 다른 화면(달력·날씨·신문·밤)은 그대로. */
+/* 시간대 벌(html[data-ds])을 그대로 따른다: 아침 밝은 전나무 → 낮 → 저녁 → 밤(잘 시간엔 가장 어둡게) */
+#saver.saver.face[data-season="xmas"]{--xm0:#2E6956;--xm1:#1F4B3F;--xm2:#1C4439;--xmg:.22}
+html[data-ds="day"] #saver.saver.face[data-season="xmas"]{--xm0:#27594A;--xm1:#1B4238;--xm2:#173A31;--xmg:.16}
+html[data-ds="eve"] #saver.saver.face[data-season="xmas"]{--xm0:#1D463A;--xm1:#14332B;--xm2:#112B25;--xmg:.10}
+html[data-ds="night"] #saver.saver.face[data-season="xmas"]{--xm0:#10281F;--xm1:#0C1F19;--xm2:#0A1A16;--xmg:.04}
+#saver.saver.face[data-season="xmas"],#saver.saver.face[data-season="xmas"] .sv-face{background-color:var(--xm2) !important}
+#saver.saver.face[data-season="xmas"] .sv-face::before{background:radial-gradient(1100px 700px at 16% -12%,rgba(255,232,180,var(--xmg)),rgba(0,0,0,0) 70%),linear-gradient(var(--xm0),var(--xm1) 44%,var(--xm2)) !important}
+html[data-ds="night"] #saver.saver.face[data-season="xmas"] .xm-snow{opacity:.5}
+html[data-ds="night"] #saver.saver.face[data-season="xmas"] .xm-pc{opacity:.7}
+#saver.saver.face[data-season="xmas"] .fc-t:not(.fc-wx){background-color:rgba(7,28,22,.26) !important}
+.xm-snow,.xm-pc{display:none}
+#saver.saver.face[data-season="xmas"] .xm-snow{display:block;position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.xm-snow i{position:absolute;top:-12px;width:var(--s);height:var(--s);border-radius:50%;background:#fff;opacity:var(--o);filter:blur(1.2px);animation:xmFall var(--d) linear var(--w) infinite;will-change:transform}
+@keyframes xmFall{from{transform:translate3d(0,-2vh,0)}to{transform:translate3d(var(--x),104vh,0)}}
+@media (prefers-reduced-motion:reduce){.xm-snow i{animation:none;top:auto;bottom:calc(var(--o) * 100%)}}
+#saver.saver.face[data-season="xmas"] .xm-pc:not([hidden]){display:flex;position:absolute;align-items:flex-end;gap:28px;padding:0 40px;box-sizing:border-box;pointer-events:none}
+.xm-tree{flex:none;height:100%;max-height:210px;width:auto;filter:drop-shadow(0 0 26px rgba(255,214,120,.22))}
+.xm-tx{display:flex;flex-direction:column;padding-bottom:18px;min-width:0}
+.xm-tx span{font-size:24px;line-height:32px;font-weight:600;letter-spacing:-.01em;color:rgba(255,255,255,.82)}
+.xm-tx b{font-size:60px;line-height:72px;font-weight:800;letter-spacing:-.03em;color:#fff;white-space:nowrap}
+.xm-tx b.s{font-size:44px;line-height:60px}
 </style>
 <style id="tm218">
 /* ===== v218 타이머: 고르기(tmp, 밝은 안쪽 화면) · 도는 중·끝(tm, 홈과 같은 파란 바탕) ===== */
