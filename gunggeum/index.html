@@ -1367,7 +1367,7 @@ body{ word-break: keep-all; overflow-wrap: break-word; }
       <section class="pg-s pg-study" id="pgStudy"></section>
       <section class="pg-s pg-tm" id="pgTm"></section>
     </div>
-    <div class="sv-face" id="svFace"><div class="xm-snow" id="xmSnow" aria-hidden="true"></div><div class="xm-pc" id="xmPc" aria-hidden="true" hidden><svg class="xm-tree" viewBox="0 0 200 230" aria-hidden="true"><ellipse cx="100" cy="214" rx="96" ry="14" fill="#EAF4EE" opacity=".92"/><rect x="90" y="176" width="20" height="34" rx="4" fill="#7A5236"/><path d="M100 122 L164 188 Q100 204 36 188 Z" fill="#2F8F62"/><path d="M100 78 L152 142 Q100 156 48 142 Z" fill="#37A06F"/><path d="M100 36 L138 96 Q100 108 62 96 Z" fill="#41B07C"/><path d="M62 96 Q72 102 81 97 Q90 104 100 98 Q110 104 119 97 Q128 102 138 96 Q100 108 62 96Z" fill="#F4FAF6"/><path d="M48 142 Q60 149 71 143 Q82 151 100 144 Q118 151 129 143 Q140 149 152 142 Q100 156 48 142Z" fill="#F4FAF6"/><path d="M36 188 Q52 196 66 189 Q82 198 100 190 Q118 198 134 189 Q148 196 164 188 Q100 204 36 188Z" fill="#F4FAF6"/><path d="M100 10l6.200 13.800 15 1.600-11.200 10.100 3.200 14.800L100 42.600l-13.200 7.700 3.200-14.800-11.200-10.100 15-1.600z" fill="#F6C955"/><circle cx="88" cy="74" r="5" fill="#E8584C"/><circle cx="116" cy="84" r="4.500" fill="#F6C955"/><circle cx="76" cy="124" r="5.500" fill="#F6C955"/><circle cx="104" cy="118" r="5" fill="#E8584C"/><circle cx="130" cy="130" r="4.500" fill="#F4FAF6"/><circle cx="64" cy="170" r="5.500" fill="#E8584C"/><circle cx="96" cy="166" r="5" fill="#F4FAF6"/><circle cx="128" cy="174" r="5.500" fill="#F6C955"/></svg><div class="xm-tx"><span id="xmA"></span><b id="xmB"></b></div></div><div class="fc-grid" id="fcGrid">
+    <div class="sv-face" id="svFace"><div class="xm-snow" id="xmSnow" aria-hidden="true"></div><div class="xm-pc" id="xmPc" aria-hidden="true" hidden><div class="xm-tx"><span id="xmA"></span><b id="xmB"></b></div></div><div class="fc-grid" id="fcGrid">
       <section class="fc-t fc-clock" data-tile="cal"><div class="cl-l"><div class="fc-date" id="fcDate"></div><div class="fc-tip" id="fcTip"></div></div><div class="fc-time" id="fcTime"></div><div class="fc-tm" id="fcTm"></div></section>
       <section class="fc-t fc-wx" data-tile="wx" id="fcWx"></section>
       <section class="fc-t fc-feat" id="fcFeat"></section>
@@ -2490,7 +2490,7 @@ ${items.join('\n')}` }], { maxTokens: 2500 });
     const td = document.querySelector('#fcGrid .fc-todo'), ak = document.querySelector('#fcGrid .fc-app[data-tile="ask"]'), fr = $('svFace').getBoundingClientRect();
     if (!td || !ak || innerWidth < 900 || saverEl.classList.contains('skyback') || saverEl.classList.contains('study')) { pc.hidden = true; return; }
     const a = td.getBoundingClientRect(), b = ak.getBoundingClientRect(), gap = b.top - a.bottom;
-    if (gap < 196 || !a.width) { pc.hidden = true; return; }
+    if (gap < 132 || !a.width) { pc.hidden = true; return; }
     pc.hidden = false; pc.style.cssText = `left:${Math.round(a.left - fr.left)}px;width:${Math.round(a.width)}px;top:${Math.round(a.bottom - fr.top + 12)}px;height:${Math.round(gap - 24)}px`;
   }
   function newsDate() { const d = new Date(news.date + 'T00:00:00'); return `${d.getFullYear()}년 ${d.getMonth() + 1}월 ${d.getDate()}일 ${DAYS[d.getDay()]}요일`; }
@@ -6740,29 +6740,31 @@ html body #tbClock::before{content:"";position:absolute;left:-10px;right:-10px;t
   .nx-th span b{flex:none;font-weight:700;color:rgba(255,255,255,.66);font-variant-numeric:tabular-nums}
   .nx-th:active i{box-shadow:inset 0 0 0 3px #fff}
 }
-/* ===== v219: 크리스마스 철(12월 1~25일) ===== 바탕을 전나무 초록으로, 눈은 판 뒤에서 천천히, 할 일 아래 빈 자리에 트리와 남은 밤.
-   누르는 곳이 아니라서 판(상자)으로 그리지 않는다. 다른 화면(달력·날씨·신문·밤)은 그대로. */
-/* 시간대 벌(html[data-ds])을 그대로 따른다: 아침 밝은 전나무 → 낮 → 저녁 → 밤(잘 시간엔 가장 어둡게) */
-#saver.saver.face[data-season="xmas"]{--xm0:#2E6956;--xm1:#1F4B3F;--xm2:#1C4439;--xmg:.22}
-html[data-ds="day"] #saver.saver.face[data-season="xmas"]{--xm0:#27594A;--xm1:#1B4238;--xm2:#173A31;--xmg:.16}
-html[data-ds="eve"] #saver.saver.face[data-season="xmas"]{--xm0:#1D463A;--xm1:#14332B;--xm2:#112B25;--xmg:.10}
-html[data-ds="night"] #saver.saver.face[data-season="xmas"]{--xm0:#10281F;--xm1:#0C1F19;--xm2:#0A1A16;--xmg:.04}
-#saver.saver.face[data-season="xmas"],#saver.saver.face[data-season="xmas"] .sv-face{background-color:var(--xm2) !important}
-#saver.saver.face[data-season="xmas"] .sv-face::before{background:radial-gradient(1100px 700px at 16% -12%,rgba(255,232,180,var(--xmg)),rgba(0,0,0,0) 70%),linear-gradient(var(--xm0),var(--xm1) 44%,var(--xm2)) !important}
-html[data-ds="night"] #saver.saver.face[data-season="xmas"] .xm-snow{opacity:.5}
-html[data-ds="night"] #saver.saver.face[data-season="xmas"] .xm-pc{opacity:.7}
-#saver.saver.face[data-season="xmas"] .fc-t:not(.fc-wx){background-color:rgba(7,28,22,.26) !important}
+/* ===== v219: 크리스마스 철(12월 1~25일) ===== 바탕 전체가 겨울 숲 그림 한 장(bg/xmas-winter.jpg, v0 시안을 부모가 고름)이고 판은 그 위에 뜬 남색 유리.
+   시간대 벌(html[data-ds])에 따라 같은 그림에 어두운 막을 덧씌운다: 아침 → 낮 → 저녁 → 밤(잘 시간엔 가장 어둡게).
+   할 일 아래 빈 자리에는 그림의 오두막이 그대로 보이고, 남은 밤 수만 글자로 놓는다(누르는 곳이 아니라 판으로 그리지 않는다).
+   판에 backdrop-filter 는 쓰지 않는다(폴드4 부담). 다른 화면(달력·날씨·신문·밤)은 그대로. */
+#saver.saver.face[data-season="xmas"]{--xmv:rgba(16,26,60,.10);--xmg:rgba(26,40,84,.80);--xmc:#1B2B57}
+html[data-ds="day"] #saver.saver.face[data-season="xmas"]{--xmv:rgba(14,22,54,.20);--xmg:rgba(22,35,76,.82);--xmc:#182650}
+html[data-ds="eve"] #saver.saver.face[data-season="xmas"]{--xmv:rgba(10,16,42,.40);--xmg:rgba(15,24,58,.84);--xmc:#111B40}
+html[data-ds="night"] #saver.saver.face[data-season="xmas"]{--xmv:rgba(3,6,18,.72);--xmg:rgba(5,10,28,.86);--xmc:#070C1D}
+#saver.saver.face[data-season="xmas"],#saver.saver.face[data-season="xmas"] .sv-face{background-color:var(--xmc) !important}
+#saver.saver.face[data-season="xmas"] .sv-face::before{background:linear-gradient(var(--xmv),var(--xmv)),url('bg/xmas-winter.jpg') 0 -7.200vw / 119.300vw auto no-repeat var(--xmc) !important}
+#saver.saver.face[data-season="xmas"] .fc-t:not(.fc-wx){background-color:var(--xmg) !important}
+#saver.saver.face[data-season="xmas"] .fc-feat{background-color:color-mix(in srgb,var(--xmg) 55%,var(--xmc)) !important} /* 큰 글자 표지 뒤로는 그림이 거의 비치지 않게 */
 .xm-snow,.xm-pc{display:none}
 #saver.saver.face[data-season="xmas"] .xm-snow{display:block;position:absolute;inset:0;overflow:hidden;pointer-events:none}
 .xm-snow i{position:absolute;top:-12px;width:var(--s);height:var(--s);border-radius:50%;background:#fff;opacity:var(--o);filter:blur(1.2px);animation:xmFall var(--d) linear var(--w) infinite;will-change:transform}
 @keyframes xmFall{from{transform:translate3d(0,-2vh,0)}to{transform:translate3d(var(--x),104vh,0)}}
 @media (prefers-reduced-motion:reduce){.xm-snow i{animation:none;top:auto;bottom:calc(var(--o) * 100%)}}
-#saver.saver.face[data-season="xmas"] .xm-pc:not([hidden]){display:flex;position:absolute;align-items:flex-end;gap:28px;padding:0 40px;box-sizing:border-box;pointer-events:none}
-.xm-tree{flex:none;height:100%;max-height:210px;width:auto;filter:drop-shadow(0 0 26px rgba(255,214,120,.22))}
-.xm-tx{display:flex;flex-direction:column;padding-bottom:18px;min-width:0}
-.xm-tx span{font-size:24px;line-height:32px;font-weight:600;letter-spacing:-.01em;color:rgba(255,255,255,.82)}
-.xm-tx b{font-size:60px;line-height:72px;font-weight:800;letter-spacing:-.03em;color:#fff;white-space:nowrap}
-.xm-tx b.s{font-size:44px;line-height:60px}
+html[data-ds="night"] #saver.saver.face[data-season="xmas"] .xm-snow{opacity:.4}
+#saver.saver.face[data-season="xmas"] .xm-pc:not([hidden]){display:block;position:absolute;box-sizing:border-box;padding:6px 0 0 40px;pointer-events:none}
+.xm-tx{display:inline-flex;flex-direction:column;position:relative}
+.xm-tx::before{content:"";position:absolute;inset:-34px -70px -40px -60px;background:radial-gradient(closest-side,rgba(10,18,44,.62),rgba(10,18,44,.34) 58%,rgba(10,18,44,0));z-index:-1}
+.xm-tx span{font-size:24px;line-height:32px;font-weight:600;letter-spacing:-.01em;color:rgba(255,255,255,.9);text-shadow:0 1px 10px rgba(6,12,30,.6)}
+.xm-tx b{font:700 56px/68px var(--ds-buri, "MaruBuri", serif);letter-spacing:-.03em;color:#fff;white-space:nowrap;text-shadow:0 2px 16px rgba(6,12,30,.6)}
+.xm-tx b.s{font-size:46px;line-height:60px}
+html[data-ds="night"] #saver.saver.face[data-season="xmas"] .xm-tx{opacity:.82}
 </style>
 <style id="tm218">
 /* ===== v218 타이머: 고르기(tmp, 밝은 안쪽 화면) · 도는 중·끝(tm, 홈과 같은 파란 바탕) ===== */
