@@ -1,0 +1,110 @@
+{
+ "ep": 69,
+ "date": "2026-12-27",
+ "topic": "양파와 눈물",
+ "field": "과학",
+ "cat": "먹을거리",
+ "home": {
+  "f": "양파를 썰면 왜 눈물이 날까?",
+  "q": "양파를 차갑게 하면 덜 따가울까?",
+  "tag": "먹을거리 · 양파"
+ },
+ "cover": {
+  "h": "양파를 썰면<br>왜 눈물이<br>날까?",
+  "label": "동그란 양파"
+ },
+ "scenes": [
+  {
+   "k": "양파 속",
+   "h": "썰면 작은 방들이<br>터져 버린다",
+   "b": "양파는 <em>세포</em>라는 아주 작은 방들로 되어 있어. 칼로 썰면 그 방들이 잘려서 터져.",
+   "step": "썰어 보기",
+   "cap": "잘린 자리에서 터진 세포들"
+  },
+  {
+   "k": "따가운 기체",
+   "h": "섞이면서 따가운<br>기체가 생긴다",
+   "b": "방 속에 따로 있던 것들이 섞여 따가운 <em>기체</em>가 생겨. 금세 공기 속으로 퍼져 눈에 닿아.",
+   "step": "퍼뜨려 보기",
+   "cap": "썬 양파에서 피어오르는 기체"
+  },
+  {
+   "k": "눈물",
+   "h": "눈물이 흘러나와<br>씻어 내려 한다",
+   "b": "기체가 눈의 물기와 만나면 눈이 따가워져. 눈은 그걸 씻어 내려고 <em>눈물</em>을 내보내.",
+   "step": "씻어 내기",
+   "cap": "기체를 씻어 내는 눈물방울"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "양파를 썰면 작은<br>세포들이 터진다.",
+   "세포 속 것들이 섞여<br>따가운 기체가 생긴다.",
+   "눈은 눈물을 내어<br>기체를 씻어 낸다."
+  ],
+  "words": [
+   [
+    "세포",
+    "생물의 몸을 이루는 작은 방"
+   ],
+   [
+    "기체",
+    "공기처럼 퍼져 떠다니는 것"
+   ],
+   [
+    "눈물",
+    "눈을 적시고 씻어 주는 물"
+   ]
+  ]
+ },
+ "end": {
+  "q": "양파를 차갑게 하면 덜 따가울까?",
+  "a": "덜 따가울 수 있대. 차가우면 따가운 기체가 덜 날아오른다고 봐.",
+  "h": "썰지 않은<br>양파 냄새를<br>맡아 봐.",
+  "btn": "답 보기"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single whole round yellow onion with papery golden-brown skin, a little dry tuft of roots at the bottom and a short pointed dry neck at the top, centered, large, with one half-peeled flake of papery skin curling away to show the smooth pearly white layer beneath, soft warm light, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. No rectangular frame or border, no fog or grey cloud shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A magnified look inside an onion, like a friendly science picture book: on the left a yellow onion with golden-brown papery skin cut in half on a wooden board, showing its pearly white rings. From it a big round magnifying-glass-like circle opens on the right, filling most of the picture, showing onion tissue hugely enlarged: neat rows of long box-shaped translucent pearly-white cells fitted together like bricks, each with a tiny round dot inside. A clean straight cut line runs through the middle of the cells, and along the cut the cells are broken open, with tiny pale yellow-green droplets spilling out of them. Pearl white, golden brown and soft spring green palette. Accurate, uncluttered. No knife. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. No rectangular frame or border, no fog or grey cloud shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A kitchen still life seen from the side: on a round wooden cutting board lies a yellow onion with golden-brown papery skin, cut in half so the pearly white rings face the viewer, with a small pile of chopped white onion pieces beside it and a kitchen knife resting flat on the board. From the freshly cut onion, delicate translucent pale yellow-green wisps of vapor curl and drift upward in graceful spirals, rising high toward the top of the picture, glowing softly. Pearl white, golden brown and luminous pale green palette, warm side light. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. No rectangular frame or border, no fog or grey cloud shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A poetic picture of tears washing away onion vapor: at the bottom centre a small yellow onion with golden-brown papery skin cut in half on a wooden board, pearly white rings showing. Thin pale yellow-green wisps of vapor rise from it. In the upper and middle part of the picture, several big, clear, shining sky-blue teardrops fall like gentle rain, large and glossy with bright highlights, and where the teardrops pass through the green wisps the wisps dissolve and vanish into tiny sparkles. The teardrops are the stars of the picture. Clear aqua blue, pearl white and pale green palette, fresh and clean feeling. No eyes. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. No frame, no border, no fog or grey cloud shapes. The whole background is one even deep night-navy colour (#172650), the same navy in every corner; keep every important element inside the central 75% of the frame, nothing touches the edges. A cozy still life on a small round wooden tray seen from the front, floating in the navy: in the middle a glass bowl filled with ice cubes with one whole yellow onion with golden-brown papery skin sitting in the ice, tiny frost sparkles and a faint cool blue mist around it; on the left a small wicker basket holding three more whole yellow onions; on the right a small glowing candle lantern. Whole uncut onions only. Cool icy blue, golden brown and warm honey palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos. (두 번째 그림: 첫 그림은 선반이 화면 끝까지 닿아 다시 그림)"
+ },
+ "src": [
+  {
+   "claim": "양파는 세포로 되어 있고, 썰면 세포들이 잘린다",
+   "url": "https://askdruniverse.wsu.edu/2016/08/22/onions-make-us-cry/",
+   "note": "워싱턴주립대 Ask Dr. Universe: 'when we cut up an onion, we also cut up a bunch of the cells.', 'Cutting the onion breaks open different parts in the cell and releases chemicals into the air.'"
+  },
+  {
+   "claim": "세포가 다치면 따로 있던 것들이 섞이며 눈을 따갑게 하는 물질이 생긴다",
+   "url": "https://edu.rsc.org/magnificent-molecules/propanethial-s-oxide/3010038.article",
+   "note": "영국왕립화학회: 'onions only produce propanethial-S-oxide when their cells are damaged', 'little biological bags filled with alliinase open', 'mixing together chemicals and triggering a reaction that produces the stinging substance'"
+  },
+  {
+   "claim": "그 물질은 금세 기체가 되어 공기 속으로 퍼져 눈에 닿는다",
+   "url": "https://theconversation.com/why-onions-make-us-cry-and-why-some-dont-84486",
+   "note": "'Its volatility means that, once it's released, it quickly evaporates and finds its way into our eyes.' 미국 의회도서관(loc.gov/everyday-mysteries)도 'gets into the air and comes in contact with our eyes'"
+  },
+  {
+   "claim": "기체가 눈의 물기와 만나면 눈이 따가워지고, 눈은 씻어 내려고 눈물을 낸다",
+   "url": "https://edu.rsc.org/magnificent-molecules/propanethial-s-oxide/3010038.article",
+   "note": "'When propanethial-S-oxide comes into contact with the surface of the eye, it reacts with water to create an acid that stimulates a nervous response, triggering tears to wash the irritant away.' (어떤 산이 되는지는 자료마다 달라 '따가워져'로만 씀)"
+  },
+  {
+   "claim": "양파를 차갑게 하면 따가운 기체가 덜 날아올라 덜 따가울 수 있다",
+   "url": "https://edu.rsc.org/magnificent-molecules/propanethial-s-oxide/3010038.article",
+   "note": "'cooling your onions prior to chopping, which might help to reduce the volatility of their tear-inducing gas.' — 'might'여서 '~수 있대, ~고 봐'로 씀. The Conversation: 'Slowing the reaction can be achieved by putting your onions in the fridge or freezer before chopping.'"
+  },
+  {
+   "claim": "썰지 않은 양파는 따가운 기체를 내지 않는다(집에서 해 보기)",
+   "url": "https://edu.rsc.org/magnificent-molecules/propanethial-s-oxide/3010038.article",
+   "note": "'onions only produce propanethial-S-oxide when their cells are damaged'"
+  },
+  {
+   "claim": "세포는 생물의 몸을 이루는 작은 방(낱말 풀이)",
+   "url": "https://askdruniverse.wsu.edu/2016/08/22/onions-make-us-cry/",
+   "note": "양파가 세포들로 이루어져 있다는 설명에서 풀어 씀. 낱말 뜻풀이 자체는 사전 페이지를 따로 열어 확인하지 못함"
+  }
+ ]
+}
