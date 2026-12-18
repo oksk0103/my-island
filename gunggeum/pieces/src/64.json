@@ -1,0 +1,105 @@
+{
+ "ep": 64,
+ "date": "2026-12-22",
+ "topic": "비눗방울",
+ "field": "과학",
+ "cat": "물의 힘",
+ "home": {
+  "f": "비눗방울은 왜 늘 동그랄까?",
+  "q": "네모난 틀로 불면 네모가 될까?",
+  "tag": "물의 힘 · 비눗방울"
+ },
+ "cover": {
+  "h": "비눗방울은<br>왜 늘<br>동그랄까?",
+  "label": "비눗방울"
+ },
+ "scenes": [
+  {
+   "k": "얇은 막",
+   "h": "비눗방울은<br>얇은 물 막이다",
+   "b": "비눗방울은 비눗물로 된 아주아주 얇은 <em>막</em>이야. 공기가 그 막 안에 들어 있어.",
+   "step": "속 들여다보기",
+   "cap": "얇은 막 속에 든 공기"
+  },
+  {
+   "k": "당기는 힘",
+   "h": "막은 늘<br>오므라들려 한다",
+   "b": "막은 부푼 풍선처럼 팽팽하게 당겨져 있어. <em>표면장력</em>이라는 이 힘이 겉을 작게 줄이려 해.",
+   "step": "불어 보기",
+   "cap": "길게 늘어났다 동그래진 방울"
+  },
+  {
+   "k": "공 모양",
+   "h": "겉이 가장 작은<br>모양이 공이다",
+   "b": "같은 공기를 쌀 때 겉이 가장 작은 모양이 <em>공</em>이야. 그래서 비눗방울은 늘 동그래.",
+   "step": "띄워 보기",
+   "cap": "크기는 달라도 모두 동그란 방울"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "비눗방울은 공기를 싼<br>얇은 비눗물 막이다.",
+   "막은 겉을 줄이려고<br>늘 오므라든다.",
+   "겉이 가장 작은 모양이<br>공이라서 동그랗다."
+  ],
+  "words": [
+   [
+    "막",
+    "겉을 얇게 싸고 있는 것"
+   ],
+   [
+    "표면장력",
+    "물의 겉이 작게 줄어들려는 힘"
+   ],
+   [
+    "공 모양",
+    "어디서 봐도 동그란 모양"
+   ]
+  ]
+ },
+ "end": {
+  "q": "네모난 틀로 불면 네모가 될까?",
+  "a": "아니, 틀이 어떤 모양이어도 방울은 동그래. 막이 겉을 가장 작게 줄이거든.",
+  "h": "비눗방울을 불어<br>어떤 모양인지<br>살펴봐.",
+  "btn": "답 보기"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single big perfectly round soap bubble centered, large, filling most of the picture: a thin glassy sphere with a bright rim, shimmering rainbow sheen of pink, turquoise, gold and violet swirling over its surface, two soft white window-shaped highlights, the inside softly tinted pale pearly blue-pink so the whole ball looks solid and luminous, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette with soft cloudy edges, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A close-up of one very large round soap bubble resting gently on the open top of a small glass jar of pale soapy water, standing on a wooden table. The bubble is a perfect sphere, its skin drawn as a very thin, delicate glassy film with a fine bright rim and soft rainbow sheen of pink, turquoise and gold, and the inside is clearly empty clear air through which we see a small warm candle-like lantern glow behind it. A round-loop yellow bubble wand leans against the jar, a few tiny drops of soapy water on the table. Warm honey and turquoise palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos. (저장할 때 가운데 82%만 잘라 키움)",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette with soft cloudy edges, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A big close side view of a yellow round-loop bubble wand on the left, standing upright in a small jar, with a soap film being blown out of the ring toward the right: the film bulges out as a long, wobbly, stretched sausage-shaped bubble still attached to the ring, like a stretched rubber balloon skin, with rainbow sheen of pink, turquoise and gold. Just to the right of it floats one small bubble that has already pinched off and pulled itself into a perfect round ball. A soft breeze shown only by a few drifting dandelion seeds. Cool teal and violet palette with gold highlights. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette with soft cloudy edges, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A wide night meadow under a full round moon: about nine soap bubbles of very different sizes float up over tall grass and small white flowers, and every single bubble is a perfect round sphere, each with a thin bright rim and rainbow sheen of pink, turquoise and gold, the largest bubble big in the foreground reflecting the round moon. A few fireflies. Moss green, moonlight silver and soft pink palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette with soft cloudy edges, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A cozy windowsill at dusk seen from the front: a shallow blue bowl of soapy water in the middle, and standing in it two bubble wands made of bent wire, one with a clearly square loop and one with a clearly star-shaped loop. Above them float four soap bubbles that are all perfectly round spheres with rainbow sheen of pink, turquoise and gold. A small potted plant on the left, window behind with an evening sky and first stars. Warm honey, plum and navy palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos. (저장할 때 가운데 86%만 잘라 키움)"
+ },
+ "src": [
+  {
+   "claim": "비눗방울은 비눗물로 된 얇은 막이고 그 안에 공기가 들어 있다",
+   "url": "https://www.scientificamerican.com/article/blow-the-biggest-bubbles/",
+   "note": "'A bubble is a thin film of soapy water filled with air.' 막은 비누 분자 두 겹 사이에 물 분자 한 겹이 낀 세 겹"
+  },
+  {
+   "claim": "비눗방울 속에는 공기가 갇혀 있다",
+   "url": "https://www.cmosc.org/the-science-of-bubbles-for-kids/",
+   "note": "오렌지카운티 어린이박물관: 'A soap bubble is just air molecules trapped inside soap and water molecules.'"
+  },
+  {
+   "claim": "막은 부푼 풍선(고무)처럼 팽팽하게 당겨져 있고, 그 힘이 표면장력이다",
+   "url": "https://sethna.lassp.cornell.edu/SimScience/membranes/intermediate/essay/why_bubbles_round1.html",
+   "note": "코넬대 SimScience: 'The surface tension of a bubble is like the stretch of a balloon.'"
+  },
+  {
+   "claim": "표면장력은 겉넓이를 가장 작게 줄이려고 한다",
+   "url": "https://van.physics.illinois.edu/ask/listing/2222",
+   "note": "일리노이대 물리학과: 'surface tension, which you can think of as the force within a surface' — 막이 겉넓이를 가장 작게 하려 한다. 'this shape gives it the smallest surface area'"
+  },
+  {
+   "claim": "같은 양의 공기를 쌀 때 겉넓이가 가장 작은 모양이 공이고, 그래서 비눗방울이 동그랗다",
+   "url": "https://annex.exploratorium.edu/ronh/bubbles/shape_of_bubbles.html",
+   "note": "익스플로러토리엄: 'the tension in the bubble skin tries to shrink the bubble into a shape with the smallest possible surface area for the volume of air it contains', 'That shape happens to be a sphere.' 부피 1세제곱인치일 때 공의 겉넓이가 표에서 가장 작음(4.84)"
+  },
+  {
+   "claim": "틀(불개)이 어떤 모양이어도 비눗방울은 동그란 공 모양이 된다",
+   "url": "https://www.cmhouston.org/classroom-curriculum/wanderful-bubbles",
+   "note": "휴스턴 어린이박물관: 'no matter the shape of the wand, the bubbles always turn out as spheres!' (이 쪽에 까닭 설명은 없음 — 까닭은 위 익스플로러토리엄 근거)"
+  }
+ ]
+}

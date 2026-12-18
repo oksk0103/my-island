@@ -1,0 +1,105 @@
+{
+ "ep": 65,
+ "date": "2026-12-23",
+ "topic": "번개와 천둥",
+ "field": "과학",
+ "cat": "날씨",
+ "home": {
+  "f": "천둥은 왜 번개보다 늦게 올까?",
+  "q": "천둥은 얼마나 멀리까지 들릴까?",
+  "tag": "날씨 · 번개와 천둥"
+ },
+ "cover": {
+  "h": "천둥은 왜<br>번개보다<br>늦게 올까?",
+  "label": "번개 치는 구름"
+ },
+ "scenes": [
+  {
+   "k": "천둥",
+   "h": "번개가 공기를<br>달궈 천둥이 난다",
+   "b": "번개가 지나가면 공기가 뜨거워져 갑자기 <em>부풀어</em>. 그때 나는 큰 소리가 천둥이야.",
+   "step": "번개 보기",
+   "cap": "번개 둘레로 부푸는 공기"
+  },
+  {
+   "k": "빠르기",
+   "h": "빛은 소리보다<br>훨씬 빠르다",
+   "b": "빛은 1초에 <em>30만</em> 킬로미터쯤 가. 소리는 1초에 340미터쯤 가서 훨씬 느려.",
+   "step": "견줘 보기",
+   "cap": "번쩍, 먼저 닿은 번개 빛"
+  },
+  {
+   "k": "초 세기",
+   "h": "천둥은 3초에<br>1킬로미터쯤 온다",
+   "b": "그래서 천둥이 늦게 들려. 번개를 보고 <em>초</em>를 세어 봐. 3초마다 1킬로미터쯤 떨어진 거야.",
+   "step": "초 세기",
+   "cap": "창밖 멀리서 번쩍이는 번개"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "번개가 공기를 달궈<br>천둥소리가 난다.",
+   "빛은 소리보다<br>훨씬 빠르다.",
+   "천둥은 3초에<br>1킬로미터쯤 온다."
+  ],
+  "words": [
+   [
+    "천둥",
+    "번개가 칠 때 나는 큰 소리"
+   ],
+   [
+    "빠르기",
+    "1초에 얼마나 멀리 가는지"
+   ],
+   [
+    "킬로미터",
+    "1000미터를 묶은 길이"
+   ]
+  ]
+ },
+ "end": {
+  "q": "천둥은 얼마나 멀리까지 들릴까?",
+  "a": "15킬로미터쯤까지 들려. 그보다 멀면 번개가 보여도 소리는 잘 안 들려.",
+  "h": "번개가 번쩍하면<br>집 안에서 초를<br>세어 봐.",
+  "btn": "답 보기"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single big puffy storm cloud centered, large, filling most of the picture: a plump rounded thundercloud painted in soft violet-grey and slate blue with paler lilac-white billowing tops, and one bright golden-white zigzag lightning bolt with a soft glow coming down out of its underside, the cloud's belly lit warm yellow around the bolt, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, no rain, nothing else. No text, no letters, no people, no hands, no faces, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette with soft cloudy edges, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A dramatic but friendly close view of a big puffy violet-grey thundercloud at the top, with one large, bright golden-white branching lightning bolt striking down through the middle of the picture toward distant low hills. Around the bolt the air glows in a hot halo of pale gold and soft orange, and faint soft rounded ripples of lighter air spread outward from the bolt on both sides like gentle rings, suggesting the air puffing outward. Thin slanting rain. Violet, slate blue and hot gold palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos. (저장할 때 가운데 94%만 잘라 키움)",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette with soft cloudy edges, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A very wide landscape seen from far away: on the far left horizon, small and distant, a violet-grey thundercloud with a tiny golden-white lightning bolt over far mountains. A long calm lake stretches across the middle of the picture all the way to the right foreground, where a small cottage with a red roof stands on a grassy hill with one round tree. The flash has already lit everything: the whole lake surface shines with a long pale gold reflection, and the cottage walls, the tree and the hill are brightly rim-lit with pale golden light on the side facing the storm. Teal, deep green and pale gold palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos. (저장할 때 가운데 94%만 잘라 키움)",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette with soft cloudy edges, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. View from inside a cozy warm room looking out through a large rain-streaked window with a wooden frame: far away over dark rooftops and hills a small violet-grey thundercloud with a small golden-white lightning bolt. On the wide wooden windowsill in the foreground sits a brass sand hourglass with sand trickling down, next to a round orange tabby cat seen from behind, sitting and watching the storm, tail hanging down, two pointed ears. A soft warm lamp glow from the right, a striped curtain. Warm amber, rust and rainy blue palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos. (저장할 때 가운데 86%만 잘라 키움)",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette with soft cloudy edges, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A quiet night landscape after rain: in the foreground a small cottage with a red roof and warmly glowing yellow windows on a grassy hill, puddles reflecting the light. Very far away on the horizon a tiny violet-grey thundercloud flickers with a faint silent glow of pale gold inside it, no bolt, and above the cottage the sky has cleared to show stars. Deep green, plum and warm yellow palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos. (저장할 때 가운데 92%만 잘라 키움)"
+ },
+ "src": [
+  {
+   "claim": "번개가 지나가면 공기가 뜨거워져 갑자기 부풀고, 그때 나는 소리가 천둥이다",
+   "url": "https://www.weather.gov/safety/lightning-science-thunder",
+   "note": "미국 기상청(NWS): 'Thunder is created when lightning passes through the air.', 'The lightning discharge heats the air rapidly and causes it to expand.', 'This rapid expansion and contraction creates the sound wave that we hear as thunder.'"
+  },
+  {
+   "claim": "번개에 달궈진 공기가 빠르게 부풀며 천둥이 된다",
+   "url": "https://www.nssl.noaa.gov/education/svrwx101/lightning/",
+   "note": "NOAA 국립폭풍연구소: 'This causes the air to rapidly expand, creating a sound wave known as thunder.'"
+  },
+  {
+   "claim": "빛은 1초에 30만 킬로미터쯤, 소리는 1초에 340미터쯤 간다",
+   "url": "https://www.hko.gov.hk/en/education/weather/meteorology-basics/00021-why-does-lightning-always-come-before-thunder.html",
+   "note": "홍콩천문대: 'light at a speed of around 300,000,000 meters per second', 'sound which moves at 340 meters per second'. 번개와 천둥은 'occur at almost the same time'"
+  },
+  {
+   "claim": "빛은 1초에 30만 킬로미터를 간다(소리는 훨씬 느리다)",
+   "url": "https://www.canada.ca/en/environment-climate-change/services/lightning/science/how-thunder-sounds.html",
+   "note": "캐나다 환경기후변화부: 'Light travels at 300,000 km/second, whereas sound travels at 0.3 km/sec.'"
+  },
+  {
+   "claim": "번개를 본 뒤 초를 세면 3초마다 1킬로미터쯤 떨어진 것이다",
+   "url": "https://www.hko.gov.hk/en/education/weather/meteorology-basics/00021-why-does-lightning-always-come-before-thunder.html",
+   "note": "'by counting the seconds between the flash and the thunder and dividing the number by 3 … distance from the thunderstorm in kilometers', 1000미터 떨어지면 'the thunder arrives only after about 3 seconds'. NWS도 같은 방법(5초에 1마일)"
+  },
+  {
+   "claim": "천둥은 15킬로미터쯤까지 들리고 그보다 멀면 잘 들리지 않는다",
+   "url": "https://www.hko.gov.hk/en/education/weather/meteorology-basics/00021-why-does-lightning-always-come-before-thunder.html",
+   "note": "'Typically, thunder is seldom heard beyond 15 kilometers from the storm.' NWS는 'only about 10 miles(약 16km)'. 다만 NOAA NSSL 쪽은 25마일까지라고 적어 기관마다 숫자가 다름 — '쯤'으로 씀"
+  }
+ ]
+}
