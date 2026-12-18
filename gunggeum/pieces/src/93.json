@@ -1,0 +1,25 @@
+{"ep": 93, "date": "2026-12-22", "topic": "동지 팥죽", "field": "국어", "cat": "우리 문화",
+ "home": {"f": "동지에는 왜 팥죽을 먹을까?", "q": "동지가 지나면 낮은 어떻게 될까?", "tag": "우리 문화 · 동지 팥죽"},
+ "cover": {"h": "동지에는<br>왜 팥죽을<br>먹을까?", "label": "동지 팥죽"},
+ "scenes": [
+  {"k": "동지", "h": "동지는 밤이<br>가장 긴 날이다", "b": "<em>동지</em>는 한 해 가운데 밤이 가장 길고 낮이 가장 짧은 날이야. 해마다 12월 22일쯤 찾아와.", "step": "긴 밤 보기", "cap": "해가 일찍 진 동짓날 밤"},
+  {"k": "팥죽", "h": "붉은 팥으로<br>죽을 쑨다", "b": "동짓날엔 붉은 팥을 삶아 팥죽을 쒀. 찹쌀을 동글게 빚은 <em>새알심</em>도 퐁당퐁당 넣지.", "step": "죽 쑤기", "cap": "가마솥에서 끓는 팥죽과 새알심"},
+  {"k": "붉은빛", "h": "붉은빛이 나쁜<br>기운을 쫓는다", "b": "옛사람들은 팥의 <em>붉은빛</em>이 나쁜 기운을 쫓는다고 믿었어. 그래서 팥죽을 먹고 집 곳곳에도 놓아두었대.", "step": "놓아 보기", "cap": "장독대와 대문 앞에 놓은 팥죽"}],
+ "sum": {"lines": ["동지는 한 해 가운데<br>밤이 가장 긴 날이다.", "붉은 팥으로 죽을 쑤고<br>새알심을 넣는다.", "팥의 붉은빛이 나쁜<br>기운을 쫓는다고 믿었다."],
+  "words": [["동지", "한 해 가운데 밤이 가장 긴 날"], ["새알심", "찹쌀을 동글게 빚어<br>팥죽에 넣는 것"], ["작은설", "동지를 달리 부르는 이름"]]},
+ "end": {"q": "동지가 지나면 낮은 어떻게 될까?", "a": "다음 날부터 낮이 조금씩 길어져. 동지를 작은설이라고도 불렀어.", "h": "오늘 해가<br>언제 지는지<br>창밖을 봐.", "btn": "답 보기"},
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single round Korean brass bowl of dark reddish-brown red bean porridge (patjuk) centered, large, seen from a three-quarter view from above, with several small round white rice-ball dumplings floating on the porridge, gentle wisps of warm steam rising, warm golden rim light on the bowl, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No spoon. No text, no letters, no people, no hands, no logos.",
+  "s0": "[고정 앞머리] A quiet snowy Korean village on the longest winter night: three small thatched-roof houses with warm orange light glowing in their paper windows, snow on the roofs and stone walls, a bare persimmon tree with a few orange persimmons and one black-and-white magpie perched on a branch, a large pale crescent moon and many stars in a very wide dark sky that takes up more than half of the picture, the last thin band of orange sunset low on the horizon behind far hills. Cool blue, violet and warm orange palette. [고정 끝]",
+  "s1": "[고정 앞머리] Close view of a big black iron Korean cauldron (gamasot) set in a clay stove with a cozy orange wood fire glowing underneath, the cauldron lid off and full of thick dark reddish-brown red bean porridge gently bubbling, many small round white rice-ball dumplings floating in it, a wooden ladle resting in the pot, soft steam curling up; beside the stove a woven basket full of small dark red adzuki beans and a wooden tray with a neat row of small round white rice-ball dumplings. Warm red-brown, ember orange and cream palette. [고정 끝]",
+  "s2": "[고정 앞머리] A snowy Korean courtyard at night: in the foreground a group of big brown glazed earthenware jars (onggi) on a low stone platform with caps of snow, and on the flat lid of the nearest jar sits a round brass bowl of dark reddish-brown red bean porridge with small white rice-ball dumplings, softly glowing with a warm red-gold light and steam like a small lantern; behind, a wooden gate with a tiled roof and a second small bowl of the same porridge on the stone step by the gate, a fluffy white Korean Jindo dog sitting calmly beside the jars looking at the bowl, gentle snowflakes falling. Deep indigo, warm red and gold palette. [고정 끝]",
+  "end": "[고정 앞머리] A bright winter sunrise: a big round golden sun rising over soft snowy hills, sending warm peach and gold light across the snow, one small thatched-roof house with a thin line of chimney smoke, a bare persimmon tree with a black-and-white magpie perched on top greeting the sun, long soft blue shadows on the snow. Peach, gold and pale blue palette. [고정 끝]"},
+ "src": [
+  {"claim": "동지는 한 해 가운데 밤이 가장 길고 낮이 가장 짧은 날이다", "url": "https://encykorea.aks.ac.kr/Article/E0016784", "note": "한국민족문화대백과 '동지': '일 년 중 밤이 가장 길고 낮이 가장 짧은 날이다'"},
+  {"claim": "해마다 12월 22일쯤 찾아온다", "url": "https://encykorea.aks.ac.kr/Article/E0016784", "note": "같은 글: 24절기 중 스물두 번째, 양력 12월 22일경. 한국민속대백과(folkency.nfm.go.kr/topic/detail/6639)는 '양력 12월 22일이나 23일 무렵'"},
+  {"claim": "동짓날엔 붉은 팥을 삶아 팥죽을 쑨다", "url": "https://encykorea.aks.ac.kr/Article/E0059790", "note": "한국민족문화대백과 '동지팥죽': '동짓날 붉은팥을 삶아 거른 팥물에 쌀을 넣고 쑨 죽'"},
+  {"claim": "찹쌀을 동글게 빚은 새알심을 넣는다", "url": "https://encykorea.aks.ac.kr/Article/E0016784", "note": "'동지': 팥을 고아 죽을 쑤고 찹쌀 단자를 넣는데 이 단자를 '새알심'이라 부른다. '동지팥죽' 글에도 새알심(찹쌀경단)"},
+  {"claim": "옛사람들은 팥의 붉은빛이 나쁜 기운을 쫓는다고 믿었다", "url": "https://encykorea.aks.ac.kr/Article/E0016784", "note": "'팥은 붉은 양색이라 음귀를 쫓는 효과가 있다고 믿었다'. 한국민속대백과: '팥죽의 붉은색이 벽사색이기 때문'. 귀신은 무섭지 않게 '나쁜 기운'으로 바꿔 씀(믿음이므로 '~라고 믿었어')"},
+  {"claim": "팥죽을 먹고 집 곳곳에도 놓아두었다", "url": "https://encykorea.aks.ac.kr/Article/E0016784", "note": "팥죽을 사당에 올리고 방, 장독, 헛간 등 집안 여러 곳에 놓았다. 대문·벽에 뿌리기도 했으나 원고에는 '놓아두었대'만 씀. 그림의 장독대·대문 앞 그릇은 이 풍습을 보여 주는 것"},
+  {"claim": "동지 다음 날부터 낮이 조금씩 길어진다", "url": "https://encykorea.aks.ac.kr/Article/E0016784", "note": "동지 다음 날부터 밤이 짧아지고 낮이 길어진다"},
+  {"claim": "동지를 작은설이라고도 불렀다", "url": "https://encykorea.aks.ac.kr/Article/E0016784", "note": "『동국세시기』에 '아세(亞歲)', 민간에서는 '작은 설'. 한국민속대백과: '동지를 일명 작은설, 아세, 지일이라고도 한다'"}]}
