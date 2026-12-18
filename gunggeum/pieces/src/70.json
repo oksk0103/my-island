@@ -1,0 +1,120 @@
+{
+ "ep": 70,
+ "date": "2026-12-28",
+ "topic": "달 구덩이",
+ "field": "과학",
+ "cat": "하늘",
+ "home": {
+  "f": "달에는 왜 구덩이가 많을까?",
+  "q": "지구에는 왜 구덩이가 적을까?",
+  "tag": "하늘 · 달 구덩이"
+ },
+ "cover": {
+  "h": "달에는 왜<br>구덩이가<br>많을까?",
+  "label": "구덩이 많은 달"
+ },
+ "scenes": [
+  {
+   "k": "우주 돌",
+   "h": "우주 돌이 부딪쳐<br>구덩이가 생긴다",
+   "b": "우주를 떠돌던 돌덩이가 달에 꽝 부딪쳐. 그릇처럼 움푹 팬 그 자리를 <em>크레이터</em>라고 해.",
+   "step": "떨어뜨리기",
+   "cap": "달에 부딪치는 우주 돌"
+  },
+  {
+   "k": "달의 땅",
+   "h": "달에는 공기도<br>비바람도 없다",
+   "b": "달에는 <em>공기</em>가 거의 없어. 그래서 바람도 안 불고 비도 안 와.",
+   "step": "달 둘러보기",
+   "cap": "바람도 구름도 없는 달의 땅"
+  },
+  {
+   "k": "그대로",
+   "h": "한번 생긴 구덩이는<br>지워지지 않는다",
+   "b": "깎아 낼 비바람이 없으니 구덩이가 <em>그대로</em> 남아. 그렇게 쌓여 수천 개도 넘게 보여.",
+   "step": "오래 기다리기",
+   "cap": "크고 작은 구덩이가 가득한 달"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "우주 돌이 부딪쳐<br>구덩이가 생긴다.",
+   "달에는 공기도<br>비바람도 없다.",
+   "구덩이가 지워지지 않고<br>그대로 쌓인다."
+  ],
+  "words": [
+   [
+    "크레이터",
+    "돌이 부딪쳐 움푹 팬 구덩이"
+   ],
+   [
+    "공기",
+    "지구를 둘러싼 기체"
+   ],
+   [
+    "비바람",
+    "비와 바람. 땅을 조금씩 깎는다"
+   ]
+  ]
+ },
+ "end": {
+  "q": "지구에는 왜 구덩이가 적을까?",
+  "a": "지구에도 돌이 떨어졌어. 비바람과 움직이는 땅이 거의 다 지웠대.",
+  "h": "밀가루 위에<br>작은 돌을 톡<br>떨어뜨려 봐.",
+  "btn": "답 보기"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single full Moon centered, large, a perfect round ball filling most of the picture, warm cream and soft silver-grey surface covered with many round bowl-shaped craters of different sizes, each with a raised rim and a little shadow inside, a few slightly darker warm-grey smooth patches, a soft pale glow on its edge, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos. No stars.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette with soft cloudy edges, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A close view of the Moon's curved cream and silver-grey dusty ground in the lower half. A rugged brown-grey space rock has just struck the ground in the middle: a bright warm golden flash at the impact point, and a fan of pale dust and small pebbles spraying up and outward in all directions, a fresh round bowl-shaped hollow with a raised rim forming around it. Behind the rock a short faint glowing trail slants down from the upper left of the dark starry sky. A couple of older small round craters nearby. Cream, silver-grey and warm gold palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette with soft cloudy edges, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A wide, perfectly still landscape on the Moon seen from a low hill looking down across a plain of dry cream and silver-grey dust. The plain is pitted with several round holes scooped down into the ground, like dents pressed into soft sand with a spoon: each is a hollow bowl going below ground level, with its far inner wall lit cream and its near inner wall in soft grey-lavender shadow, and only a very slight soft lip at the edge. They are holes, not raised rings, not walls, not platforms, not cones. A few small sharp grey rocks with crisp shadows. Black-navy sky with tiny still stars and absolutely no clouds; a small blue-and-white Earth hangs at upper right, half lit. No rain, no wind, no haze, no water, no plants: crisp, dry, silent, unmoving. Cool silver, cream and soft lavender palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos. No spacecraft, no flags. (세 번째 그림을 씀)",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette with soft cloudy edges, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A view from above looking down on a patch of the Moon's cream and silver-grey surface that is crowded with craters: dozens and dozens of round bowl-shaped hollows of every size, big ones with small ones inside them and overlapping their rims, some old and soft-edged, some fresh and sharp with pale bright streaks radiating outward. Low warm side light from the left makes a crescent of shadow inside each bowl so every crater reads clearly. The patch is a rounded cloud shape that melts softly into the navy around it. Cream, silver-grey and soft lavender-shadow palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette with soft cloudy edges, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A cozy wooden kitchen table at night seen from slightly above: in the middle a wide shallow rectangular baking tray filled with smooth white flour dusted on top with a thin layer of brown cocoa powder. In the powder are three round little craters where white flour shows through and sprays outward in pale streaks over the brown; one small grey pebble sits in the middle of one crater, and two more small pebbles lie on the table beside the tray. A small warm lamp glows at the left, and behind, a window shows a round full Moon with tiny craters in a starry sky. Warm honey, cocoa brown, cream and navy palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "달의 구덩이는 우주를 떠돌던 돌(소행성·유성체·혜성)이 달에 부딪쳐 생긴다",
+   "url": "https://science.nasa.gov/moon/lunar-craters",
+   "note": "NASA: 'Lunar impact craters are the depressions left behind after an asteroid, meteoroid, or comet collides with the Moon.'"
+  },
+  {
+   "claim": "그 구덩이는 그릇처럼 움푹 팬 모양이다",
+   "url": "https://science.nasa.gov/moon/lunar-craters",
+   "note": "NASA: 단순 충돌구는 'shaped like bowls with round floors'"
+  },
+  {
+   "claim": "이런 구덩이를 크레이터라고 부른다",
+   "url": "https://astro.kasi.re.kr/learning/pageView/5143",
+   "note": "한국천문연구원 천문우주지식정보: '운석이 그대로 월면에 충돌하여 크레이터를 만들고'. '충돌구'라는 낱말은 연 페이지에서 확인하지 못해 쓰지 않음"
+  },
+  {
+   "claim": "달에는 공기가 거의 없어서 바람도 불지 않고 비 같은 날씨도 없다",
+   "url": "https://spaceplace.nasa.gov/craters/en",
+   "note": "NASA Space Place: 'The Moon has almost no erosion because it has no atmosphere.' 그래서 바람·날씨·식물이 없다고 설명. 천문연 페이지는 '대기가 거의 없어'라고 써서 '거의 없어'로 적음"
+  },
+  {
+   "claim": "깎아 낼 비바람이 없어 구덩이가 그대로 남는다",
+   "url": "https://astro.kasi.re.kr/learning/pageView/5143",
+   "note": "'물이나 바람에 의한 침식과 지각변동을 받는 일도 없기 때문에 수많은 크레이터가 만들어진 채 그대로 남아 있는 것이다.' Space Place: 'Once something hits the Moon, that event becomes frozen in time.'"
+  },
+  {
+   "claim": "달에서는 구덩이가 수천 개도 넘게 보인다",
+   "url": "https://spaceplace.nasa.gov/craters/en",
+   "note": "'we can see many thousands of craters on the Moon and we only know of about 180 on Earth!'"
+  },
+  {
+   "claim": "지구에도 우주 돌이 떨어졌지만 비바람(침식)과 땅의 움직임(판 운동) 때문에 구덩이가 거의 지워졌다",
+   "url": "https://spaceplace.nasa.gov/craters/en",
+   "note": "'Earth has processes that can erase almost all evidence of past impacts.' 'Earth has weather, water, and plants. These act together to break apart and wear down the ground.' 'Because of tectonics, the surface of Earth is recycled many times'"
+  },
+  {
+   "claim": "지구의 구덩이가 적은 가장 큰 까닭은 땅의 움직임(판 구조 운동)이고, 풍화도 흔적을 지운다",
+   "url": "https://airandspace.si.edu/stories/editorial/where-are-all-impact-craters-earth",
+   "note": "스미스소니언 항공우주박물관: 'Plate tectonics is the major reason that we do not see many craters on Earth's surface.' 'The Moon does not experience this kind of efficient weathering because it does not have an atmosphere.'"
+  },
+  {
+   "claim": "밀가루 위에 작은 돌을 떨어뜨리면 구덩이 모양을 볼 수 있다(집에서 해 보기)",
+   "url": "https://www.asc-csa.gc.ca/eng/youth-educators/activities/fun-experiments/creating-moon-craters.asp",
+   "note": "캐나다우주국 어린이 실험: 쟁반에 밀가루 5cm, 위에 코코아 1cm를 깔고 돌을 40~50cm 높이에서 떨어뜨려 충돌 구덩이와 튀어 나간 가루를 살핀다"
+  }
+ ]
+}

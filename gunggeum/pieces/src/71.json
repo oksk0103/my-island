@@ -1,0 +1,110 @@
+{
+ "ep": 71,
+ "date": "2026-12-29",
+ "topic": "개의 코",
+ "field": "과학",
+ "cat": "동물",
+ "home": {
+  "f": "개는 왜 냄새를 잘 맡을까?",
+  "q": "개 코 옆의 가는 틈은 뭘까?",
+  "tag": "동물 · 개의 코"
+ },
+ "cover": {
+  "h": "개는 왜<br>냄새를<br>잘 맡을까?",
+  "label": "킁킁 강아지"
+ },
+ "scenes": [
+  {
+   "k": "냄새 세포",
+   "h": "냄새 세포가<br>훨씬 많다",
+   "b": "냄새를 알아채는 <em>세포</em>가 사람 코엔 600만 개쯤 있어. 개 코에는 많게는 3억 개나 있대.",
+   "step": "냄새 맡기",
+   "cap": "온갖 냄새를 알아채는 코"
+  },
+  {
+   "k": "젖은 코",
+   "h": "촉촉한 코에<br>냄새가 달라붙는다",
+   "b": "개 코는 늘 <em>촉촉해</em>. 냄새 알갱이는 젖은 곳에 더 잘 붙어서, 코가 냄새를 잘 붙잡아.",
+   "step": "가까이 보기",
+   "cap": "물기로 반짝이는 코"
+  },
+  {
+   "k": "두 갈래 길",
+   "h": "숨길과 냄새길이<br>따로 있다",
+   "b": "코로 들어온 공기는 <em>둘로</em> 나뉘어. 하나는 숨 쉬는 길, 하나는 냄새만 맡는 길로 가.",
+   "step": "코 속 보기",
+   "cap": "파란 숨길과 노란 냄새길"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "개 코에는 냄새 세포가<br>훨씬 많다.",
+   "촉촉한 코가 냄새<br>알갱이를 붙잡는다.",
+   "숨길과 냄새길이<br>따로 나 있다."
+  ],
+  "words": [
+   [
+    "냄새 세포",
+    "냄새를 알아채는 아주 작은 세포"
+   ],
+   [
+    "냄새 알갱이",
+    "공기에 떠다니는<br>냄새의 작은 알갱이"
+   ],
+   [
+    "냄새길",
+    "코 속에서 냄새만 맡는 길"
+   ]
+  ]
+ },
+ "end": {
+  "q": "개 코 옆의 가는 틈은 뭘까?",
+  "a": "내쉰 숨이 빠져나가는 길이야. 덕분에 새 냄새가 코로 계속 들어온대.",
+  "h": "눈을 감고<br>귤 냄새를<br>킁킁 맡아 봐.",
+  "btn": "답 보기"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single honey-brown beagle-mix puppy with a white muzzle and white chest, floppy caramel ears and a big shiny black wet nose, centered, large, filling most of the picture, sitting upright with its head tilted up and nose lifted high, sniffing the air, four legs, one tail, warm soft rim light on the fur, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette with soft cloudy edges, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. An evening garden. On the left, large, a honey-brown beagle-mix puppy with white muzzle and chest, floppy caramel ears and a shiny black nose stands in profile facing right, nose stretched forward and eyes half closed, sniffing. From the right, four different thin ribbons of softly glowing scent drift through the air toward its nose, each a different gentle colour: a pink ribbon from a rose bush, a golden ribbon from a loaf of bread on a small stool, a green ribbon from a pine sprig, and a pale orange ribbon from a tangerine on the grass. The ribbons curl and all meet at the black nose. Four legs, one tail. Moss green, honey and rose palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette with soft cloudy edges, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. An extreme close-up, seen from the front, of the muzzle of a honey-brown beagle-mix puppy with a white muzzle: the big black nose fills the middle of the picture, with its pebbly leathery texture, two comma-shaped nostrils with a small slit at each outer side, and a line down the middle. The nose is wet and glistening, with bright highlights and a few tiny clear dewdrops on it. Tiny golden sparkling specks of scent float in the air and many of them are stuck on the moist surface of the nose, twinkling. White whiskers and soft fur around, only the muzzle visible. Warm honey, glossy black and gold palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette with soft cloudy edges, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A big, clear side view of the head of a honey-brown beagle-mix dog with white muzzle, floppy caramel ear and black nose, facing left, like a friendly science picture book. The long snout is a gentle cutaway so we see inside the nose. Air enters at the black nostril as one soft pale stream and then divides into two separate glowing ribbons. The lower ribbon is sky blue: it runs straight back along the floor of the snout and curves down the throat. The upper ribbon is warm golden yellow: it climbs to the upper back of the nose, just in front of the eye, and ends there, fanning out into a rounded chamber filled with a maze of soft rose-pink curled scroll-shaped folds that glow gold. The golden ribbon stops in that chamber and does not go down the throat; only the blue ribbon goes down the throat. The eye is calm and friendly. Honey, sky blue, gold and rose palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no logos. (두 번째 그림을 씀)",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette with soft cloudy edges, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A cozy low wooden table at night: a small plate with three bright orange tangerines, one of them half peeled with its curly peel beside it, and a thin soft pale-orange wisp of scent rising from it. On a round cushion on the right a honey-brown beagle-mix puppy with white muzzle, floppy caramel ears and black nose lies curled up, eyes closed, nose pointing toward the tangerines. A small warm lamp glows on the left and a window behind shows a few stars. Warm orange, honey and navy palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "냄새를 알아채는 냄새 세포(후각 수용체)가 사람 코엔 600만 개쯤, 개 코엔 많게는 3억 개 있다",
+   "url": "https://www.pbs.org/wgbh/nova/article/dogs-sense-of-smell",
+   "note": "PBS NOVA: 'they possess up to 300 million olfactory receptors in their noses, compared to about six million in us.' 원문은 '수용체(receptors)'인데 아이 말로 '냄새 세포'라 옮김"
+  },
+  {
+   "claim": "같은 숫자(3억, 600만)",
+   "url": "https://www.pbs.org/wgbh/nova/article/dog-smell-olfaction-nose",
+   "note": "'the up to 300 million olfactory receptors dogs carry around in their noses, compared to our mere 6 million.'"
+  },
+  {
+   "claim": "개 코는 점액 때문에 촉촉하고, 냄새 알갱이는 젖은 곳에 더 잘 붙는다",
+   "url": "https://vcahospitals.com/know-your-pet/why-do-dogs-have-wet-noses",
+   "note": "VCA 동물병원(수의사 Weir·Llera·Buzhardt): 얇은 점액층이 콧구멍에 붙어 'enhancing the absorption of scent chemicals', 'scent particles stick better to damp surfaces.'"
+  },
+  {
+   "claim": "젖은 코가 냄새 맡는 힘을 돕는다",
+   "url": "https://askdruniverse.wsu.edu/2018/05/18/dogs-wet-noses/",
+   "note": "워싱턴주립대 Ask Dr. Universe(수의사 Katrina Mealey): 'a wet nose can actually help increase a dog's ability to smell.' 코의 물기가 'help them capture different chemicals'"
+  },
+  {
+   "claim": "코로 들어온 공기는 두 갈래로 나뉜다: 숨 쉬는 길과 냄새 맡는 길",
+   "url": "https://www.pbs.org/wgbh/nova/article/dogs-sense-of-smell",
+   "note": "펜실베이니아주립대 Brent Craven: 'when airflow enters the nose it splits into two different flow paths, one for olfaction and one for respiration.' 들이쉰 공기의 12%쯤이 코 뒤쪽 깊은 냄새 맡는 곳으로 간다"
+  },
+  {
+   "claim": "코 옆의 틈은 내쉬는 숨이 나가는 길이고, 그 덕분에 새 냄새가 코로 계속 들어온다",
+   "url": "https://www.pbs.org/wgbh/nova/article/dogs-sense-of-smell",
+   "note": "'When dogs exhale, the spent air exits through the slits in the sides of their noses.' 이 소용돌이가 'helps usher new odors into the dog's nose', 개가 'sniff more or less continuously' 할 수 있다"
+  },
+  {
+   "claim": "집에서 해 보기(눈 감고 귤 냄새 맡기)",
+   "url": "https://www.pbs.org/wgbh/nova/article/dogs-sense-of-smell",
+   "note": "사실 주장 아님. 사람도 냄새 세포가 600만 개쯤 있어 냄새를 맡는다는 위 문장에 기대는 놀이"
+  }
+ ]
+}
