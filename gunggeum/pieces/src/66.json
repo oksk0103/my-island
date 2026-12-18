@@ -1,0 +1,120 @@
+{
+ "ep": 66,
+ "date": "2026-12-24",
+ "topic": "바닷물",
+ "field": "과학",
+ "cat": "바다",
+ "home": {
+  "f": "바닷물은 왜 짤까?",
+  "q": "바다에서 온 비는 왜 안 짤까?",
+  "tag": "바다 · 바닷물"
+ },
+ "cover": {
+  "h": "바닷물은<br>왜 짤까?",
+  "label": "출렁이는 파도"
+ },
+ "scenes": [
+  {
+   "k": "빗물과 바위",
+   "h": "빗물이 바위를<br>조금씩 녹인다",
+   "b": "빗물에는 공기 속 기체가 조금 녹아 있어. 그래서 바위를 살살 녹여 <em>소금기</em>를 꺼내.",
+   "step": "비 내리기",
+   "cap": "바위산에 내리는 비"
+  },
+  {
+   "k": "강물",
+   "h": "강이 소금기를<br>바다로 나른다",
+   "b": "소금기는 냇물과 강을 따라 바다로 흘러가. 강물엔 소금기가 아주 적어 <em>짠맛</em>이 안 나.",
+   "step": "강 따라가기",
+   "cap": "산에서 바다까지 흐르는 강"
+  },
+  {
+   "k": "증발",
+   "h": "물만 날아가고<br>소금은 남는다",
+   "b": "바닷물이 <em>증발</em>하면 물만 하늘로 올라가. 소금은 남아 오래오래 모여서 짠 거야.",
+   "step": "햇볕 쬐기",
+   "cap": "햇볕에 물만 올라가는 바다"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "빗물이 바위를 녹여<br>소금기를 꺼낸다.",
+   "강이 소금기를<br>바다로 실어 나른다.",
+   "물만 증발하고<br>소금은 바다에 남는다."
+  ],
+  "words": [
+   [
+    "소금기",
+    "물에 녹아 있는 짠 것"
+   ],
+   [
+    "증발",
+    "물이 김이 되어<br>공기 속으로 가는 것"
+   ],
+   [
+    "바닷물",
+    "1리터에 소금이 35그램쯤"
+   ]
+  ]
+ },
+ "end": {
+  "q": "바다에서 온 비는 왜 안 짤까?",
+  "a": "바닷물이 증발할 때 소금은 남고 물만 올라가거든. 그래서 빗물은 안 짜.",
+  "h": "접시에 소금물을<br>며칠 말리며<br>살펴봐.",
+  "btn": "답 보기"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single big curling ocean wave centered, large, filling most of the picture, bright turquoise and aqua-green water with a thick crest of creamy white foam and a few round white spray droplets, compact rounded shape like a friendly storybook wave, light and luminous, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette with soft cloudy edges, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A close, large view of a rugged mountain rock face in the rain: big warm grey and tan boulders with cracks and patches of green moss, soft slate-blue rain clouds above, many fine slanted silver raindrops falling on the rocks. Thin shining rivulets of water trickle down the cracks of the rock and gather into a tiny clear stream at the bottom, where a few small pebbles and grains of rock are being washed along. Warm grey, moss green and silver-blue palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette with soft cloudy edges, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A wide bird's-eye landscape in bright daylight: on the upper left, grey rocky mountains; from them a single shining pale-blue river winds in big gentle S-curves across green meadows and golden fields with small round trees, growing wider, and on the lower right it flows out through a sandy river mouth into a broad turquoise sea with gentle white-capped waves. The river is the clear main subject, continuous from mountain to sea. Fresh green, gold and turquoise palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette with soft cloudy edges, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A calm turquoise sea seen from the shore on a hot bright day: a big warm golden sun high on the upper left, and from the sparkling sea surface many soft pale wisps of water vapor rise gently upward and gather into two fluffy white-pink clouds high above. In the foreground on the lower right, dark coastal rocks hold a shallow tide pool rimmed with a clear crust of glittering white salt crystals. Turquoise, coral-gold and white palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette with soft cloudy edges, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A cozy wooden windowsill in warm morning sunlight, seen from the front: in the middle a wide shallow sky-blue ceramic dish holding a thin layer of clear water, with a ring of sparkling white salt crystals dried around its inner rim. On the left a small glass salt jar with a cork, on the right a spiral seashell in cream and peach. Behind, a window with soft sun rays and a glimpse of distant blue sea. Honey, sky-blue and cream palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "빗물에는 공기 속 기체(이산화탄소)가 조금 녹아 있다",
+   "url": "https://www.usgs.gov/faqs/why-ocean-salty",
+   "note": "USGS: 'The rain that falls on the land contains some dissolved carbon dioxide from the surrounding air.' 그래서 빗물이 약한 산성이 된다고 설명"
+  },
+  {
+   "claim": "빗물이 바위를 조금씩 녹여 소금기(이온)를 꺼낸다",
+   "url": "https://oceanservice.noaa.gov/facts/whysalty.html",
+   "note": "NOAA: 'Rainwater that falls on land is slightly acidic, so it erodes rocks. This releases ions…' / WHOI(whoi.edu/ocean-learning-hub/ocean-facts/what-makes-the-ocean-salty): 'When rain falls onto rock, the acid dissolves tiny bits of salts and minerals.'"
+  },
+  {
+   "claim": "소금기는 냇물과 강을 따라 바다로 간다",
+   "url": "https://oceanservice.noaa.gov/facts/whysalty.html",
+   "note": "'ions that are carried away to streams and rivers that eventually feed into the ocean.'"
+  },
+  {
+   "claim": "강물에도 소금기가 있지만 아주 적어서 짠맛이 나지 않는다",
+   "url": "https://kids.frontiersin.org/articles/10.3389/frym.2023.1097831",
+   "note": "'although river water does not taste salty, it actually does contain salt—just a very low concentration.' NOAA(riversnotsalty): 'Rain replenishes freshwater in rivers and streams, so they don't taste salty.'"
+  },
+  {
+   "claim": "바닷물이 증발하면 물만 올라가고 소금은 남는다",
+   "url": "https://gpm.nasa.gov/education/node/111",
+   "note": "NASA: 'When seawater evaporates, water is removed, salt remains, and relatively salty water is left behind.' Frontiers for Young Minds: 'When ocean water evaporates into the air, the salts are left behind.'"
+  },
+  {
+   "claim": "소금은 바다에 아주 오랫동안 남아 모인다",
+   "url": "https://kids.frontiersin.org/articles/10.3389/frym.2023.1097831",
+   "note": "'salt ions linger in the ocean thousands of times longer (several million years)'. NOAA: 바다는 흘러드는 모든 강의 소금을 모은다('collects all of the salt and minerals from all of the rivers'). 다만 NOAA는 지금은 들어오는 양과 바닥에 가라앉는 양이 거의 비슷하다고도 함 — 그래서 '점점 더 짜진다'고는 쓰지 않음. 바다 밑 열수구도 소금기의 또 다른 근원이나 한 장면 한 가지 원칙으로 뺌"
+  },
+  {
+   "claim": "바닷물 1리터에 소금이 35그램쯤 녹아 있다",
+   "url": "https://kids.frontiersin.org/articles/10.3389/frym.2023.1097831",
+   "note": "'the ~35 g/L there is in the ocean'. NOAA: 'about 3.5 percent of the weight of seawater comes from the dissolved salts.'"
+  },
+  {
+   "claim": "바닷물이 증발할 때 소금은 남고 물만 올라가서 빗물은 짜지 않다",
+   "url": "https://www.popsci.com/if-rain-and-snow-come-the-ocean-why-arent-they-salty/",
+   "note": "'Simply put, water evaporates and leaves the sodium chloride, aka salt, behind.' 올라간 물은 'a very pure distillation, free of salt'"
+  },
+  {
+   "claim": "소금물이 마르면 소금이 남는다(집에서 해 보기)",
+   "url": "https://www.whoi.edu/ocean-learning-hub/ocean-facts/what-makes-the-ocean-salty/",
+   "note": "'As water evaporates from these land-locked bodies of water, salts are left behind.'"
+  }
+ ]
+}

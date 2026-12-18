@@ -1,0 +1,115 @@
+{
+ "ep": 67,
+ "date": "2026-12-25",
+ "topic": "벌꿀",
+ "field": "과학",
+ "cat": "곤충",
+ "home": {
+  "f": "벌은 꿀을 어떻게 만들까?",
+  "q": "벌은 왜 꿀을 모아 둘까?",
+  "tag": "곤충 · 벌꿀"
+ },
+ "cover": {
+  "h": "벌은 꿀을<br>어떻게<br>만들까?",
+  "label": "꿀벌"
+ },
+ "scenes": [
+  {
+   "k": "꽃꿀",
+   "h": "꽃꿀을 빨아<br>꿀주머니에 담는다",
+   "b": "꿀벌은 대롱 같은 혀로 달콤한 <em>꽃꿀</em>을 빨아. 몸속 <em>꿀주머니</em>에 담아 집으로 가져가.",
+   "step": "꽃에 앉기",
+   "cap": "꽃꿀을 빠는 꿀벌"
+  },
+  {
+   "k": "입에서 입",
+   "h": "입에서 입으로<br>꽃꿀을 건넨다",
+   "b": "집에 오면 꽃꿀을 다른 벌의 입에 건네줘. 벌에서 벌로 옮겨 가며 벌의 <em>침</em>이 섞여.",
+   "step": "건네주기",
+   "cap": "꽃꿀 방울을 주고받는 벌"
+  },
+  {
+   "k": "말리기",
+   "h": "날갯짓으로<br>물기를 말린다",
+   "b": "꽃꿀은 물이 많아서 묽어. 벌들이 날개를 부쳐 물기를 날리면 끈적한 <em>꿀</em>이 돼.",
+   "step": "날개 부치기",
+   "cap": "벌집에 바람을 보내는 벌들"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "꿀벌이 꽃꿀을 빨아<br>꿀주머니에 담는다.",
+   "입에서 입으로<br>꽃꿀을 건넨다.",
+   "날갯짓으로 말리면<br>끈적한 꿀이 된다."
+  ],
+  "words": [
+   [
+    "꽃꿀",
+    "꽃이 만드는 달콤한 물"
+   ],
+   [
+    "꿀주머니",
+    "꽃꿀을 담아 나르는 주머니"
+   ],
+   [
+    "꿀",
+    "물기를 날려 끈적해진 꽃꿀"
+   ]
+  ]
+ },
+ "end": {
+  "q": "벌은 왜 꿀을 모아 둘까?",
+  "a": "겨울에 먹을 양식이거든. 다 된 꿀은 밀랍 뚜껑으로 꼭 덮어 둬.",
+  "h": "꿀을 숟가락으로<br>떠서 흐르는 걸<br>살펴봐.",
+  "btn": "답 보기"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single honeybee centered, large, filling most of the picture, flying, seen from the side in three-quarter view: fuzzy golden-amber thorax, abdomen with warm golden-yellow and dark brown stripes, two pairs of translucent pale wings spread, six thin dark legs, two antennae, big dark oval eye, realistic friendly storybook look, soft warm rim light, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette with soft cloudy edges, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A big close-up of one honeybee perched on a large open pink cosmos flower with a yellow centre, in a sunny meadow. The bee is large in the frame: fuzzy golden-amber thorax, abdomen with golden-yellow and dark brown stripes, two pairs of translucent wings, six legs, two antennae. Its long thin straw-like tongue reaches down into the yellow centre of the flower to sip nectar. Soft blurred green stems and two more pink flowers behind, warm morning sunlight. Pink, fresh green and gold palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette with soft cloudy edges, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Inside a beehive, close-up: two honeybees stand face to face on a wall of golden wax honeycomb with neat six-sided cells, their heads almost touching, and one passes a tiny glistening clear-golden droplet of nectar from its mouth to the other's mouth. Both bees are the same kind: fuzzy golden-amber thorax, abdomen with golden-yellow and dark brown stripes, two pairs of translucent wings folded, six legs, two antennae. A third bee waits behind on the right. Deep amber, honey-gold and warm brown palette with a soft glow. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette with soft cloudy edges, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A wide slanted view across a golden honeycomb whose six-sided cells are filled with shiny liquid nectar that glints with light. Three honeybees stand in a row along the top of the comb, heads down and holding on, beating their wings so fast that the wings are a soft pale blur, and gentle curling wisps of pale blue-white air drift across the cells. In the lower left corner a few cells are already sealed flat with creamy pale wax lids. The bees have fuzzy golden-amber thorax and golden-yellow and dark brown striped abdomen, six legs, two antennae. Honey-gold, cream and soft dusk-lavender palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette with soft cloudy edges, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A cozy kitchen table still life in warm lamp light: a round glass jar full of glowing golden honey in the middle, a wooden spoon resting across the jar's rim with a long thin slow thread of honey flowing from it down into a small white saucer on the right. On the left a cut piece of honeycomb on a little wooden board and a small sprig of white clover flowers. Honey-gold, cream and warm brown palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "꿀벌은 대롱 같은 혀로 꽃꿀을 빤다. 꽃꿀은 꽃이 만드는 달콤한 물이다",
+   "url": "https://www.nhm.ac.uk/discover/what-is-honey.html",
+   "note": "런던 자연사박물관: 'Using their proboscis – a tube-like tongue – they sip up the nectar', nectar는 'an enticing, sweet liquid made by flowers'"
+  },
+  {
+   "claim": "꽃꿀을 몸속 꿀주머니(honey stomach, crop)에 담아 나른다",
+   "url": "https://news.ncsu.edu/2013/06/how-do-bees-make-honey",
+   "note": "노스캐롤라이나주립대: 'The crop is used solely for storage, and the bee does not digest the nectar at all.' NHM: 'Their honey stomach doesn't digest nectar'. '꿀주머니'는 honey stomach를 풀어 옮긴 말(우리말 공식 이름은 연 페이지에서 확인 못 함)"
+  },
+  {
+   "claim": "집에 오면 꽃꿀을 다른 벌의 입에 건넨다",
+   "url": "https://news.ncsu.edu/2013/06/how-do-bees-make-honey",
+   "note": "'regurgitating the nectar directly into the crop of a \"processor\" bee at or near the entrance to the hive.'"
+  },
+  {
+   "claim": "벌에서 벌로 옮겨 가며 벌의 침이 섞인다",
+   "url": "https://askdruniverse.wsu.edu/2025/01/02/bees-make-honey-2/",
+   "note": "워싱턴주립대 Ask Dr. Universe: 'The nectar passes from bee to bee in the colony, mixing with more and more bee saliva.'"
+  },
+  {
+   "claim": "꽃꿀은 물이 많아 묽다",
+   "url": "https://news.ncsu.edu/2013/06/how-do-bees-make-honey",
+   "note": "'water usually makes up approximately 70 percent of nectar', 꿀은 'less than 18.6 percent water'. NHM도 약 70% → 18%"
+  },
+  {
+   "claim": "벌들이 날개를 부쳐 물기를 날리면 꿀이 된다",
+   "url": "https://news.ncsu.edu/2013/06/how-do-bees-make-honey",
+   "note": "'fanning their wings, which creates airflow around the honeycomb and helps water evaporate from the nectar.' NHM: 'they spend hours fanning their wings over the honey to evaporate some of the water'. 꿀이 끈적하다: NHM 'sticky'"
+  },
+  {
+   "claim": "꿀은 벌이 겨울에 먹을 양식이다",
+   "url": "https://askdruniverse.wsu.edu/2025/01/02/bees-make-honey-2/",
+   "note": "'It turns out honey is the way honey bees store food for the winter.' NHM: 'Honeybees are particularly reliant on their honey stores in winter'"
+  },
+  {
+   "claim": "다 된 꿀은 밀랍 뚜껑으로 덮는다",
+   "url": "https://askdruniverse.wsu.edu/2025/01/02/bees-make-honey-2/",
+   "note": "'Once it's perfect, the bees seal the cell with a little cap of wax.' NCSU: 'cap the cell with an airtight wax seal.'"
+  }
+ ]
+}
