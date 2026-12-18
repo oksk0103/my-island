@@ -1029,7 +1029,8 @@ figcaption{font-family:"Pretendard",sans-serif;font-size:8pt;color:var(--ink2);m
     const cB = $$('.colv', mB), cC = $$('.colv', mC), hb = body(B.body), hc = body(C.body), W1 = toMm(cB[0].clientWidth), W2 = W1 * 2 + 5;
     const font = (fs, u) => { box.style.setProperty('--u', u + 'mm'); box.style.setProperty('--fs', fs + 'pt'); };
     let best = null;
-    for (const [fs, u] of [[11, 6.2], [11.5, 6.5], [12, 6.8], [12.4, 7.1], [12.8, 7.4], [13.2, 7.7]]) { font(fs, u);
+    /* 글이 짧아 보통 크기로 격자가 차지 않으면 큰 글자 단계로 넘어간다 */
+    for (const SET of [[[11, 6.2], [11.5, 6.5], [12, 6.8], [12.4, 7.1], [12.8, 7.4], [13.2, 7.7]], [[13.8, 8.1], [14.4, 8.5], [15, 8.9], [15.6, 9.3], [16.2, 9.7], [17, 10.2], [18, 10.8]]]) { if (best) break; for (const [fs, u] of SET) { font(fs, u);
       const TB = countLines(cB[0], hb, u), TC = countLines(cC[0], hc, u);
       for (let nB = 8; nB < TB; nB++) {
         const nC = Math.floor((H - hB - hC - SEP - nB * u) / u); if (nC < 6) continue;
@@ -1038,7 +1039,7 @@ figcaption{font-family:"Pretendard",sans-serif;font-size:8pt;color:var(--ink2);m
         if (kB < 3 || kC < 0 || (kC > 0 && kC < 3) || pB < 30 || pC < 24) continue;
         const rB = W2 / pB, rC = W1 / pC, sc = (rB - 1.62) ** 2 + (rC - 1.45) ** 2 + .04 * (nB + 2 * kB - 1 - TB);
         if (!best || sc < best.sc) best = { fs, u, TB, TC, nB, nC, kB, kC, pB, pC, rB, rC, sc };
-      } }
+      } } }
     if (!best) bad.push('2면 글이 격자에 맞지 않아요'); else { const { fs, u, nB, nC, kB, kC, pB, pC, rB, rC } = best; font(fs, u);
       cropH(mB, pB); setCol(cB[0], hb, 0, nB, u); setCol(cB[1], hb, nB, kB, u); setCol(cB[2], hb, nB + kB, kB - 1, u);
       if (C.img) cropH(mC, pC); setCol(cC[0], hc, 0, kC, u); setCol(cC[1], hc, kC, nC, u); setCol(cC[2], hc, kC + nC, nC - 1, u);
