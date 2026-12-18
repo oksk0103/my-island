@@ -1,0 +1,120 @@
+{
+ "ep": 63,
+ "date": "2026-12-21",
+ "topic": "고양이 눈",
+ "field": "과학",
+ "cat": "동물",
+ "home": {
+  "f": "고양이 눈은 왜 밤에 빛날까?",
+  "q": "사람 눈은 왜 밤에 안 빛날까?",
+  "tag": "동물 · 고양이 눈"
+ },
+ "cover": {
+  "h": "고양이 눈은<br>왜 밤에<br>빛날까?",
+  "label": "밤의 고양이"
+ },
+ "scenes": [
+  {
+   "k": "눈동자",
+   "h": "어두우면 눈동자가<br>동그랗게 커진다",
+   "b": "밝은 낮엔 고양이 눈동자가 가는 세로줄이야. 어두워지면 <em>동그랗게</em> 열려 약한 빛도 잘 봐.",
+   "step": "어둡게 하기",
+   "cap": "밝을 때와 어두울 때의 눈동자"
+  },
+  {
+   "k": "눈 속 거울",
+   "h": "눈 안쪽 깊숙이<br>거울 막이 있다",
+   "b": "빛을 느끼는 <em>망막</em> 바로 뒤에 거울 같은 막이 있어. 이 막을 <em>반사판</em>이라고 해.",
+   "step": "눈 속 보기",
+   "cap": "망막 뒤에서 반짝이는 반사판"
+  },
+  {
+   "k": "돌아온 빛",
+   "h": "빛이 되돌아 나와<br>눈이 반짝인다",
+   "b": "반사판은 망막을 지나친 빛을 되비춰. 망막이 빛을 <em>한 번 더</em> 받고, 남은 빛은 눈 밖으로 나와 반짝반짝 빛나.",
+   "step": "빛 비추기",
+   "cap": "등불 빛을 되비추는 두 눈"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "어두우면 눈동자가<br>동그랗게 커진다.",
+   "망막 뒤에 거울 같은<br>반사판이 있다.",
+   "반사판이 되비춘 빛이<br>밖으로 나와 반짝인다."
+  ],
+  "words": [
+   [
+    "눈동자",
+    "빛이 눈으로 들어가는 길"
+   ],
+   [
+    "망막",
+    "눈 안쪽에서 빛을 느끼는 막"
+   ],
+   [
+    "반사판",
+    "망막 뒤에서 빛을 되비추는 막"
+   ]
+  ]
+ },
+ "end": {
+  "q": "사람 눈은 왜 밤에 안 빛날까?",
+  "a": "사람 눈에는 반사판이 없거든. 망막 뒤 어두운 세포가 빛을 삼켜 버려.",
+  "h": "방을 어둡게 하고<br>거울 속 눈동자를<br>살펴봐.",
+  "btn": "답 보기"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single fluffy cream-and-ginger tabby cat centered, large, filling most of the picture, sitting upright and facing the viewer, tail curled around its paws, four legs, two pointed ears, white whiskers. Its two big eyes glow brightly like two small round yellow-green lamps in the night, each with a wide round dark pupil (not a slit), with a soft halo of light around each eye. Soft warm rim light on the fur, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Two portraits of the very same grey-and-white tabby cat side by side, heads and shoulders, both facing the viewer. On the left the cat sits in a soft pool of warm golden sunlight, and its amber-green eyes have pupils narrowed to thin black vertical slits. On the right the same cat sits in dim blue moonlight under a small crescent moon, and its pupils are opened into very large round black circles that nearly fill the eyes, leaving only a thin ring of amber-green iris. The difference between slit pupils and wide round pupils is clear and big. Warm amber and dusky blue palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A big, clear cutaway side view of one cat eyeball, like a friendly science picture book: a large round ball cut in half so we see inside. At the front (left side) the clear curved cornea, a ring of amber iris with the dark pupil opening, and just behind it a small clear oval lens. The inside is filled with soft transparent pale blue. Along the curved inner back wall (right side) runs a thin rosy-pink layer, the retina, and directly behind it a second thin layer that gleams like a polished mirror in shimmering turquoise, green and gold, with tiny sparkles on it. A short nerve stalk leaves the back of the ball. Simple, accurate, uncluttered. Rosy pink, turquoise and gold palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos. (저장할 때 가운데 900x600만 잘라 키움)",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A night garden scene, wide view. On the right a black-and-white cat sits on a low stone wall among leafy bushes, turned toward the viewer, and its two eyes shine as two bright round yellow-green discs of reflected light, the brightest spots in the picture. On the lower left a small camping lantern stands on the grass and sends a soft pale beam of light across the garden to the cat. Dewy leaves, a few fireflies, moss green and soft gold palette. The cat has four legs, one tail, two ears. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A cozy child's desk at night seen from the front: a small round table mirror on a wooden stand in the middle, a little mushroom-shaped night lamp glowing softly warm on the left, and on the right a cream-and-ginger tabby cat curled up asleep on a folded blanket with its eyes closed. The mirror shows only a soft reflection of the lamp glow and a window with stars. A window behind with a crescent moon. Warm honey, plum and navy palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos. (저장할 때 가운데 945x630만 잘라 키움)"
+ },
+ "src": [
+  {
+   "claim": "고양이 눈동자는 밝을 땐 가는 세로줄, 어두울 땐 동그랗게 커진다",
+   "url": "https://theconversation.com/revealed-why-animals-pupils-come-in-different-shapes-and-sizes-45796",
+   "note": "더럼대 물리학 교수 Gordon Love: 집고양이 등의 눈동자는 희미한 빛에서 완전히 둥글고 밝은 빛에서 가는 틈이 된다. 'a domestic cat can change its pupil area by a factor of 135'"
+  },
+  {
+   "claim": "세로로 가는 눈동자는 약한 빛에서도 잘 보게 돕는다",
+   "url": "https://www.eurekalert.org/news-releases/632799",
+   "note": "UC버클리 보도자료: 'slit pupils provide the dynamic range needed to help them see in dim light', 'vertical slits of domestic cats and geckos undergo a 135- and 300-fold change in area', 사람은 15배"
+  },
+  {
+   "claim": "밝을 때 고양이 눈동자는 가는 세로줄로 좁아진다",
+   "url": "https://www.popsci.com/environment/why-cat-eyes-glow/",
+   "note": "'cats' pupils squeeze down into thin vertical slits to block out extra light'"
+  },
+  {
+   "claim": "망막 바로 뒤에 거울 같은 막(반사판, tapetum lucidum)이 있다",
+   "url": "https://www.popsci.com/environment/why-cat-eyes-glow/",
+   "note": "'Behind a cat's retina is a mirror-like layer called the tapetum lucidum.'"
+  },
+  {
+   "claim": "그 막을 우리말로 반사판이라고 부른다",
+   "url": "https://www.dailyvet.co.kr/?p=198703",
+   "note": "데일리벳(미국동물행동의학전문의 Amy Learn 글): 고양이는 '눈 뒤쪽에 반사판(tapetum lucidum)도 가지고 있습니다', '어두운 환경에서도 잘 볼 수 있도록 도와줍니다'. '휘판'이라는 이름은 연 페이지에서 확인하지 못해 쓰지 않음"
+  },
+  {
+   "claim": "반사판은 망막을 지나친 빛을 되비춰 망막이 한 번 더 받게 한다",
+   "url": "https://www.npr.org/2008/10/31/96414364/why-do-animals-eyes-glow-in-the-dark",
+   "note": "'sometimes the light doesn't hit the photoreceptor', 'the tapetum lucidum acts as a mirror to bounce it back for a second chance.' popsci: 'This gives the retina a second chance to capture the light.'"
+  },
+  {
+   "claim": "되비친 빛 가운데 남은 빛이 눈 밖으로 나와 반짝여 보인다(눈이 스스로 빛을 내는 것이 아니다)",
+   "url": "https://tpwd.texas.gov/publications/nonpwdpubs/young_naturalist/animals/eyeshine/index.phtml",
+   "note": "텍사스 공원야생동물국: 'they actually do not glow – they reflect available light', 'The tapetum reflects the light back through the eye to the light source.' 카네기자연사박물관(carnegiemnh.org/meowfest-why-do-cat-eyes-glow-in-the-dark)도 휘판에서 튕겨 망막을 비껴 눈 밖으로 나온 빛이 eyeshine이라고 설명"
+  },
+  {
+   "claim": "사람 눈에는 반사판이 없고, 망막 뒤의 어두운 세포가 빛을 되비추지 않고 흡수한다",
+   "url": "https://tpwd.texas.gov/publications/nonpwdpubs/young_naturalist/animals/eyeshine/index.phtml",
+   "note": "'tapetum … is not present in the human eye.', 'We have dark-colored cells behind our retinas, which absorb light rather than reflect it.'"
+  },
+  {
+   "claim": "사람 눈동자도 밝기에 따라 크기가 달라진다(집에서 해 보기)",
+   "url": "https://www.eurekalert.org/news-releases/632799",
+   "note": "'humans' circular pupils undergo a mere 15-fold change' — 사람 눈동자 넓이도 15배까지 달라짐"
+  }
+ ]
+}
