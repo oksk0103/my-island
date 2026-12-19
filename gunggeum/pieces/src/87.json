@@ -1,0 +1,105 @@
+{
+ "ep": 87,
+ "date": "2027-01-14",
+ "topic": "썰매",
+ "field": "과학",
+ "cat": "힘",
+ "home": {
+  "f": "썰매는 왜 눈 위에서 잘 미끄러질까?",
+  "q": "아주 추운 날엔 왜 덜 미끄러울까?",
+  "tag": "힘 · 썰매"
+ },
+ "cover": {
+  "h": "썰매는 왜<br>눈 위에서<br>미끄러질까?",
+  "label": "빨간 나무 썰매"
+ },
+ "scenes": [
+  {
+   "k": "마찰력",
+   "h": "미끄러질 땐<br>붙잡는 힘이 있다",
+   "b": "물건이 미끄러지면 바닥이 살짝 붙잡아. 움직임을 막는 이 힘을 <em>마찰력</em>이라고 해.",
+   "step": "밀어 보기",
+   "cap": "눈 언덕을 내려가는 썰매"
+  },
+  {
+   "k": "거친 바닥",
+   "h": "거친 바닥일수록<br>더 세게 붙잡는다",
+   "b": "사포처럼 <em>거친</em> 바닥은 마찰력이 커. 얼음처럼 매끈한 바닥은 마찰력이 작아 잘 미끄러져.",
+   "step": "바닥 바꾸기",
+   "cap": "울퉁불퉁 흙길과 매끈한 얼음"
+  },
+  {
+   "k": "얇은 물",
+   "h": "눈이 녹아<br>얇은 물이 생긴다",
+   "b": "썰매가 눈을 비비면 열이 나서 눈이 살짝 녹아. 아주 얇은 <em>물막</em> 위로 미끄러지는 거야.",
+   "step": "눈 녹이기",
+   "cap": "썰매 날 밑의 얇은 물"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "바닥은 미끄러지는<br>물건을 붙잡는다.",
+   "거친 바닥일수록<br>마찰력이 크다.",
+   "눈이 녹은 얇은 물이<br>썰매를 미끄럽게 한다."
+  ],
+  "words": [
+   [
+    "마찰력",
+    "움직임을 막는 힘"
+   ],
+   [
+    "마찰열",
+    "서로 비빌 때 생기는 열"
+   ],
+   [
+    "물막",
+    "아주 얇게 깔린 물"
+   ]
+  ]
+ },
+ "end": {
+  "q": "아주 추운 날엔 왜 덜 미끄러울까?",
+  "a": "너무 추우면 비벼서 난 열로 눈이 잘 안 녹아. 물이 덜 생겨서 덜 미끄러워.",
+  "h": "두 손바닥을<br>빠르게 비비며<br>온기를 느껴 봐.",
+  "btn": "답 보기"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single empty classic red wooden sled centered, large, filling most of the picture, seen from a three-quarter view: a flat top of five parallel warm cherry-red wooden slats with no backrest, on two long shiny silver metal runners underneath that curve up and curl back at the front. A few white snowflakes resting on the slats. Nobody on it. On a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos. (오릴 때 썰매 아래 갇힌 남색도 투명하게 처리)",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. An empty classic red wooden sled with cherry-red slats and two curved shiny silver runners, drawn large, sliding by itself down a gentle snowy hill from upper left to lower right, leaving two long smooth tracks in the soft white snow behind it, with a little puff of powder snow at its runners. Snowy pine trees and a starry winter sky. Nobody on the sled. Snow white, pine green and cherry red palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Two ground patches side by side, clearly different. On the left, a rough patch of bumpy brown earth, pebbles and gravel, and an empty classic red wooden sled with cherry-red slats and two curved shiny silver runners sits stuck and still on it. On the right, a perfectly smooth shiny pale-blue frozen pond reflecting the moon, and the very same red sled glides across the ice with a soft sparkle trail. Nobody on the sleds. Earthy brown versus icy blue palette with cherry red. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A close-up low side view of an empty red wooden sled with a flat top of cherry-red slats on one long straight shiny silver runner that curves up at the front, drawn large and simple, gliding to the right across a smooth field of white snow. Directly under the flat bottom of the runner, along its whole length, a very thin glistening line of clear water shines between the runner and the snow, with a gentle warm golden glow along that line. Tiny sparkling snow crystals in the foreground. The sled is a simple, correct shape. Nobody on the sled. Icy white, silver and warm gold palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A very very cold, frosty winter night: an empty classic red wooden sled with cherry-red slats and two curved shiny silver runners rests still at the bottom of a snowy slope, covered with sparkling white frost crystals and tiny icicles. Hard icy snow glitters, big delicate snowflakes float in the air, a pale icy-blue crescent moon. Nobody on the sled. Frosty pale blue, white and cherry red palette, calm and cozy. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "마찰력은 움직임을 막는 힘이다",
+   "url": "https://www.aps.org/learning-resources/friction-fun",
+   "note": "미국물리학회(APS): 'Friction is a force that resists movement.'"
+  },
+  {
+   "claim": "거친 바닥끼리 비비면 마찰력이 크다",
+   "url": "https://www.aps.org/learning-resources/friction-fun",
+   "note": "'Rougher surfaces moving against each other have more friction.'"
+  },
+  {
+   "claim": "얼음은 사포보다 마찰력이 작다(매끈한 바닥은 잘 미끄러진다)",
+   "url": "https://www.aps.org/learning-resources/friction-fun",
+   "note": "'Ice has a lower coefficient of friction than sandpaper.'"
+  },
+  {
+   "claim": "서로 비비면 열이 난다(마찰열)",
+   "url": "https://www.wuwm.com/post/science-sledding-how-friction-wind-resistance-affect-sleds-speed",
+   "note": "WUWM(위스콘신 공영방송) 썰매 과학: 'when objects rub against each other, they create heat.'"
+  },
+  {
+   "claim": "썰매·스키가 비비며 낸 열로 눈 겉이 녹아 아주 얇은 물막이 생기고 그 위로 미끄러진다",
+   "url": "https://www.gi.alaska.edu/alaska-science-forum/wet-world-where-ski-meets-snow",
+   "note": "알래스카대 지구물리연구소: 스키·날이 'melt a layer of water that's incredibly thin, about one-millionth of a meter', 이 물로 미끄러짐. 누르는 힘(압력) 때문이 아니라고 함. WUWM: 'melting the top layer of snow into water, you're making this little bed of water to float on'"
+  },
+  {
+   "claim": "아주 추우면 마찰열로 눈이 녹을 만큼 데워지지 않아 잘 안 미끄러진다",
+   "url": "https://www.gi.alaska.edu/alaska-science-forum/wet-world-where-ski-meets-snow",
+   "note": "friction 'doesn't work well at cold temperatures because the heat of friction can't warm the snow to above the freezing point.'"
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "ep": 86,
+ "date": "2027-01-13",
+ "topic": "박쥐",
+ "field": "과학",
+ "cat": "동물",
+ "home": {
+  "f": "박쥐는 어둠 속에서 어떻게 날까?",
+  "q": "박쥐는 눈이 안 보일까?",
+  "tag": "동물 · 박쥐"
+ },
+ "cover": {
+  "h": "박쥐는<br>깜깜한 데서<br>어떻게 날까?",
+  "label": "밤하늘 박쥐"
+ },
+ "scenes": [
+  {
+   "k": "높은 소리",
+   "h": "박쥐는 아주 높은<br>소리를 낸다",
+   "b": "박쥐는 입이나 코로 높은 소리를 내보내. 너무 높아서 사람 귀엔 안 들리는 <em>초음파</em>야.",
+   "step": "소리 내기",
+   "cap": "높은 소리를 내보내는 박쥐"
+  },
+  {
+   "k": "메아리",
+   "h": "소리가 부딪혀<br>되돌아온다",
+   "b": "소리는 나뭇가지 같은 물건에 부딪히면 튕겨 나와. 박쥐 귀로 돌아온 이 소리가 <em>메아리</em>야.",
+   "step": "들어 보기",
+   "cap": "나뭇가지에서 돌아오는 소리"
+  },
+  {
+   "k": "소리 지도",
+   "h": "메아리로 길을<br>알아낸다",
+   "b": "메아리가 빨리 오면 가깝고, 늦게 오면 멀어. 그래서 <em>깜깜해도</em> 길을 척척 찾아 날아.",
+   "step": "날아 보기",
+   "cap": "동굴 속을 날아가는 박쥐"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "박쥐는 입이나 코로<br>높은 소리를 낸다.",
+   "소리가 물건에 부딪혀<br>메아리로 돌아온다.",
+   "메아리를 듣고<br>어둠 속 길을 찾는다."
+  ],
+  "words": [
+   [
+    "초음파",
+    "사람 귀엔 안 들리는<br>아주 높은 소리"
+   ],
+   [
+    "메아리",
+    "부딪혀 되돌아온 소리"
+   ],
+   [
+    "반향정위",
+    "메아리로 물건의<br>자리를 알아내는 것"
+   ]
+  ]
+ },
+ "end": {
+  "q": "박쥐는 눈이 안 보일까?",
+  "a": "아니, 박쥐도 눈으로 볼 수 있어. 깜깜할 때는 소리로 길을 찾는 거야.",
+  "h": "욕실에서<br>손뼉을 치고<br>울림을 들어 봐.",
+  "btn": "답 보기"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single cute chubby round little bat centered, large, filling most of the picture, flying toward the viewer with both wings spread wide. Soft fluffy warm cocoa-brown round body like a little ball, two big rounded ears, tiny pink button nose, two small round shiny dark eyes, a small closed gentle smile with no teeth and no fangs, wings of soft dark plum-brown with gentle lilac highlights and rounded scalloped edges. Adorable, friendly and not scary at all. Soft warm rim light, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A cute chubby round little bat with a fluffy warm cocoa-brown body, two big rounded ears and dark plum-brown wings, drawn large on the left side, flying to the right over a dark silhouette of soft rounded treetops under a starry sky. Its small mouth is slightly open in a round 'o' shape with no visible teeth, and from the mouth soft pale-gold glowing curved ripples of sound spread out forward to the right, like ripples on a pond, several concentric arcs getting bigger and fainter. Adorable, not scary. Navy, plum and soft gold palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A moonlit forest at night. On the left a big old tree with a thick curving branch with a few leaves. On the right a cute chubby round little bat with a fluffy warm cocoa-brown body, two big rounded ears and dark plum-brown wings flies toward the tree. Between them, soft turquoise glowing curved ripples of sound travel from the bat to the branch, and where they touch the branch, softer pale-mint ripples bounce back from the branch toward the bat's big ears, like echoes on water. Turquoise, moss green and moonlight silver palette. Adorable, calm, not scary. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Inside a dark cozy cave: rounded rock pillars and hanging stalactites in soft violet and rosy-mauve tones. A cute chubby round little bat with a fluffy warm cocoa-brown body, two big rounded ears and dark plum-brown wings, drawn large in the center, glides gracefully through a gap between two rock pillars. Faint glowing lavender ripples around the bat softly outline the nearby rocks, as if the bat feels the shapes with sound. Violet, mauve and soft lavender glow palette, gentle and magical, not scary. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. At dusk, three cute chubby round little bats with fluffy warm cocoa-brown bodies and big rounded ears hang upside down in a row from a gently curved tree branch, wings folded like little cloaks. Their round shiny dark eyes are wide open, gazing at a big soft glowing peach-colored full moon rising behind them. A few leaves on the branch, a few twinkling stars. Peach, rose and dusky blue palette, sweet and calm, not scary, no teeth. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "박쥐는 입이나 코로 소리를 내보낸다",
+   "url": "https://askabiologist.asu.edu/echolocation",
+   "note": "애리조나주립대 Ask A Biologist: 'To echolocate, bats send out sound waves from the mouth or nose.'"
+  },
+  {
+   "claim": "박쥐가 내는 소리는 아주 높아서 사람 귀엔 대부분 안 들린다(초음파)",
+   "url": "https://dnr.maryland.gov/wildlife/Pages/plants_wildlife/bats/batelocu.aspx",
+   "note": "메릴랜드 자연자원부: 'emitting high frequency sound pulses through their mouth or nose', 'Most bat echolocation occurs beyond the range of human hearing.' ASU: 'Humans cannot hear ultrasonic sounds made by echolocating bats.'"
+  },
+  {
+   "claim": "사람이 듣기 힘든 그 소리를 초음파라고 부른다",
+   "url": "https://www.sciencetimes.co.kr/news/%EB%B0%95%EC%A5%90%EC%B2%98%EB%9F%BC-%EC%86%8C%EB%A6%AC%EB%A1%9C-%EB%B3%B4%EB%8A%94-%EA%B8%B0%EC%88%A0-%EA%B0%9C%EB%B0%9C/",
+   "note": "사이언스타임즈: '사람의 귀로 듣기 힘든 초음파를 발사한 다음 … 부딪혀 되돌아오는 반사파를 정확하게 감지'"
+  },
+  {
+   "claim": "소리가 물건에 부딪혀 튕겨 나와 박쥐 귀로 돌아온다(메아리)",
+   "url": "https://askabiologist.asu.edu/echolocation",
+   "note": "'The echo bounces off the object and returns to the bats' ears.'"
+  },
+  {
+   "claim": "메아리가 돌아오는 데 걸린 시간으로 얼마나 먼지 안다(빨리 오면 가깝고 늦으면 멀다)",
+   "url": "https://www.snexplores.org/article/echoes-hunting",
+   "note": "Science News Explores: 'keeping track of the time between when it makes the sound and when the echo returns' → 물체가 얼마나 먼지 앎. '빨리=가깝다'는 이 문장에서 풀어 쓴 것"
+  },
+  {
+   "claim": "메아리로 물건의 자리·크기·모양을 알아 깜깜한 곳에서도 길을 빨리 찾는다",
+   "url": "https://askabiologist.asu.edu/echolocation",
+   "note": "'Bats listen to the echoes to figure out where the object is, how big it is, and its shape.', 'they can use echolocation to find their way around very quickly in total darkness.'"
+  },
+  {
+   "claim": "반향정위: 스스로 낸 소리가 되돌아오는 것으로 물체의 위치 등을 아는 것",
+   "url": "https://www.sciencetimes.co.kr/news/%EB%B0%95%EC%A5%90%EC%B2%98%EB%9F%BC-%EC%86%8C%EB%A6%AC%EB%A1%9C-%EB%B3%B4%EB%8A%94-%EA%B8%B0%EC%88%A0-%EA%B0%9C%EB%B0%9C/",
+   "note": "'동물이 스스로 소리를 낸 후 주변에 있는 물체로부터 반사돼 되돌아오는 음파를 식별해 그 위치 등을 파악하는 것'"
+  },
+  {
+   "claim": "박쥐는 눈이 멀지 않았고 눈으로 볼 수 있다",
+   "url": "https://dnr.maryland.gov/wildlife/Pages/plants_wildlife/bats/batelocu.aspx",
+   "note": "'Bats can see as well as humans can'. ASU: 'Bats aren't blind'"
+  }
+ ]
+}
