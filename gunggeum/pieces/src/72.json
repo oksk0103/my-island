@@ -1,0 +1,110 @@
+{
+ "ep": 72,
+ "date": "2026-12-30",
+ "topic": "헬륨 풍선",
+ "field": "과학",
+ "cat": "공기",
+ "home": {
+  "f": "헬륨 풍선은 왜 위로 떠오를까?",
+  "q": "헬륨 풍선은 왜 며칠 뒤 가라앉을까?",
+  "tag": "공기 · 헬륨 풍선"
+ },
+ "cover": {
+  "h": "헬륨 풍선은<br>왜 위로<br>떠오를까?",
+  "label": "둥실 뜨는 풍선"
+ },
+ "scenes": [
+  {
+   "k": "공기의 무게",
+   "h": "보이지 않는 공기도<br>무게가 있다",
+   "b": "공기는 눈에 안 보이지만 <em>무게</em>가 있어. 1리터 우유갑만큼이 1그램쯤이야.",
+   "step": "달아 보기",
+   "cap": "공기가 든 쪽으로 기운 막대"
+  },
+  {
+   "k": "가벼운 헬륨",
+   "h": "헬륨은 공기보다<br>훨씬 가볍다",
+   "b": "풍선 속 <em>헬륨</em>도 눈에 안 보이는 기체야. 같은 1리터가 0.2그램도 안 돼.",
+   "step": "견줘 보기",
+   "cap": "공기 풍선과 헬륨 풍선"
+  },
+  {
+   "k": "밀어 올리기",
+   "h": "무거운 공기가<br>풍선을 밀어 올린다",
+   "b": "물속에 누른 공이 쑥 솟는 것과 같아. 공기가 풍선을 위로 미는 이 힘이 <em>부력</em>이야.",
+   "step": "띄워 보기",
+   "cap": "물속에서 솟는 공과 뜨는 풍선"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "보이지 않는 공기도<br>무게가 있다.",
+   "헬륨은 공기보다<br>훨씬 가볍다.",
+   "둘레의 공기가 풍선을<br>위로 밀어 올린다."
+  ],
+  "words": [
+   [
+    "기체",
+    "공기처럼 모양 없이 퍼지는 것"
+   ],
+   [
+    "헬륨",
+    "공기보다 훨씬 가벼운 기체"
+   ],
+   [
+    "부력",
+    "물이나 공기가 위로 미는 힘"
+   ]
+  ]
+ },
+ "end": {
+  "q": "헬륨 풍선은 왜 며칠 뒤 가라앉을까?",
+  "a": "헬륨 알갱이는 아주 작거든. 고무풍선의 작은 틈으로 조금씩 새어 나가.",
+  "h": "물에 공을<br>꾹 눌렀다가<br>놓아 봐.",
+  "btn": "답 보기"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single shiny bright red round party balloon centered, large, filling most of the picture, floating upright with its small knot at the bottom and one thin cream-white string hanging down in a gentle curve, a soft highlight on its upper left, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A simple homemade balance: one long straight wooden stick hanging from a single string tied at its exact middle, the stick clearly tilted. From the left end of the stick hangs one big round fully inflated sky-blue balloon, and this left end is clearly lower. From the right end hangs one small limp empty flat sky-blue balloon with no air in it, and this right end is clearly higher. Only two balloons in total. Warm lamp glow from above, a few soft dust sparkles, sky blue, honey and wood-brown palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos. ('soft cloudy edges' 문구는 회색 얼룩을 피하려고 뺌 — 아래 장면도 같음)",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A cozy corner of a child's room with a warm wooden floor and a soft round rug. On the left, one round sky-blue balloon lies resting down on the floor, its short string lying loose on the rug. On the right, one shiny bright red round balloon floats high up in the air, its thin cream-white string pulled straight and tight down to a small wooden toy block on the floor that holds it. Exactly two balloons, both large. A small glowing star-shaped night lamp between them. Bright red, sky blue and warm honey palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A split-level view of a calm pond at dusk, the water surface running horizontally across the middle. In the lower left, under the clear turquoise water, one yellow-and-white striped beach ball shoots upward toward the surface, trailing a stream of round silver bubbles below it and making a small splash ring above. In the upper right, above the water in the evening air, one shiny bright red round balloon with a thin cream-white string rises up into the sky among two small soft peach clouds and a few early stars. Both the ball and the balloon are large and clearly moving upward. Turquoise, bright red and peach palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges. A wide horizontal composition that spreads across the whole width of the picture, seen from the front at eye level: in the centre a large round mint-green enamel wash basin full of clear water stands on a warm wooden floor, and one orange rubber ball floats on the water with gentle ripples. On the left a yellow rubber duck and a folded cream towel. On the right, one bright red balloon that has become small, soft and a little wrinkled rests low just above the floor, its thin cream-white string lying loose. A small warm lantern glows behind the basin. The basin and balloon are big. Mint, bright red and warm honey palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos. (두 번째로 그린 것 — 첫 그림은 세로로 좁게 나와 다시 그림)"
+ },
+ "src": [
+  {
+   "claim": "공기에도 무게가 있다 — 막대 양 끝에 단 풍선 가운데 공기가 든 쪽이 더 무겁다",
+   "url": "https://www.noaa.gov/jetstream/ll-heavyair",
+   "note": "NOAA JetStream 'Heavy Air': 'To show that air has weight, the air is removed from one of two balanced balloons, throwing the balance off.' 'the inflated balloon now weighs more than the deflated one'"
+  },
+  {
+   "claim": "공기 1리터는 1그램쯤이다",
+   "url": "https://science.howstuffworks.com/helium.htm/printable",
+   "note": "'a liter of water weighs about 1,000 grams, while a liter of air weighs about 1 gram' (계산에는 질소 1.2506g/L에서 1.25g을 어림값으로 씀)"
+  },
+  {
+   "claim": "헬륨 1리터는 0.2그램이 안 되고 공기보다 훨씬 가볍다",
+   "url": "https://science.howstuffworks.com/helium.htm/printable",
+   "note": "헬륨은 리터당 0.1785그램. 'As long as the helium plus the balloon is lighter than the air it displaces, the balloon will float in the air.'"
+  },
+  {
+   "claim": "헬륨은 공기보다 가벼워 풍선을 띄우고, 공기를 넣은 풍선은 뜨지 않는다",
+   "url": "https://howthingsfly.si.edu/ask-an-explainer/what-buoyant-force-helium-balloon-and-regular-balloon",
+   "note": "스미스소니언 항공우주박물관: 'A regular balloon is filled with air, so it will not rise.' 'Helium, however, is lighter than air and can lift a balloon'"
+  },
+  {
+   "claim": "풍선을 밀어 올리는 것은 헬륨이 아니라 둘레의 공기이고, 그 위로 미는 힘이 부력이다",
+   "url": "https://howthingsfly.si.edu/Lighter-Than-Air",
+   "note": "'It's not the helium that pushes the balloon up; it's the air around it.' 'This upward force is called buoyancy.' 'Helium balloons float because they are lighter than the air they replace.'"
+  },
+  {
+   "claim": "물속에 누른 공이 솟는 것과 헬륨 풍선이 뜨는 것은 같은 원리다. 부력은 물이나 공기(액체·기체)가 위로 미는 힘이다",
+   "url": "https://www.snexplores.org/article/scientists-say-buoyancy-definition-pronunciation",
+   "note": "Science News Explores: 'Buoyancy is the upward force a gas or liquid exerts on an object placed in it.' 물속에 누른 비치볼은 'shoots upward'. 'The air pushes upwards on the balloon just as water pushes upwards on a beachball.'"
+  },
+  {
+   "claim": "헬륨 알갱이(원자)는 아주 작아 고무풍선의 작은 틈으로 새어 나가고, 그래서 풍선이 가라앉는다",
+   "url": "https://science.howstuffworks.com/question10.htm",
+   "note": "'Helium is a very small atom, and latex is pretty porous at the scale of a helium atom.' 풍선의 뜨는 힘에 여유가 거의 없어 헬륨이 조금만 빠져도 가라앉는다고 설명. '며칠'은 어림 표현(이 페이지는 하루쯤 지나면 가라앉는 풍선을 다룸)"
+  }
+ ]
+}

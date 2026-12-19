@@ -1,0 +1,110 @@
+{
+ "ep": 73,
+ "date": "2026-12-31",
+ "topic": "카멜레온 색",
+ "field": "과학",
+ "cat": "동물",
+ "home": {
+  "f": "카멜레온은 어떻게 색을 바꿀까?",
+  "q": "추운 아침엔 왜 몸이 어두워질까?",
+  "tag": "동물 · 카멜레온 색"
+ },
+ "cover": {
+  "h": "카멜레온은<br>어떻게 색을<br>바꿀까?",
+  "label": "초록 카멜레온"
+ },
+ "scenes": [
+  {
+   "k": "피부 속",
+   "h": "피부 속에 작은<br>결정이 줄지어 있다",
+   "b": "피부 속 세포에 아주 작은 <em>결정</em>이 가지런히 줄지어 있어. 이 결정들이 빛을 되비춰 색을 만들어.",
+   "step": "들여다보기",
+   "cap": "피부 속에 줄지어 선 결정"
+  },
+  {
+   "k": "촘촘할 때",
+   "h": "편안할 땐 촘촘해서<br>초록빛을 띤다",
+   "b": "마음이 편안하면 결정들이 <em>촘촘하게</em> 모여 있어. 그러면 파란빛과 초록빛을 되비춰.",
+   "step": "쉬게 하기",
+   "cap": "편안할 때의 초록 카멜레온"
+  },
+  {
+   "k": "벌어질 때",
+   "h": "들뜨면 벌어져서<br>노랑 빨강이 된다",
+   "b": "들뜨면 결정 사이가 <em>벌어져</em> 노랑, 주황, 빨강을 되비춰. 숨으려는 게 아니라 마음을 알리는 신호야.",
+   "step": "만나 보기",
+   "cap": "들떠서 노랗게 변한 카멜레온"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "피부 속에 작은 결정이<br>줄지어 있다.",
+   "편안하면 촘촘해서<br>초록빛을 되비춘다.",
+   "들뜨면 벌어져서<br>노랑 빨강을 되비춘다."
+  ],
+  "words": [
+   [
+    "결정",
+    "알갱이가 가지런히 쌓인 것"
+   ],
+   [
+    "되비추다",
+    "들어온 빛을 도로 내보내다"
+   ],
+   [
+    "신호",
+    "마음이나 뜻을 알리는 표시"
+   ]
+  ]
+ },
+ "end": {
+  "q": "추운 아침엔 왜 몸이 어두워질까?",
+  "a": "어두운 색은 햇볕을 잘 받거든. 추운 아침엔 몸을 어둡게 해서 빨리 데워.",
+  "h": "비눗방울을 불어<br>무지갯빛을<br>찾아봐.",
+  "btn": "답 보기"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single panther chameleon centered, large, filling most of the picture, seen from the side facing left, gripping a short thin brown twig. Accurate chameleon body: leaf-green skin with soft turquoise-blue bands along the flank, a tall flat body, a helmet-like crest on the head, one round cone-shaped turret eye with a tiny pupil, four legs with tong-like gripping feet, and a long tail curled into a neat spiral. Gentle friendly look, soft rim light, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A friendly science picture-book view: on the left, a leaf-green panther chameleon with soft turquoise bands, seen from the side on a thin branch, with a round turret eye, four legs and a spiral curled tail. From a spot on its flank a big round magnifying-lens circle opens toward the right and fills the right half of the picture. Inside the big circle we see deep inside the skin: many tiny shiny pearl-like round crystals arranged in very neat, even rows and columns like a tidy grid of little glass beads, glinting softly blue-white in a soft teal jelly. Simple, clear, uncluttered. Leaf green, teal and pearl white palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos. ('soft cloudy edges' 문구는 회색 얼룩을 피하려고 뺌 — 아래 장면도 같음)",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A calm, relaxed panther chameleon resting on a leafy rainforest branch in gentle morning light, seen from the side facing right, large in the frame. Its skin is calm leaf-green with soft turquoise-blue bands, the same green as the leaves around it. Round turret eye half relaxed, four legs with gripping feet holding the branch, long tail curled in a spiral. In the upper left corner floats a small round bubble showing tiny pearl-like crystals packed tightly close together in a dense neat grid, glowing blue. Dewy leaves, peaceful mood. Leaf green, turquoise and soft blue palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Two panther chameleons meeting on one long horizontal branch, facing each other from the left and the right, both large. The chameleon on the left is excited and showing off: its skin glows bright sunny yellow and orange with vivid red bands, body puffed tall. The chameleon on the right is still calm leaf-green with soft turquoise bands. Each has one round turret eye, four legs with gripping feet, and a long spiral curled tail. In the upper centre floats a small round bubble showing tiny pearl-like crystals spread far apart with wide gaps between them, glowing warm yellow-red. Warm sunset light, a few leaves. Yellow, orange-red and leaf green palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges. A wide horizontal composition at chilly early dawn: on the left, a panther chameleon whose skin has turned dark brownish-charcoal sits on a bare branch, body turned flat sideways toward a low golden rising sun on the right horizon, soaking up the first warm rays. Round turret eye, four legs with gripping feet, long spiral curled tail. Around it float several large shimmering soap bubbles with rainbow swirls of pink, green and blue on their thin skins. Misty cool blue air with a warm golden glow from the sun. Charcoal brown, gold and soft rainbow palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "카멜레온 피부 속 세포에는 아주 작은 결정(나노결정)이 층층이 가지런히 늘어서 있고, 이 결정의 배열을 바꿔 색을 바꾼다",
+   "url": "https://www.unige.ch/medias/en/2015/cdp150310-en",
+   "note": "제네바대 보도자료(2015): 'the changes take place via the active tuning of a lattice of nanocrystals', 'These nanocrystals are arranged in layers that alternate with cytoplasm, within cells called iridophores.'"
+  },
+  {
+   "claim": "결정의 격자를 조절해 색을 바꾼다(원 논문)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/4366488/",
+   "note": "Teyssier 외, Nature Communications 2015 초록: chameleons 'shift colour through active tuning of a lattice of guanine nanocrystals'. 색 변화는 'social interactions such as male contests or courtship' 때 일어남"
+  },
+  {
+   "claim": "편안할 때는 결정이 촘촘하게 모여 파란빛과 초록빛을 되비춘다",
+   "url": "https://www.nationalgeographic.com/animals/article/animals-chameleons-reptiles-science-colors",
+   "note": "내셔널지오그래픽: 'the nanocrystals are close together and reflect blue and green light'. 제네바대: 'When the chameleon is calm, the latter are organised into a dense network' → 'the blue wavelengths' 반사"
+  },
+  {
+   "claim": "들뜨면 결정 사이가 벌어져 노랑·주황·빨강을 되비춘다",
+   "url": "https://www.nationalgeographic.com/animals/article/animals-chameleons-reptiles-science-colors",
+   "note": "'When agitated, however, the space between the nanocrystals increases.' 맞수를 본 수컷은 초록에서 'yellow, orange, or even red'로 바뀜. 제네바대: 'when excited, it loosens its lattice of nanocrystals, which allows the reflection of other colors, such as yellows or reds'"
+  },
+  {
+   "claim": "색 바꾸기는 배경에 맞춰 숨으려는 것이 아니라 다른 카멜레온에게 보내는 신호다",
+   "url": "https://www.nationalgeographic.com/animals/article/chameleon-camouflage-color-change-myth-news",
+   "note": "'these enigmatic lizards cannot transform the color of their skin to match any background.' 가장 밝은 색은 'help these lizards defend territory and attract mates'. 다른 내셔널지오그래픽 글: 'they also change due to temperature shifts or emotions' — 원고의 '마음'은 이 emotions를 옮긴 말"
+  },
+  {
+   "claim": "추운 아침에는 몸 색을 어둡게 해서 빨리 따뜻해진다",
+   "url": "https://www.nationalgeographic.com/animals/article/chameleon-camouflage-color-change-myth-news",
+   "note": "추울 때 해가 뜨면 카멜레온은 'wash themselves with melanin to darken and thus accelerate warming'. 내셔널지오그래픽 키즈: 'They often change color to warm up or cool down.' 같은 글은 체온 조절 쪽 연구가 아직 적다('poorly-researched')고도 적음"
+  },
+  {
+   "claim": "비눗방울의 무지갯빛도 물감이 아니라 얇은 막(아주 작은 구조)이 빛과 만나 생기는 색이다(집에서 해 보기)",
+   "url": "https://kids.frontiersin.org/articles/10.3389/frym.2024.1432589",
+   "note": "Frontiers for Young Minds: 'some colors arise from chemicals, while others result from the interaction of light with tiny structures.' 'When a material is as thin as the shell of a soap bubble, it can reflect color, depending on its thickness.'"
+  }
+ ]
+}
