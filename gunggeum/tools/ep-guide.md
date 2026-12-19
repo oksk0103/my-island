@@ -28,7 +28,7 @@
 ## 4. 그림 (편의 얼굴 — 그림책 수준이어야 한다)
 - 도구: `mcp__Magic_Patterns__generate_image` (osId `4KWjdji9DL3Qb5QgoZUgKG`, conversation `rua-ep-NN`). 한 번에 여러 장을 같이 부른다. 받은 그림은 `/root/.claude/projects/…/tool-results/mcp-Magic_Patterns-blob-….jpg`로 저장되고 그 경로가 도구 결과에 부른 순서대로 나온다.
 - 장면·마무리 그림(4장): aspectRatio `3:2`. 프롬프트 앞머리를 고정한다:
-  `Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette with soft cloudy edges, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. `
+  `Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. `
   그 뒤에 장면을 구체적으로(무엇이 어디에 어떤 모습으로, 실제 생김새대로). 끝에 고정: ` No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.`
 - 표지 그림(1장): aspectRatio `1:1`. `Rich children's picture-book illustration, gouache with soft digital painting. A single [주인공] centered, large, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.`
 - **사람·손·얼굴은 그리지 않는다**(옛이야기도 동물·사물·풍경으로 보여 준다: 제비와 박, 까치 다리와 은하수처럼). 글자·숫자·화살표도 넣지 않는다(설명은 `cap` 글로).

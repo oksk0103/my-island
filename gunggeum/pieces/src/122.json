@@ -1,0 +1,145 @@
+{
+ "ep": 122,
+ "date": "2027-01-19",
+ "topic": "이글루",
+ "field": "국어",
+ "cat": "세계 이야기",
+ "home": {
+  "f": "이글루 안은 왜 안 추울까?",
+  "q": "지금도 이글루에서 살까?",
+  "tag": "세계 이야기 · 이글루"
+ },
+ "cover": {
+  "h": "이글루<br>안은 왜<br>안 추울까?",
+  "label": "눈으로 지은 집"
+ },
+ "scenes": [
+  {
+   "k": "눈 집",
+   "h": "이글루는<br>눈으로 지은 집이다",
+   "b": "북극의 <em>이누이트</em>는 옛날 겨울이면 단단한 눈으로 이글루를 지어 지냈어. 이글루는 이누이트 말로 '집'이야.",
+   "step": "가 보기",
+   "cap": "오로라 아래 이글루와 썰매개"
+  },
+  {
+   "k": "눈 속 공기",
+   "h": "눈 속에 갇힌<br>공기가 열을 막는다",
+   "b": "갓 내린 눈은 90~95%쯤이 <em>공기</em>야. 갇힌 공기는 잘 안 움직여서 안의 따뜻함이 밖으로 잘 못 빠져나가.",
+   "step": "들여다보기",
+   "cap": "얼음 알갱이 사이 작은 공기 방"
+  },
+  {
+   "k": "따뜻한 안",
+   "h": "따뜻한 공기는<br>위에 머문다",
+   "b": "몸의 열과 작은 <em>기름등잔</em>이 안을 데워. 입구는 바닥보다 낮아서 찬 공기는 아래로, 따뜻한 공기는 위로 모여.",
+   "step": "불 켜기",
+   "cap": "높은 잠자리, 낮은 입구"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "이글루는 이누이트가<br>눈으로 지은 집이다.",
+   "눈 속에 갇힌 공기가<br>따뜻함을 지킨다.",
+   "따뜻한 공기는 위에,<br>찬 공기는 아래에 있다."
+  ],
+  "words": [
+   [
+    "이누이트",
+    "북극 땅에 사는 사람들"
+   ],
+   [
+    "이글루",
+    "이누이트 말로 '집'"
+   ],
+   [
+    "기름등잔",
+    "기름을 태워 불을<br>밝히는 그릇"
+   ]
+  ]
+ },
+ "end": {
+  "q": "지금도 이글루에서 살까?",
+  "a": "아니, 요즘 이누이트는 보통 집에 살아. 이글루는 소중한 문화로 이어 가.",
+  "h": "얼음 두 개 중<br>하나만 수건에 싸서<br>녹는 걸 견줘 봐.",
+  "btn": "답 보기"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single snow igloo centered, large: a round white dome built from neatly stacked curved snow blocks in a spiral pattern, with a small arched entrance tunnel at the front glowing with warm golden light from inside, a little fresh snow on top, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no faces, no logos.",
+  "s0": "[고정 앞머리, 'soft cloudy edges' 대신 'the scene melts smoothly into darkness at its edges, no clouds or fog around it'] A wide snowy Arctic plain at winter twilight under soft green northern lights: a white snow-block igloo dome with a low entrance tunnel glowing warm gold stands in the middle, large. Beside it rests a long wooden dog sled loaded with bundled furs, and four fluffy grey-and-white sled dogs (huskies) lie curled up asleep in the snow nearby. Cool mint, snow-white and pale violet palette. [고정 끝]",
+  "s1": "[고정 앞머리, 위와 같음] A big round, irregular, lumpy chunk of packed snow floating in the center, like a magnifying-glass view into snow: inside it, a loose lacy jumble of sparkling clear ice grains and small snowflake crystals, with many little round pockets of empty still air between them. The right side lit by a gentle warm golden glow; on the left, cold pale-blue wind swirls stay outside. No straight edges, no square or rectangular shapes. [고정 끝] (2번째 — 첫 그림은 네모난 판처럼 나와 다시 그림)",
+  "s2": "[고정 앞머리, 위와 같음] A cutaway side view of a snow igloo cut in half like a dollhouse: the snow-block dome wall in cross-section; inside, a high raised snow sleeping platform covered with thick caribou furs; a small half-moon shaped grey stone oil lamp with a row of tiny flames on a snow ledge. On the left, the entrance is a sunken trench tunnel dug below the floor level. Warm orange-gold glow fills the upper dome, the sunken tunnel is cool blue. [고정 끝] (2번째 — 첫 그림은 입구가 바닥보다 낮게 보이지 않아 다시 그림)",
+  "end": "[고정 앞머리, 가장자리 문장 대신 'No frame, no border, no window shape, no rounded rectangle: the painted scene fades out softly and irregularly into the flat navy like an oval glow', 중앙 70%] A modern small Arctic town on a gentle snowy hill: colorful wooden houses (red, yellow, teal, blue) with snowy pitched roofs on short stilts, warm windows, chimney steam; in the front snow one small white snow-block igloo with a glowing doorway; soft green northern lights. [고정 끝] (2번째 — 첫 그림은 둥근 네모 창틀처럼 테두리가 보여 다시 그림)"
+ },
+ "src": [
+  {
+   "claim": "이글루는 이누이트가 겨울에 지내던 눈 집이다(옛날 겨울 사냥길에 지었다)",
+   "url": "https://thecanadianencyclopedia.ca/en/article/igloo",
+   "note": "Canadian Encyclopedia 'Igloo': 'Historically, it was used by Inuit families and traveling hunters during the winter season.' 사냥꾼은 작은 것을 지어 'to shelter them through the night or during a storm'"
+  },
+  {
+   "claim": "이글루는 겨울 사냥 캠프에서 쓰던 임시 집이다",
+   "url": "https://www.ldeo.columbia.edu/edu/polareducation/PolarWeekend/EducationTemplate-igloo.pdf",
+   "note": "컬럼비아대 Lamont-Doherty 교육 자료: 'a temporary winter shelter built by Inuit to be used mainly in winter hunting camps'"
+  },
+  {
+   "claim": "이누이트는 북극에 사는 사람들이다",
+   "url": "https://www.mentalfloss.com/science/physics/how-igloos-stay-warm",
+   "note": "'the Inuit, the Indigenous peoples of the Arctic and subarctic regions'"
+  },
+  {
+   "claim": "'이글루'는 이누이트 말(이누티투트)로 '집'이라는 뜻이다",
+   "url": "https://thecanadianencyclopedia.ca/en/article/igloo",
+   "note": "'iglu in Inuktitut, meaning “house”'"
+  },
+  {
+   "claim": "갓 내린 눈은 90~95%쯤이 공기다",
+   "url": "https://nsidc.org/learn/parts-cryosphere/snow/why-snow-matters",
+   "note": "NSIDC: 'Fresh, uncompacted snow typically contains 90 to 95 percent trapped air.'"
+  },
+  {
+   "claim": "갇힌 공기는 잘 움직이지 않아 열이 잘 빠져나가지 못한다",
+   "url": "https://nsidc.org/learn/parts-cryosphere/snow/why-snow-matters",
+   "note": "'Since the air can barely move, heat transfer is minimal.' 'Snow acts like an insulating blanket.' 워털루대 Chem13 News(https://uwaterloo.ca/centre-advanced-science-education/news/snow-making-life-possible-arctic): 낮은 열전도는 'all the air trapped in between the crystals' 덕분. 이글루용 다져진 눈에도 'a significant proportion of air'"
+  },
+  {
+   "claim": "이글루의 단단한 눈 벽은 몸의 열을 가두는 단열재다",
+   "url": "https://thecanadianencyclopedia.ca/en/article/igloo",
+   "note": "'the hard snow walls of the igloo are good insulators that keep in body heat'"
+  },
+  {
+   "claim": "몸의 열과 작은 기름등잔이 안을 데운다",
+   "url": "https://thecanadianencyclopedia.ca/en/article/igloo",
+   "note": "'the heat generated by oil lamps (known as qulliq.)'. 워털루대 글: 'warm air inside (often about +20 °C from body heat plus a small lamp)'"
+  },
+  {
+   "claim": "입구는 바닥보다 낮다",
+   "url": "https://www.mentalfloss.com/science/physics/how-igloos-stay-warm",
+   "note": "'the entranceway is low-ceilinged and below ground level'. 워털루대 글도 'The entrance-way, a short tunnel, is therefore below ground level.' Canadian Encyclopedia: 'Narrow passageways, sometimes dug just below ground level'"
+  },
+  {
+   "claim": "따뜻한 공기는 위로, 찬 공기는 아래로 간다(잠자리는 높게)",
+   "url": "https://www.mentalfloss.com/science/physics/how-igloos-stay-warm",
+   "note": "'Warmer air then rises and cooler air sinks.' 'a sleeping platform is raised a foot or so above the living area floor.' Canadian Encyclopedia: 'tiered floors, so that people can sleep above ground, where it is warmer'"
+  },
+  {
+   "claim": "요즘 이누이트는 보통 집에서 산다(end.a)",
+   "url": "https://thecanadianencyclopedia.ca/en/article/igloo",
+   "note": "'While igloos are no longer the common type of housing used by the Inuit, they remain culturally significant' / 'Today, Inuit live in permanent houses.'"
+  },
+  {
+   "claim": "이글루는 지금도 소중한 문화로 이어진다(end.a)",
+   "url": "https://thecanadianencyclopedia.ca/en/article/igloo",
+   "note": "'they remain culturally significant'"
+  },
+  {
+   "claim": "낱말: 기름등잔 = 기름을 태워 불을 밝히는 그릇(쿨리크)",
+   "url": "https://thecanadianencyclopedia.ca/en/article/igloo",
+   "note": "'oil lamps (known as qulliq.)' — 쉬운 풀이로 고쳐 씀"
+  },
+  {
+   "claim": "집에서 해 보기: 얼음 하나만 수건에 싸 두고 녹는 빠르기 견주기",
+   "url": "https://nsidc.org/learn/parts-cryosphere/snow/why-snow-matters",
+   "note": "갇힌 공기가 열 이동을 막는다('heat transfer is minimal')는 원리를 보는 활동 제안. 결과 자체의 근거 문장은 아님"
+  }
+ ]
+}

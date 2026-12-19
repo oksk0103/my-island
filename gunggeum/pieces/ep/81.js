@@ -8,7 +8,7 @@ EPX[81]={...{"day": "1월 8일", "topic": "빵이 부푸는 까닭", "cat": "먹
    tx(S,1120,712,"갓 구운 빵",'v22m','middle');
    let on=false;return ()=>{if(on||calm())return;on=true;loop(S,t=>P.setAttribute('transform',`translate(0,${(4*Math.sin(t*.6)).toFixed(1)})`));};}},
  scenes:[
-  {...{"k": "효모", "h": "반죽 속에<br>작은 생물이 산다", "b": "빵 반죽에 넣는 <em>효모</em>는 눈에 안 보일 만큼 작은 생물이야. 몸이 세포 하나뿐인데 살아 있어.", "steps": ["들여다보기"]},
+  {...{"k": "효모", "h": "반죽 속에<br>작은 생물이 산다", "b": "빵 반죽에 넣는 <em>효모</em>는 눈에 안 보일 만큼 작은 생물이야. 몸이 세포 하나로 된 생물이지.", "steps": ["들여다보기"]},
    draw(S){const W=810,H=540,X=667,Y=112,im=P81(S,'art/81-s0.webp',X,Y,W,H,'m81a',.3);
     const g=grp(S,0);tx(g,X+W/2,Y+H+50,"반죽 속 아주 작은 효모",'v28','middle');
     return ()=>U81(im,()=>show(g));}},

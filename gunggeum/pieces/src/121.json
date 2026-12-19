@@ -1,0 +1,130 @@
+{
+ "ep": 121,
+ "date": "2027-01-18",
+ "topic": "안녕",
+ "field": "국어",
+ "cat": "말의 유래",
+ "home": {
+  "f": "'안녕'은 무슨 뜻일까?",
+  "q": "'안녕히 가세요'의 '안녕히'는?",
+  "tag": "말의 유래 · 안녕"
+ },
+ "cover": {
+  "h": "'안녕'은<br>무슨 뜻일까?",
+  "label": "인사하는 참새"
+ },
+ "scenes": [
+  {
+   "k": "한자말",
+   "h": "안녕은<br>한자로 된 말이다",
+   "b": "안녕은 한자 두 글자 <em>安寧</em>으로 써. 앞 글자는 편안할 안, 뒤 글자는 편안할 녕이야.",
+   "step": "글자 보기",
+   "cap": "붓과 벼루, 하얀 한지"
+  },
+  {
+   "k": "두 글자",
+   "h": "두 글자 모두<br>편안하다는 뜻이다",
+   "b": "편안한 글자가 두 번 겹쳤지? 그래서 안녕은 아무 <em>탈</em>, 곧 걱정거리 없이 편안하다는 뜻이야.",
+   "step": "편안히 쉬기",
+   "cap": "햇볕 아래 편안한 고양이"
+  },
+  {
+   "k": "인사말",
+   "h": "편안하냐고<br>묻는 인사다",
+   "b": "'안녕하세요?'는 몸과 마음이 편안하냐고 <em>안부</em>를 묻는 말이야. 친구끼린 만날 때도 헤어질 때도 '안녕!' 해.",
+   "step": "인사하기",
+   "cap": "만나서 반가운 참새 둘"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "안녕은 한자 두 글자<br>安寧으로 쓴다.",
+   "두 글자 모두<br>편안하다는 뜻이다.",
+   "'안녕하세요'는 편안한지<br>안부를 묻는 인사다."
+  ],
+  "words": [
+   [
+    "안녕",
+    "아무 탈 없이 편안함"
+   ],
+   [
+    "安寧",
+    "편안할 안,<br>편안할 녕"
+   ],
+   [
+    "안부",
+    "잘 지내는지<br>서로 묻는 일"
+   ]
+  ]
+ },
+ "end": {
+  "q": "'안녕히 가세요'의 '안녕히'는?",
+  "a": "탈 없이 편안하게라는 뜻이야. 편안히 잘 가라는 인사지.",
+  "h": "자기 전에<br>'안녕히 주무세요'<br>인사해 봐.",
+  "btn": "답 보기"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single small round cheerful Eurasian tree sparrow centered, large, perched on a short bare twig, with a chestnut-brown cap, white cheeks with a small black cheek spot, brown streaked wings, one wing lifted up as if waving hello, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "[고정 앞머리, 'soft cloudy edges' 대신 'the scene melts smoothly into darkness at its edges, no clouds or fog around it'] On a low dark wooden Korean writing table lit by a warm candle: a traditional calligraphy brush with a bamboo handle resting on a small ceramic brush rest, a black rectangular inkstone with a little pool of ink, and a sheet of completely blank cream hanji paper held flat by a wooden paperweight. The paper is totally empty and clean. Warm amber, cream and deep brown palette. No text, no letters, no numbers, no characters, no calligraphy strokes on the paper, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "[고정 앞머리, 위와 같음] A peaceful sunny afternoon in a traditional Korean hanok courtyard: a fluffy orange tabby cat sleeping curled up, large in the center, on a warm wooden maru porch in a patch of golden sunlight, beside a sliding door with lattice and white paper panels, a small clay pot with a blooming plant, a calm blue sky glimpse above the curved tiled roof. Soft honey, warm wood and sage green palette. [고정 끝]",
+  "s2": "[고정 앞머리, 위와 같음] Early morning on a flowering pink plum branch: two small round Eurasian tree sparrows with chestnut-brown caps, white cheeks with a black cheek spot and brown streaked wings. One sits on the branch, the second is just arriving in flight from the right with wings spread, the two facing each other as if greeting. Pale-pink blossoms, sunrise peach and light blue sky. [고정 끝]",
+  "end": "[고정 앞머리, 위와 같음] A quiet moonlit night in a small Korean village: three traditional hanok houses with gently curved tiled roofs on a low hill, each with one softly glowing warm paper window, a big round pale-gold full moon and a few twinkling stars, a stone wall path winding between the houses. Calm, safe, sleepy good-night mood. [고정 끝]"
+ },
+ "src": [
+  {
+   "claim": "안녕은 한자 安寧으로 쓰는 한자말이다",
+   "url": "https://dict.wordrow.kr/m/456064/",
+   "note": "표준국어대사전 '안녕(安寧)' 옮김: 한자 安寧, 품사 감탄사·명사. 국립국어원 '궁금증을 풀어 드립니다'(https://www.korean.go.kr/nkview/nknews/200009/26_11.htm)에도 '강녕(康寧), 귀녕(歸寧), 안녕(安寧), 정녕(丁寧)'"
+  },
+  {
+   "claim": "寧은 본음이 '녕'이라 '안녕'으로 읽는다",
+   "url": "https://www.korean.go.kr/nkview/nknews/200511/88_6.html",
+   "note": "국립국어원 글: 寧은 본음이 '녕'이고, 때로 '령'(의령·회령), 단어 첫머리에서는 두음 법칙으로 '영'. 안녕(安寧)을 예로 듦"
+  },
+  {
+   "claim": "安은 '편안할 안'이다",
+   "url": "https://namu.moe/w/%E5%AE%89",
+   "note": "安 훈음 '편안 안'(편안하다/안), 어문회 준7급. 보조로 dict.wordrow.kr/m/456064 의 한자 풀이 '安(편할 안)'. 대표훈은 '편안'이고 화면엔 훈을 풀어 '편안할 안'으로 씀"
+  },
+  {
+   "claim": "寧은 '편안할 녕'이다",
+   "url": "https://namu.moe/w/%E5%AF%A7",
+   "note": "寧 훈음 '편안 녕(편안할 녕)', 어문회 준3급. dict.wordrow.kr/m/456064 도 '寧(편안할 녕)'. hangulhanja.com/en/words/안녕: 寧 'peaceful, tranquil'"
+  },
+  {
+   "claim": "안녕은 '아무 탈 없이 편안함'이라는 뜻이다",
+   "url": "https://dict.wordrow.kr/m/456064/",
+   "note": "표준국어대사전 '안녕' 명사 뜻풀이: '아무 탈 없이 편안함.' 예: '사회의 안녕과 질서를 유지하다.'"
+  },
+  {
+   "claim": "'안녕하세요?'는 몸과 마음이 편안한지 안부를 묻는 말이다",
+   "url": "https://dict.wordrow.kr/m/217941/",
+   "note": "표준국어대사전 '안녕하다' ①: '몸이 건강하고 마음이 편안하다. 안부를 전하거나 물을 때에 쓴다.' 예: '선생님, 안녕하세요?'"
+  },
+  {
+   "claim": "친구끼리는 만날 때도 헤어질 때도 '안녕'이라고 한다",
+   "url": "https://dict.wordrow.kr/m/456064/",
+   "note": "표준국어대사전 '안녕' 감탄사: '편한 사이에서, 서로 만나거나 헤어질 때 정답게 하는 인사말.' 예: '친구야, 안녕.' / '안녕, 또 만나자.'"
+  },
+  {
+   "claim": "아침 인사로 '안녕?', '안녕하세요?', '안녕히 주무셨어요?'를 쓴다",
+   "url": "https://www.korean.go.kr/nkview/nklife/2018_1/28_0104.pdf",
+   "note": "새국어생활 2018 김태경 '일반 사회에서의 언어 예절': '아침에 하는 일상적인 인사는 ‘안녕?’, ‘안녕하세요?’, ‘안녕하십니까?’, ‘안녕히 주무셨어요?’ … 등이 있다.' (마무리 '안녕히 주무세요' 해 보기의 바탕)"
+  },
+  {
+   "claim": "'안녕히'는 탈 없이 편안하게라는 뜻이다(end.a)",
+   "url": "https://hangulhanja.com/en/words/안녕히",
+   "note": "국립국어원 한국어기초사전 자료(CC BY-SA)를 옮긴 사전: 안녕히(安寧히) 부사, 'Comfortably without any problems or worries.' 표준국어대사전 원문 페이지는 직접 열지 못해 영문 풀이를 우리말로 옮김 — 근거가 다소 약함"
+  },
+  {
+   "claim": "낱말 풀이: 안부 = 잘 지내는지 서로 묻는 일",
+   "url": "https://hangulhanja.com/en/words/안부",
+   "note": "한국어기초사전 자료: 안부(安否) 'the act of asking or telling each other how one is doing, as a greeting.'"
+  },
+  {
+   "claim": "'탈'을 '걱정거리'로 풀어 씀",
+   "url": "https://namu.moe/w/%EC%95%88%EB%85%95",
+   "note": "보조 자료: 안녕은 '걱정이나 아무 탈이 없음을 의미하는 한자어'. '탈' 표제어 사전 원문은 직접 열지 못함 — 쉬운 풀이로만 씀"
+  }
+ ]
+}

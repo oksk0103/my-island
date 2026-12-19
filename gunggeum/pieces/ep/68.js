@@ -8,9 +8,9 @@ EPX[68]={...{"day": "12월 26일", "topic": "팝콘", "cat": "먹을거리", "fi
    tx(S,1120,712,"팝콘 한 통",'v22m','middle');
    let on=false;return ()=>{if(on||calm())return;on=true;loop(S,t=>P.setAttribute('transform',`translate(0,${(4*Math.sin(t*.6)).toFixed(1)})`));};}},
  scenes:[
-  {...{"k": "알갱이 속", "h": "알갱이 속에<br>물이 숨어 있다", "b": "팝콘 옥수수 알갱이 속엔 물이 조금 들어 있어. 단단한 <em>껍질</em>이 빈틈없이 감싸고 있지.", "steps": ["속 들여다보기"]},
+  {...{"k": "알갱이 속", "h": "알갱이 속에<br>물이 숨어 있다", "b": "팝콘 옥수수 알갱이 속엔 물이 조금 들어 있어. 단단한 <em>껍질</em>이 빈틈이 거의 없이 감싸지.", "steps": ["속 들여다보기"]},
    draw(S){const W=810,H=540,X=667,Y=112,im=P68(S,'art/68-s0.webp',X,Y,W,H,'m68a',.3);
-    const g=grp(S,0);tx(g,X+W/2,Y+H+50,"반으로 가른 알갱이 속 물방울",'v28','middle');
+    const g=grp(S,0);tx(g,X+W/2,Y+H+50,"알갱이 속에 숨은 물",'v28','middle');
     return ()=>U68(im,()=>show(g));}},
   {...{"k": "뜨거운 김", "h": "물이 김이 되어<br>안에서 밀어낸다", "b": "뜨거워지면 속의 물이 <em>김</em>으로 변해. 갇힌 김이 안에서 세게 미는 힘이 <em>압력</em>이야.", "steps": ["불 켜 보기"]},
    draw(S){const W=810,H=540,X=667,Y=112,im=P68(S,'art/68-s1.webp',X,Y,W,H,'m68b',.3);

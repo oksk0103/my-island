@@ -1,0 +1,115 @@
+{
+ "ep": 120,
+ "date": "2027-01-17",
+ "topic": "까치밥",
+ "field": "국어",
+ "cat": "우리 문화",
+ "home": {
+  "f": "감나무에 감을 왜 남겨 둘까?",
+  "q": "까치가 울면 무슨 일이 생긴대?",
+  "tag": "우리 문화 · 까치밥"
+ },
+ "cover": {
+  "h": "감나무에<br>감을 왜<br>남겨 둘까?",
+  "label": "눈 쌓인 감"
+ },
+ "scenes": [
+  {
+   "k": "늦가을",
+   "h": "감은 가을에<br>붉게 익는다",
+   "b": "감나무 열매는 9월에서 10월쯤 익어. 잎이 다 지면 가지에 남은 <em>붉은</em> 감이 참 예뻐.",
+   "step": "감 보기",
+   "cap": "붉은 감이 달린 늦가을 감나무"
+  },
+  {
+   "k": "텃새",
+   "h": "까치는 겨울에도<br>마을에 산다",
+   "b": "까치는 철 따라 떠나지 않고 한곳에 사는 <em>텃새</em>야. 그런데 추운 겨울엔 먹을 게 모자라.",
+   "step": "까치 찾기",
+   "cap": "눈 쌓인 돌담 위의 까치"
+  },
+  {
+   "k": "까치밥",
+   "h": "꼭대기 감은<br>새들의 몫이다",
+   "b": "옛사람들은 감을 딸 때 몇 개를 가지 끝에 남겨 뒀어. 겨울 새들 먹으라고 남긴 <em>까치밥</em>이야.",
+   "step": "나눠 먹기",
+   "cap": "까치밥을 먹는 까치와 직박구리"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "감은 가을에<br>붉게 익는다.",
+   "까치는 겨울에도<br>마을에 사는 텃새다.",
+   "남겨 둔 감은 겨울<br>새들의 까치밥이다."
+  ],
+  "words": [
+   [
+    "까치밥",
+    "새들 먹으라고 남긴 감"
+   ],
+   [
+    "텃새",
+    "철 따라 떠나지 않는 새"
+   ],
+   [
+    "가지 끝",
+    "나뭇가지의 맨 끝"
+   ]
+  ]
+ },
+ "end": {
+  "q": "까치가 울면 무슨 일이 생긴대?",
+  "a": "아침에 까치가 울면 반가운 사람이 온다는 말이 전해져. 그래서 까치를 반가운 새로 여겼대.",
+  "h": "창밖 나무에<br>어떤 새가<br>오는지 봐.",
+  "btn": "답 보기"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single short bare light-brown persimmon twig centered, large, slightly diagonal, with three ripe glossy bright orange persimmons with green-brown calyx caps hanging from it, a little soft white snow resting on top of the twig and on the persimmon caps, warm and bright, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No birds. No text, no letters, no people, no hands, no logos. (2번째 시도 — 첫 그림의 까치는 검푸른 깃이 남색 바탕과 함께 오려져 지저분해서 감만 그림)",
+  "s0": "[고정 앞머리, 'soft cloudy edges' 대신 'Borderless vignette: the painted scene dissolves into the background with ragged, organic, uneven watercolor-wash edges that differ on every side ... definitely not an oval, not a rounded rectangle, not a window, no frame, no border, no split panels'] Late autumn in a small Korean village: one big old persimmon tree, large in the center, leaves almost all fallen, bare dark branches covered with many ripe glossy orange persimmons; a few last red-orange leaves drifting; low thatched roofs and a stone wall behind, golden late-afternoon light. [고정 끝] (2번째 시도 — 첫 그림은 둥근 네모 액자처럼 나옴)",
+  "s1": "[고정 앞머리, 'soft cloudy edges' 대신 'Borderless vignette: the painted scene dissolves into the background with ragged, organic, uneven watercolor-wash edges that differ on every side ... definitely not an oval, not a rounded rectangle, not a window, no frame, no border, no split panels'] A cold quiet snowy winter morning in a Korean village: in the front, large, one black-and-white Korean magpie with a long glossy blue-black tail, white shoulders and white belly stands on a snow-covered stone wall looking around; bare snowy trees with no fruit, snowy thatched roofs, gentle snowflakes, a magpie nest of sticks high in a bare tree, one warm glowing cottage window. [고정 끝] (2번째 시도 — 첫 그림은 둥근 네모 액자처럼 나옴)",
+  "s2": "[고정 앞머리, 'soft cloudy edges' 뺌] Close view of the top of a bare snowy persimmon tree: only a few ripe orange persimmons left at the very ends of the highest thin branches; one black-and-white Korean magpie with a long glossy blue-black tail, white shoulders and white belly pecks at one happily, and on another branch a grey-brown bulbul bird waits its turn; far below the snowy roofs of a village. [고정 끝]",
+  "end": "[고정 앞머리, 'soft cloudy edges' 대신 'Borderless vignette: the painted scene dissolves into the background with ragged, organic, uneven watercolor-wash edges that differ on every side ... definitely not an oval, not a rounded rectangle, not a window, no frame, no border, no split panels'] A snowy morning sunrise: one black-and-white Korean magpie with a long glossy blue-black tail, white shoulders and white belly perches on the snowy roof ridge of a small traditional Korean tiled house, beak open singing toward the rising sun; plain roof tiles, closed snowy wooden gate, chimney smoke. No sound marks, no motion lines. [고정 끝] (2번째 시도 — 첫 그림은 부리 옆에 소리 표시 선이 있었음)"
+ },
+ "src": [
+  {
+   "claim": "감나무 열매는 9월에서 10월쯤 익는다",
+   "url": "https://encykorea.aks.ac.kr/Article/E0000705",
+   "note": "한국민족문화대백과 '감나무': '열매가 성숙하는 9∼10월의 평균기온이 21∼23℃가 되는 곳이 생육의 적지이다.'"
+  },
+  {
+   "claim": "잎이 다 지면 가지에 남은 붉은 감이 예쁘다",
+   "url": "https://encykorea.aks.ac.kr/Article/E0000705",
+   "note": "같은 글 그림 설명: '가을에 낙엽이 진 후 남은 붉은 열매가 아름답다.'"
+  },
+  {
+   "claim": "까치는 한곳에 사는 텃새다(겨울에도 마을에 산다)",
+   "url": "https://encykorea.aks.ac.kr/Article/E0011213",
+   "note": "한국민족문화대백과 '까치': '제주도와 울릉도를 제외한 전지역에서 볼 수 있는 텃새이다.' '인가 부근 활엽수에 둥우리를 틀며'. '철 따라 떠나지 않고'는 텃새의 낱말 뜻을 풀어 쓴 것"
+  },
+  {
+   "claim": "추운 겨울엔 새들이 먹을 게 모자란다",
+   "url": "https://www.rda.go.kr/middlePopOpenPopNongsaroDBView.do?no=1340",
+   "note": "농촌진흥청 '이달의 이슈 농업기술': '예부터 먹이가 부족한 겨울에 까치밥으로 남겨놓았던 감나무의 감'. 서울신문(m.seoul.co.kr/news/2015/11/29/20151129500125): '날이 추워 먹거리가 마땅찮으면 까치가 가지 끝에 내려앉아 남은 감을 쪼곤 했는데'"
+  },
+  {
+   "claim": "옛사람들은 감을 딸 때 몇 개를 가지 끝에 남겨 두었고, 이것이 겨울 새들 몫의 까치밥이다",
+   "url": "https://www.rda.go.kr/middlePopOpenPopNongsaroDBView.do?no=1340",
+   "note": "'예부터 먹이가 부족한 겨울에 까치밥으로 남겨놓았던 감나무의 감은 우리 선조들의 따뜻한 배려의 상징'. 가지 끝: 서울신문 '까치를 위해 가지 끝에 감을 남겨두는 일'. 꼭대기: historylibrary.net 'seldom pick the persimmons at the tops of trees so that birds, such as magpies, can eat them'. 표준국어대사전 원문은 열지 못함"
+  },
+  {
+   "claim": "까치밥은 까치만이 아니라 직박구리 같은 다른 새도 먹는다(그림의 직박구리)",
+   "url": "https://m.seoul.co.kr/news/2015/11/29/20151129500125",
+   "note": "서울신문 사진 설명: '직박구리 한마리가 까치밥으로 남겨둔 감을 먹고 있다.'"
+  },
+  {
+   "claim": "아침에 까치가 울면 반가운 사람이 온다는 말이 전해진다",
+   "url": "https://encykorea.aks.ac.kr/Article/E0011213",
+   "note": "'아침에 까치가 울면 그 집에 반가운 사람이 온다.'고 한다"
+  },
+  {
+   "claim": "까치를 반가운 새로 여겼다",
+   "url": "https://encykorea.aks.ac.kr/Article/E0011213",
+   "note": "'까치는 상서로운 새로 알려져 있다.' '까치는 반가운 사람이나 소식이 올 것을 알리는 새로서'"
+  }
+ ]
+}
