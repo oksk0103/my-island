@@ -1,0 +1,110 @@
+{
+ "ep": 92,
+ "date": "2027-01-19",
+ "topic": "북극곰 털",
+ "field": "과학",
+ "cat": "동물",
+ "home": {
+  "f": "북극곰 털은 정말 하얀색일까?",
+  "q": "아기 북극곰 피부도 까말까?",
+  "tag": "동물 · 북극곰 털"
+ },
+ "cover": {
+  "h": "북극곰 털은<br>정말<br>하얀색일까?",
+  "label": "눈나라 북극곰"
+ },
+ "scenes": [
+  {
+   "k": "털 한 가닥",
+   "h": "털 한 가닥은<br>투명하다",
+   "b": "북극곰 털 한 가닥은 유리처럼 <em>투명</em>해. 털에는 색깔을 내는 <em>색소</em>가 없거든.",
+   "step": "털 들여다보기",
+   "cap": "햇빛이 비치는 투명한 털"
+  },
+  {
+   "k": "속 빈 털",
+   "h": "속 빈 털이<br>빛을 흩뜨린다",
+   "b": "털 속은 대부분 <em>공기</em>가 든 빈 공간이야. 빛이 그 속에서 이리저리 흩어져서 털이 하얗게 보여.",
+   "step": "빛 비추기",
+   "cap": "속 빈 털 안에서 흩어지는 빛"
+  },
+  {
+   "k": "까만 피부",
+   "h": "털 아래 피부는<br>까만색이다",
+   "b": "털 아래 피부는 <em>까만색</em>이야. 까만 코와 발바닥이 그 피부인데, 햇볕의 열을 잘 받는다고 봐.",
+   "step": "발바닥 보기",
+   "cap": "까만 코와 까만 발바닥"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "북극곰 털 한 가닥은<br>색소 없이 투명하다.",
+   "속 빈 털이 빛을 흩뜨려<br>하얗게 보인다.",
+   "털 아래 피부는<br>까만색이다."
+  ],
+  "words": [
+   [
+    "투명",
+    "속이 훤히 비쳐 보이는 것"
+   ],
+   [
+    "색소",
+    "색깔을 내는 물질"
+   ],
+   [
+    "피부",
+    "몸 겉을 감싼 살갗"
+   ]
+  ]
+ },
+ "end": {
+  "q": "아기 북극곰 피부도 까말까?",
+  "a": "갓 태어난 아기 곰은 분홍 피부야. 서너 달쯤 지나면 까맣게 바뀌어.",
+  "h": "검은 종이와<br>흰 종이를 햇볕에<br>두고 만져 봐.",
+  "btn": "답 보기"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single big fluffy polar bear centered, large, filling most of the picture, standing on all four legs in a three-quarter side view, creamy white thick fur with soft warm rim light, small round ears, a black nose, dark eyes, four sturdy legs with big paws. On a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no panels. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A magnified close-up of a tuft of polar bear guard hairs, like a nature-magnifier picture: a dozen long straight hairs fan out across the middle of the picture, and each hair is completely colorless and see-through like thin glass threads, with a pale golden sun glow shining through them so the navy background is clearly visible through every strand. Tiny sparkles of light glint along the clear hairs. Clear glass, pale ice blue and soft gold palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no panels, no lighter box or card behind the subject. Deep night-navy background (#172650) everywhere, fading to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. One single giant transparent polar bear hair floating diagonally across the dark navy space like a big clear glass straw, cut open at the near end so we can see its round hollow middle full of air. A soft beam of warm sunlight enters the clear straw and breaks into many tiny bright white sparkles that bounce and scatter in every direction inside the hollow core, so the straw glows milky white from the inside against the dark navy. Simple and clear, like a friendly science picture book. Ice blue, white and soft gold on deep navy. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos. (첫 시도는 밝은 네모 바탕이 생겨 다시 그림)",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no panels. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A big creamy white polar bear lying on its back on soft snow, playfully, seen from the front, with its two big front paws raised toward the viewer so their thick pitch-black paw pads are clearly visible, and its shiny black nose and black lips standing out against the white fur. Gentle snowflakes, low warm arctic sun glow. Creamy white, coal black and pale peach palette. The bear has four legs, two round ears. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no panels. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A cozy snow den scene: a mother polar bear with creamy white fur rests in front of a rounded snow den opening, and one small fluffy polar bear cub sits snuggled against her side, both calm and peaceful, a soft pink and lilac dawn glow over the snowy ridge behind them, a few stars fading. Creamy white, lilac and soft pink palette. Each bear has four legs. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no logos."
+ },
+ "src": [
+  {
+   "claim": "북극곰 털 한 가닥은 투명하고 색소가 없다",
+   "url": "https://polarbearsinternational.org/news-media/articles/what-does-polar-bear-fur-feel-like",
+   "note": "Polar Bears International: 'Both types of hair are pigment-free and transparent with a mostly hollow, air-filled core.' 알래스카대 지구물리연구소(gi.alaska.edu/alaska-science-forum/debunking-myth-polar-bear-hair)도 'polar bear hair is transparent', 탁자 위에 놓으면 투명해 보인다고 씀"
+  },
+  {
+   "claim": "털 속은 대부분 공기가 든 빈 공간이다",
+   "url": "https://polarbearsinternational.org/news-media/articles/what-does-polar-bear-fur-feel-like",
+   "note": "같은 글: 'mostly hollow, air-filled core'. 겉털과 속털 둘 다 해당"
+  },
+  {
+   "claim": "빛이 속 빈 털 안에서 흩어져 털이 하얗게 보인다",
+   "url": "https://www.nathab.com/blog/do-polar-bears-have-white-fur",
+   "note": "Natural Habitat Adventures(WWF 협력 여행사) 글: 'The clear guard hairs have a hollow core that scatters and reflects light, making the coat appear white.' Ocean Conservancy(oceanconservancy.org/blog/2020/02/20/polar-bears-white-fur/)도 'hair shafts are actually hollow, which allows the fur to reflect back the light... this reflection is what allows these bears to appear white'. 연구 기관 원문은 아니어서 근거가 상대적으로 약함"
+  },
+  {
+   "claim": "털 아래 피부는 까만색이고, 코·입술·발바닥에서 잘 보인다",
+   "url": "https://polarbearsinternational.org/news-media/articles/why-polar-bears-have-black-skin",
+   "note": "PBI 'Why Do Polar Bears Have Black Skin?': 까만 피부는 코, 입술, 발바닥에서 가장 잘 보인다. WWF(worldwildlife.org) 'a polar bear's skin is black, and its hairs are hollow'"
+  },
+  {
+   "claim": "까만 피부는 햇볕의 열을 잘 받으려는 것이라고 보기도 한다",
+   "url": "https://polarbearsinternational.org/news-media/articles/why-polar-bears-have-black-skin",
+   "note": "PBI: 이유는 아직 모른다, 두 가지 가설 중 하나가 어두운 피부가 열을 더 잘 흡수한다는 것. 그래서 원고는 '보기도 해'로 씀"
+  },
+  {
+   "claim": "갓 태어난 아기 곰은 분홍 피부이고 서너 달쯤 지나면 까맣게 바뀐다",
+   "url": "https://polarbearsinternational.org/news-media/articles/why-polar-bears-have-black-skin",
+   "note": "PBI: 새끼는 분홍 피부로 태어나 3~4개월쯤, 굴을 나올 무렵 까맣게 변한다"
+  },
+  {
+   "claim": "(집에서 해 볼 것) 검은 종이가 햇볕에 더 따뜻해진다",
+   "url": "https://polarbearsinternational.org/news-media/articles/why-polar-bears-have-black-skin",
+   "note": "어두운 피부가 열을 더 잘 흡수한다는 가설과 같은 원리를 몸으로 느껴 보는 활동. 별도 실험 근거 페이지는 열지 않음"
+  }
+ ]
+}

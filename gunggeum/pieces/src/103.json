@@ -1,0 +1,120 @@
+{
+ "ep": 103,
+ "date": "2027-01-01",
+ "topic": "떡국",
+ "field": "국어",
+ "cat": "우리 문화",
+ "home": {
+  "f": "떡국 먹으면 왜 한 살 더 먹을까?",
+  "q": "개성 떡국 떡은 어떤 모양일까?",
+  "tag": "우리 문화 · 떡국"
+ },
+ "cover": {
+  "h": "떡국 먹으면<br>왜 한 살<br>더 먹을까?",
+  "label": "설날 떡국"
+ },
+ "scenes": [
+  {
+   "k": "설날 음식",
+   "h": "떡국은 설날에<br>먹는 음식이다",
+   "b": "떡국은 맑은 국에 하얀 <em>가래떡</em>을 썬 음식이야. 새해를 깨끗하게 맞자며 설날에 먹었대.",
+   "step": "상 차려 보기",
+   "cap": "설날 아침의 떡국 상"
+  },
+  {
+   "k": "떡 모양",
+   "h": "긴 떡과 둥근 떡에<br>바람을 담는다",
+   "b": "길게 뽑은 가래떡은 오래 <em>건강</em>하라는 뜻이래. 동그랗게 썬 떡은 둥근 <em>해</em>를 닮았대.",
+   "step": "떡 썰어 보기",
+   "cap": "길쭉한 가래떡과 둥근 떡"
+  },
+  {
+   "k": "한 살 더",
+   "h": "떡국 한 그릇에<br>한 살을 더한다",
+   "b": "설날 떡국 한 그릇을 먹으면 한 살 더 먹었다고 해. 옛 시에선 <em>첨세병</em>이라 불렀어.",
+   "step": "한 그릇 먹기",
+   "cap": "김이 오르는 떡국 한 그릇"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "떡국은 설날 아침에<br>먹는 음식이다.",
+   "긴 떡은 건강을,<br>둥근 떡은 해를 닮았다.",
+   "떡국 한 그릇에<br>한 살 더 먹는다고 한다."
+  ],
+  "words": [
+   [
+    "가래떡",
+    "쌀가루를 쪄서<br>길게 뽑은 흰떡"
+   ],
+   [
+    "설날",
+    "새해를 시작하는 첫날"
+   ],
+   [
+    "첨세병",
+    "나이를 먹게 하는 떡"
+   ]
+  ]
+ },
+ "end": {
+  "q": "개성 떡국 떡은 어떤 모양일까?",
+  "a": "조랭이떡이야. 가는 흰떡 가운데를 잘록하게 만들어.",
+  "h": "떡국 떡을<br>손바닥에 올려<br>모양을 살펴봐.",
+  "btn": "답 보기"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single round white porcelain Korean bowl of tteokguk (New Year rice cake soup) centered, large, seen from a three-quarter view from above: clear light golden broth full of many thin white oval slices of rice cake, topped with neat thin strips of yellow and white egg garnish, a little shredded dark seaweed and a few green onion slivers, gentle wisps of warm steam rising, warm golden rim light on the bowl, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No spoon, no chopsticks. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no panels. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A Korean New Year morning table, seen from slightly above: a round low wooden table (soban) on a plain warm yellow oiled-paper floor, set with one white bowl of steaming tteokguk with thin white oval rice cake slices and yellow egg strips in clear broth, a small dish of kimchi, a small plate of colorful jeon pancakes, and a little dish of round sweet rice cakes. Soft golden morning sunlight falls across the table from a glowing paper lattice window on the left, a few snowflakes drifting in the navy beyond. Empty table, nobody there. No rug, no patterns with symbols. Warm wood brown, cream white and soft gold palette. No spoon, no chopsticks. No text, no letters, no characters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos. (첫 시도는 깔개 무늬가 한자처럼 보여 다시 그림)",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no panels. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. On a wooden cutting board lie three very long, smooth, round white rice cake sticks (garaetteok) side by side, stretching almost across the whole picture, soft and glossy. In front of them a neat pile of many thin round white coin-shaped slices of the same rice cake, each slice a perfect little circle. Above, a big round warm golden New Year sun rising behind a soft hill line, its round shape echoing the round slices. No knife. Cream white, warm gold and peach palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no panels. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. One big white bowl of tteokguk, close up and large in the center, clear golden broth full of thin white oval rice cake slices, yellow and white egg strips and a little dark seaweed, warm steam curling up and gently swirling into a soft glowing spiral, the bowl resting on a small wooden tray with a few pale pink plum blossoms beside it, tiny golden sparkles floating in the steam like a new year wish. No spoon, no chopsticks. Cream, gold and plum-pink palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no panels. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A shallow celadon-green ceramic bowl of Gaeseong jorangi-tteokguk: clear broth full of many small white rice cake pieces each shaped like a little peanut or figure eight, round at both ends and pinched narrow in the middle, plus a small wooden plate beside it heaped with the same pinched little white rice cakes, soft steam rising. No spoon, no chopsticks. Celadon green, cream white and warm gold palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "떡국은 맑은 장국에 가래떡을 썰어 넣고 끓인 음식이다",
+   "url": "https://encykorea.aks.ac.kr/Article/E0017198",
+   "note": "한국민족문화대백과 '떡국': '맑은 장국에 가래떡을 얇게 썰어넣고 끓인 음식.'"
+  },
+  {
+   "claim": "떡국은 설날에 먹는 음식이다",
+   "url": "https://encykorea.aks.ac.kr/Article/E0017198",
+   "note": "같은 글: '설날에 먹는 절식(節食)의 하나이다.' 『동국세시기』·『열양세시기』에 정조차례와 세찬에 없어서는 안 될 음식으로 기록"
+  },
+  {
+   "claim": "새해를 깨끗하게 맞자는 뜻으로 흰떡 떡국을 먹었다",
+   "url": "https://encykorea.aks.ac.kr/Article/E0017198",
+   "note": "같은 글: 최남선이 '설날은 천지만물이 새로 시작되는 날로, 엄숙하고 청결해야 한다는 원시종교적 사상에서 깨끗한 흰 떡으로 끓인 떡국을 먹게 되었다고 본 것'. 한 사람의 풀이라 원고는 '~먹었대'로 씀. 농촌진흥청 웹진(rda.go.kr/webzine/2025/01/sub1-7.html)도 '한 해의 시작이 조촐하고 깨끗하기를 바라는 마음과 흰떡이 잘 어울린다'"
+  },
+  {
+   "claim": "가래떡은 쌀가루를 쪄서 길게 뽑은 흰떡이다",
+   "url": "https://rda.go.kr/webzine/2025/01/sub1-7.html",
+   "note": "농촌진흥청 웹진(고영)이 옮긴 『동국세시기』: '멥쌀가루를 쪄 큰 떡판 위에 놓고 떡메로 수없이 쳐 길게 뽑은 떡을 흰떡[白餠]이라고 한다.'"
+  },
+  {
+   "claim": "길게 뽑은 가래떡은 오래 건강하라는 뜻이라고 한다",
+   "url": "https://rda.go.kr/webzine/2025/01/sub1-7.html",
+   "note": "'햅쌀로 길게 늘여 뽑은 가래떡은 무병장수를 의미하고'. 경기도 「나의 경기도」(gg.go.kr/myggd/vol200/2_5.php)는 가래떡을 '재산이 쭉쭉 늘어나라는' 뜻으로 풀어, 풀이가 갈림 → '~뜻이래'로 씀"
+  },
+  {
+   "claim": "동그랗게 썬 떡은 둥근 해를 닮았다고 한다",
+   "url": "https://www.gg.go.kr/myggd/vol200/2_5.php",
+   "note": "경기도청 소식지 「나의 경기도」 200호: '떡국떡을 둥글게 만든 것은 둥근 태양을 의미한다.' 엽전 모양이라는 풀이도 같이 있고, 농촌진흥청 웹진은 '재물'로 풂. 돈 이야기는 빼고 해만 씀"
+  },
+  {
+   "claim": "설날 떡국 한 그릇을 먹으면 한 살 더 먹었다고 말한다",
+   "url": "https://www.gg.go.kr/myggd/vol200/2_5.php",
+   "note": "'우리는 나이를 한 살 더 먹었다는 뜻으로 \"떡국 한 그릇 먹었다\"고 말한다.' 농촌진흥청 웹진: '설날 먹는 떡국 한 그릇은 나이를 한 살 더 먹는다는 의미가 있다.'"
+  },
+  {
+   "claim": "옛 시에서 떡국을 첨세병(나이 먹는 떡)이라 불렀다",
+   "url": "https://rda.go.kr/webzine/2025/01/sub1-7.html",
+   "note": "이덕무(1741~1793)가 시 「첨세병(添歲餠)」에 붙인 주석: '세시에 흰떡을 쳐 만들고 썰어 떡국을 끓인다…'. '첨세병이란 나이를 먹게 하는 떡이라는 뜻이다.' 웹진에 '첨세병=떡국'이라고 딱 쓴 문장은 없고 시 제목과 주석으로 이어짐 — 약간 망설여지는 문장"
+  },
+  {
+   "claim": "개성 조랭이떡은 가는 흰떡의 가운데를 잘록하게 만든다",
+   "url": "https://encykorea.aks.ac.kr/Article/E0017198",
+   "note": "'개성지역에는 조랭이떡국이라 하여 흰떡을 가늘게 빚어 3㎝ 가량으로 끊고 가운데를 잘록하게 만들어 끓인다.'"
+  }
+ ]
+}
