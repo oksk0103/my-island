@@ -1,0 +1,115 @@
+{
+ "ep": 89,
+ "date": "2027-01-16",
+ "topic": "새와 공룡",
+ "field": "과학",
+ "cat": "옛 생물",
+ "home": {
+  "f": "새가 공룡의 후손이라고?",
+  "q": "새와 가장 가까운 친척은?",
+  "tag": "옛 생물 · 새와 공룡"
+ },
+ "cover": {
+  "h": "새가 공룡의<br>후손이라고?",
+  "label": "깃털 난 공룡"
+ },
+ "scenes": [
+  {
+   "k": "깃털 화석",
+   "h": "깃털 난 공룡<br>화석이 나왔다",
+   "b": "1996년, 중국에서 닭만 한 공룡 <em>화석</em>이 알려졌어. 머리부터 꼬리까지 깃털이 났지.",
+   "step": "화석 보기",
+   "cap": "깃털 자국이 남은 공룡 화석"
+  },
+  {
+   "k": "닮은 뼈",
+   "h": "새와 공룡은<br>뼈가 닮았다",
+   "b": "새 가슴엔 두 갈래로 갈라진 <em>갈래뼈</em>가 있어. 공룡도 이 뼈가 있고, 속 빈 뼈도 닮았어.",
+   "step": "뼈 비춰 보기",
+   "cap": "둘 다 가진 갈래뼈"
+  },
+  {
+   "k": "후손",
+   "h": "새는 오늘을 사는<br>공룡이다",
+   "b": "새는 그런 공룡 무리에서 나온 <em>후손</em>이야. 그래서 닭도 펭귄도 앵무새도 공룡이래.",
+   "step": "친구 모으기",
+   "cap": "공룡과 오늘의 새들"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "깃털이 난 공룡<br>화석이 나왔다.",
+   "새와 공룡은 갈래뼈와<br>속 빈 뼈가 닮았다.",
+   "새는 공룡 무리에서<br>나온 후손이다."
+  ],
+  "words": [
+   [
+    "화석",
+    "돌 속에 남은<br>옛 생물의 흔적"
+   ],
+   [
+    "깃털",
+    "새 몸을 덮은<br>가볍고 고운 털"
+   ],
+   [
+    "후손",
+    "뒤를 이어 태어난<br>아들딸과 그 자손"
+   ]
+  ]
+ },
+ "end": {
+  "q": "새와 가장 가까운 친척은?",
+  "a": "지금 사는 동물 가운데선 악어야. 생김새는 아주 달라도 새와 가장 가까운 친척이래.",
+  "h": "창밖의 새를<br>보며 공룡 닮은<br>곳을 찾아 봐.",
+  "btn": "답 보기"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single small cute feathered dinosaur centered, large, filling most of the picture, standing on its two hind legs in side view turned slightly toward the viewer: round friendly head with big gentle shiny eyes and a small closed smiling mouth (no teeth showing), short arms, a very long fluffy tail. Its whole body is covered in soft fuzzy ginger-orange downy feathers, with cream-white fluff on its belly and pale cream rings on its long tail. Three-toed bird-like feet. Sweet, cuddly, not scary at all, like a plush toy chick. on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless image, no rectangular frame, no border, one single continuous scene, not split into panels. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A large smooth, clean, pale sandy-cream stone slab lying flat, seen from above and gently lit, with an irregular natural rounded outline. Pressed into the stone like a beautiful pattern is the fossil of a small chicken-sized dinosaur in side view: a neat delicate light-brown skeleton outline with a small head, a curved neck, short arms, two legs and a very long tail, and all along its back from head to tail tip a soft halo of fine, thin, wispy dark filament feathers like brush strokes. Clean, tidy, wondrous, like a treasure in a museum. Cream, warm brown and navy palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless image, no rectangular frame, no border, one single continuous scene, not split into panels. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. On the left, a cute small fluffy ginger-orange feathered dinosaur with cream belly and cream-ringed long tail stands on two legs; on the right, a plump brown-and-white sparrow perches on a twig. They face each other in a friendly way. Their chests glow softly like a gentle magic x-ray so we can see one slender forked collarbone inside each chest, exactly like a real chicken wishbone in its natural position: its two thin arms reach upward and outward to the two shoulders, and they join together at the bottom in a smooth rounded bend low on the chest, so the forked bone opens upward like a cup. Pale ivory bone with a soft golden glow, the same wishbone in both animals. Both cute and calm. Ginger, warm brown and gold palette. No text, no letters, no alphabet characters, no numbers, no labels, no arrows, no people, no hands, no human faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless image with no frame, no border, no rectangle and no hard edges anywhere: the meadow and sky melt gradually into deep night-navy (#172650) on all four sides like a round glowing dream bubble; keep every important element inside the central 75% of the frame. A small sunny meadow: in the center a cute small fluffy ginger-orange feathered dinosaur with cream belly and cream-ringed long tail stands on two legs looking up happily, and around it a friendly little parade of today's birds: a white hen, a small black-and-white penguin, a green parrot on a low branch, and a few sparrows flying up. Everyone cute and calm, like one big family. Fresh green, ginger and soft blue palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no human faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless image with no frame, no border, no window, no rectangle and no hard edges anywhere: the scene melts gradually into deep night-navy (#172650) on all four sides; keep every important element inside the central 75% of the frame. A small snowy garden patch on a soft winter morning: two plump little brown sparrows and one grey pigeon peck at scattered seeds on fresh white snow, and behind them in the snow is a neat little trail of three-toed bird footprints. A snowy low bush with red berries on one side. Gentle pale-gold light. Cream, brown and soft blue palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no human faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "1996년 중국에서 깃털 난 공룡(시노사우롭테릭스) 화석이 알려졌다",
+   "url": "https://australian.museum/learn/dinosaurs/bird-like-dinosaurs/",
+   "note": "호주박물관: 'The discovery of Sinosauropteryx prima in 1996', 'from China', 'the first non-avian dinosaur found with feather-like structures.' NHM: 'In 1996 the first feathered dinosaur was announced'"
+  },
+  {
+   "claim": "그 화석은 닭만 한 크기였다",
+   "url": "https://www.livescience.com/animals/dinosaurs/he-began-to-cry-and-almost-fell-to-the-floor-the-fluffy-fossil-that-finally-showed-the-world-that-birds-are-dinosaurs",
+   "note": "Live Science: 'about the size of a chicken', 베이징 박물관에서 본 골격(농부가 발견), 1996년 말 학계 발표"
+  },
+  {
+   "claim": "머리부터 꼬리 끝까지 가는 깃털(털 같은 깃털 구조)이 나 있었다",
+   "url": "https://www.livescience.com/animals/dinosaurs/he-began-to-cry-and-almost-fell-to-the-floor-the-fluffy-fossil-that-finally-showed-the-world-that-birds-are-dinosaurs",
+   "note": "'Thin, tufty, delicate strands ran along the dinosaur's back, from the top of its head to the tip of its tail.' 호주박물관은 'feather-like structures'라 함 — 그래서 '털 같은 깃털'로 씀"
+  },
+  {
+   "claim": "새와 깃털 공룡은 갈래뼈(위시본)과 속이 빈 얇은 뼈를 함께 가졌다",
+   "url": "https://australian.museum/learn/dinosaurs/bird-like-dinosaurs/",
+   "note": "'Modern birds, early birds and coelurosaur dinosaurs share many physical features': feathers, 'hollow and thin-walled bones', 'wishbone'"
+  },
+  {
+   "claim": "갈래뼈(위시본)는 두 빗장뼈가 붙은 갈래 진 뼈이고, 수각류 공룡(티라노사우루스 포함)도 가졌다",
+   "url": "https://www.smithsonianmag.com/science-nature/this-thanksgiving-make-a-wish-on-a-dinosaur-87598064/",
+   "note": "스미스소니언: wishbone 'formed by the fusion of two separate bones called the clavicles', Y·V·U 모양, 'true wishbones were only present among the theropod dinosaurs', 'Even the mighty Tyrannosaurus rex had one.' 우리말 학술 이름(차골)은 연 페이지에서 확인 못 해 '갈래뼈'로 풀어 씀"
+  },
+  {
+   "claim": "새는 수각류 공룡 무리에서 나온 후손, 살아 있는 공룡이다",
+   "url": "https://www.nhm.ac.uk/discover/how-dinosaurs-evolved-into-birds",
+   "note": "런던자연사박물관: 'a direct link between modern bird species and theropod dinosaurs', 새를 'living dinosaurs'라 부름"
+  },
+  {
+   "claim": "닭·펭귄·앵무새도 모두 공룡이다",
+   "url": "https://australian.museum/The-living-dinosaurs",
+   "note": "호주박물관: 'Parrots, eagles, penguins, chickens … they're all dinosaurs', 'Birds are actually specialised coelurosaur theropods.'"
+  },
+  {
+   "claim": "지금 사는 동물 가운데 새와 가장 가까운 친척은 악어다",
+   "url": "https://www.livescience.com/animals/birds/are-birds-reptiles",
+   "note": "'today crocodiles are birds' closest living relatives, even though they sit far apart on the phylogenetic tree.'"
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "ep": 88,
+ "date": "2027-01-15",
+ "topic": "해의 온도",
+ "field": "과학",
+ "cat": "하늘",
+ "home": {
+  "f": "해는 얼마나 뜨거울까?",
+  "q": "해는 얼마나 클까?",
+  "tag": "하늘 · 해의 온도"
+ },
+ "cover": {
+  "h": "해는 얼마나<br>뜨거울까?",
+  "label": "빛나는 해"
+ },
+ "scenes": [
+  {
+   "k": "해의 겉",
+   "h": "해의 겉은 쇠도<br>녹일 만큼 뜨겁다",
+   "b": "해의 겉은 <em>5500도</em>쯤이야. 단단한 쇠 열쇠도 거기 가면 줄줄 녹아 버려.",
+   "step": "겉 보기",
+   "cap": "해의 겉에서 녹는 쇠 열쇠"
+  },
+  {
+   "k": "해의 속",
+   "h": "가운데 속은<br>훨씬 더 뜨겁다",
+   "b": "해의 한가운데는 <em>1500만</em> 도쯤이야. 겉보다 훨씬 훨씬 더 뜨거운 곳이지.",
+   "step": "속 보기",
+   "cap": "하얗게 빛나는 해의 속"
+  },
+  {
+   "k": "가스 공",
+   "h": "해는 불이 아니라<br>빛나는 가스 공이다",
+   "b": "해는 촛불처럼 타는 게 아니야. 뜨거운 <em>가스</em> 공 속에서 작은 알갱이가 서로 붙으며 빛을 내.",
+   "step": "빛 만들기",
+   "cap": "알갱이가 붙으며 나는 빛"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "해의 겉은 5500도쯤으로<br>쇠도 녹일 만큼 뜨겁다.",
+   "해의 가운데 속은<br>1500만 도쯤이다.",
+   "해는 알갱이가 붙으며<br>빛나는 가스 공이다."
+  ],
+  "words": [
+   [
+    "겉",
+    "물건의 바깥 부분"
+   ],
+   [
+    "가스",
+    "공기처럼 모양 없이<br>퍼지는 것"
+   ],
+   [
+    "맨눈",
+    "안경이나 도구 없이<br>그냥 보는 눈"
+   ]
+  ]
+ },
+ "end": {
+  "q": "해는 얼마나 클까?",
+  "a": "해는 지구보다 100배쯤 넓어. 지구를 한 줄로 100개쯤 놓아야 해의 끝에서 끝까지 닿아.",
+  "h": "해를 맨눈으로<br>보지 말고, 햇볕을<br>손등에 느껴 봐.",
+  "btn": "답 보기"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single glowing sun centered, large, filling most of the picture: a round ball of bright golden-yellow and orange glowing gas with a softly mottled, bubbly granular surface, a few gentle curling orange flares rising at its rim, and a warm soft glow just around it. The sun has no face. on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless image, no rectangular frame, no border, one single continuous scene, not split into panels. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A close, very large view of part of the sun's glowing surface curving across the lower half of the picture: a bubbly, grainy surface of bright orange and golden cells like boiling honey, with a few looping flame-like orange prominences rising from it. Floating just above the glowing surface in the center, a small old grey iron key is melting: its lower end drips down into shiny glowing orange-red drops of molten metal. Orange, gold and navy palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless image, no rectangular frame, no border, one single continuous scene, not split into panels. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A big, clear cutaway view of the sun like a friendly science picture book: a large glowing ball with one quarter wedge cut away so we see inside. The outer skin is orange and golden; going inward the layers grow brighter, through deep orange and yellow, to a small dazzling white-hot core at the very center that shines brightest of all. Simple, accurate, uncluttered, the sun has no face. Orange, yellow and white palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless image, no rectangular frame, no border, one single continuous scene, not split into panels. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A magical close-up inside the bright heart of the sun: a swirling sea of glowing golden-pink gas, and in the middle many tiny round glowing beads of light in pale yellow and soft rose bumping into each other; where pairs of beads touch and join together, little bursts of white starry sparkle and warm rays of light spread outward in rings. Dreamy, wondrous, gentle. Gold, rose and white palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless image, no rectangular frame, no border, one single continuous scene, not split into panels. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A cozy wooden windowsill seen from the front on a winter morning: a warm golden sunbeam pours through the window glass and makes a bright patch of light on the sill. In the sunny patch a fluffy cream-colored cat sleeps curled up, eyes closed. Beside it a small potted green plant and a striped knitted mitten lying flat. Outside, snowy rooftops under a pale sky with the sun hidden behind soft clouds as a warm glow. Honey, cream and soft blue palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "해의 겉(광구)은 5500도쯤이다",
+   "url": "https://science.nasa.gov/sun/facts",
+   "note": "NASA: photosphere 'temperatures reaching about 10,000 degrees Fahrenheit (5,500 degrees Celsius).'"
+  },
+  {
+   "claim": "쇠는 1538도에서 녹으므로 5500도인 해의 겉에서는 녹아 버린다",
+   "url": "https://periodic-table.rsc.org/element/26/iron",
+   "note": "영국왕립화학회 주기율표: iron melting point '1538°C, 2800°F, 1811 K'. 5500도는 이보다 훨씬 높음(쇠 녹는점 숫자는 화면에 쓰지 않음)"
+  },
+  {
+   "claim": "해에서 가장 뜨거운 곳은 한가운데(핵)이고 1500만 도쯤이다",
+   "url": "https://science.nasa.gov/sun/facts",
+   "note": "'The hottest part of the Sun is its core, where temperatures top 27 million °F (15 million °C).'"
+  },
+  {
+   "claim": "해는 촛불처럼 불꽃을 내며 타는 것이 아니다",
+   "url": "https://theconversation.com/curious-kids-how-is-the-sun-burning-112415",
+   "note": "The Conversation(Curious Kids): 'It is not burning with the same kind of flame you would have on Earth if you burned a candle.' 'no normal flame ... you don't need oxygen'"
+  },
+  {
+   "claim": "해는 뜨거운 가스로 된 공이다",
+   "url": "https://science.nasa.gov/sun/facts",
+   "note": "'The Sun is a huge ball of hydrogen and helium held together by its own gravity.' 'made of super-hot, electrically charged gas called plasma.'"
+  },
+  {
+   "claim": "해 속에서 작은 알갱이가 서로 붙으며(핵융합) 빛과 열을 낸다",
+   "url": "https://theconversation.com/curious-kids-how-is-the-sun-burning-112415",
+   "note": "'They hit each other so fast and so hard they sort of glue together' — 'fusion'. NASA: 'hydrogen is fused to form helium – power the Sun's heat and light.'"
+  },
+  {
+   "claim": "해는 지구보다 100배쯤 넓다(지름)",
+   "url": "https://science.nasa.gov/sun/facts",
+   "note": "'The Sun is about 100 times wider than Earth and about 10 times wider than Jupiter'"
+  },
+  {
+   "claim": "해를 맨눈으로 보면 안 된다",
+   "url": "https://science.nasa.gov/sun/facts",
+   "note": "'never look directly at the Sun without protecting your eyes.'"
+  }
+ ]
+}
