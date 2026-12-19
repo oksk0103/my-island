@@ -1,0 +1,115 @@
+{
+ "ep": 85,
+ "date": "2027-01-12",
+ "topic": "문어 심장",
+ "field": "과학",
+ "cat": "동물",
+ "home": {
+  "f": "문어는 심장이 몇 개일까?",
+  "q": "문어는 왜 헤엄보다 기어 다닐까?",
+  "tag": "동물 · 문어 심장"
+ },
+ "cover": {
+  "h": "문어는<br>심장이<br>몇 개일까?",
+  "label": "바닷속 문어"
+ },
+ "scenes": [
+  {
+   "k": "파란 피",
+   "h": "문어 피는<br>파란색이다",
+   "b": "문어 피에는 산소를 나르는 <em>구리</em> 단백질이 있어. 이 구리 때문에 피가 파랗게 보여.",
+   "step": "피 보기",
+   "cap": "파란 피가 흐르는 문어"
+  },
+  {
+   "k": "아가미 심장",
+   "h": "작은 심장 둘이<br>아가미로 피를 민다",
+   "b": "문어는 <em>아가미</em>로 물속 산소를 얻어. 아가미마다 작은 심장이 붙어 피를 밀어 줘.",
+   "step": "아가미 보기",
+   "cap": "아가미 옆 작은 심장 둘"
+  },
+  {
+   "k": "몸 심장",
+   "h": "몸 심장 하나가<br>온몸에 피를 보낸다",
+   "b": "산소를 받은 피는 또 다른 심장이 온몸으로 보내. 그래서 문어 심장은 모두 <em>셋</em>이야.",
+   "step": "심장 세기",
+   "cap": "빛나는 심장 셋"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "문어 피는 구리 때문에<br>파랗게 보인다.",
+   "작은 심장 둘이<br>아가미로 피를 민다.",
+   "몸 심장 하나가<br>온몸에 피를 보낸다."
+  ],
+  "words": [
+   [
+    "구리",
+    "산소를 나르는 단백질에<br>든 금속"
+   ],
+   [
+    "아가미",
+    "물속 산소를 얻는 곳"
+   ],
+   [
+    "심장",
+    "피를 밀어 보내는 펌프"
+   ]
+  ]
+ },
+ "end": {
+  "q": "문어는 왜 헤엄보다 기어 다닐까?",
+  "a": "헤엄칠 땐 몸 심장이 잠깐 멈추거든. 그래서 헤엄치면 금방 지쳐.",
+  "h": "문어 다리 여덟과<br>심장 셋을<br>그려 봐.",
+  "btn": "답 보기"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single cute, friendly coral-orange octopus centered, large, filling most of the picture, with a smooth rounded head-like body, two big gentle dark eyes with small white highlights, and exactly eight softly curling arms with pale cream suckers underneath, spread gracefully around it, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. No rectangular frame or border, no panels, no side bands: one continuous background. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A cute, friendly coral-orange octopus with two big gentle dark eyes and exactly eight curling arms floats calmly in the middle of deep blue sea water, large in the picture. Its body is gently translucent like glowing glass, and inside it thin soft glowing sky-blue lines flow like calm streams of light through the body and out into the arms. Simple and sweet, no organs, nothing scary or gory. A few tiny bubbles around it and a soft round glow of light behind it. Teal, sky blue and coral palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos. (두 번째 시도)",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. No rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A cute coral-orange octopus with two big gentle dark eyes and exactly eight curling arms rests on smooth pale sand, seen large from the side. Its big rounded mantle is see-through like soft frosted glass, and inside the mantle sit two small feathery pale-pink gills, one on the left side and one on the right side, each shaped like a soft little fern leaf. Right at the base of each gill glows one small round soft-blue dot of light, exactly two small blue glows in total, both inside the body. Nothing outside the body, no lanterns, no hanging objects. Simple, calm, sweet, nothing scary or gory. A few tiny bubbles. Sea green, pale pink and coral palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos. (두 번째 시도)",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. No rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A cute coral-orange octopus with two big gentle dark eyes floats in dark blue water seen from the front, large in the picture, with exactly eight long curling octopus arms with pale suckers, four arms spreading to the left and four arms spreading to the right, tips gently curled. Its rounded body is see-through like soft frosted glass, and inside the body glow exactly three round lights and nothing else: one larger warm golden glow in the center, and one small soft-blue glow just to its left and one just to its right. Thin soft sky-blue lines of light run from the golden glow down into the arms. Simple, gentle, nothing scary or gory. Deep blue, gold and coral palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos. (두 번째 시도)",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. No rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A cozy child's wooden desk at night under a small warm desk lamp, seen from slightly above: a sheet of drawing paper lies in the middle with a simple, neat crayon drawing of an orange octopus with a round head and exactly eight wavy arms, clearly separated and evenly spread beneath it like a fan. On its round head are drawn only three hearts in a neat row: one small blue heart, one bigger red heart in the middle, one small blue heart. Only three hearts and nothing else on the head. Four colorful crayons lie beside the paper, and a small round glass fishbowl with green water plants sits at the right. Warm honey, coral and navy palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos. (세 번째 시도)"
+ },
+ "src": [
+  {
+   "claim": "문어 피에는 구리가 든 단백질(헤모시아닌)이 있어 산소를 나른다",
+   "url": "https://www.livescience.com/how-many-hearts-does-an-octopus-have",
+   "note": "'use copper-based proteins called hemocyanins to carry oxygen in their blood'"
+  },
+  {
+   "claim": "구리 때문에 문어 피가 파랗게 보인다",
+   "url": "https://www.smithsonianmag.com/science-nature/ten-wild-facts-about-octopuses-they-have-three-hearts-big-brains-and-blue-blood-7625828/",
+   "note": "'the copper in octopus blood makes it appear blue.' / 'a copper-containing protein called hemocyanin'"
+  },
+  {
+   "claim": "문어는 아가미로 물속 산소를 얻는다",
+   "url": "https://www.livescience.com/how-many-hearts-does-an-octopus-have",
+   "note": "'Octopus gills help draw in vital oxygen from the water'"
+  },
+  {
+   "claim": "아가미마다 작은 심장이 붙어 피를 아가미로 밀어 보낸다(심장 둘)",
+   "url": "https://www.livescience.com/how-many-hearts-does-an-octopus-have",
+   "note": "'Each branchial heart's job is to pump blood through the gill it is attached to.' 스미스소니언: 'Two of the hearts work exclusively to move blood past the animal's gills'. 사이언스포커스: 'the other two pump blood to the gills'"
+  },
+  {
+   "claim": "산소를 받은 피는 또 다른 심장(몸 심장) 하나가 온몸으로 보낸다",
+   "url": "https://www.smithsonianmag.com/science-nature/ten-wild-facts-about-octopuses-they-have-three-hearts-big-brains-and-blue-blood-7625828/",
+   "note": "셋째 심장이 산소가 많은 피를 기관과 근육으로 돌린다('circulates that oxygen-rich blood to the organs and muscles'). 라이브사이언스: 'It pumps oxygenated blood around the body, but not to the gills.'"
+  },
+  {
+   "claim": "문어 심장은 모두 셋이다",
+   "url": "https://www.sciencefocus.com/nature/why-does-an-octopus-have-more-than-one-heart",
+   "note": "'Octopuses have three hearts: one pumps blood around the body; the other two pump blood to the gills.'"
+  },
+  {
+   "claim": "헤엄칠 때 몸 심장이 멈춰서 금방 지치므로 기어 다니는 것을 좋아한다",
+   "url": "https://www.smithsonianmag.com/science-nature/ten-wild-facts-about-octopuses-they-have-three-hearts-big-brains-and-blue-blood-7625828/",
+   "note": "셋째 심장은 'actually stops beating when the octopus swims' — 그래서 헤엄이 지치게 해 기어 다니는 편을 좋아한다고 설명. 라이브사이언스: 'Octopuses generally prefer crawling to swimming.'"
+  },
+  {
+   "claim": "문어 다리는 여덟 개다(집에서 해 보기)",
+   "url": "https://www.livescience.com/how-many-hearts-does-an-octopus-have",
+   "note": "'Octopuses are iconic for their eight arms.'"
+  }
+ ]
+}

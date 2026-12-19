@@ -1,0 +1,115 @@
+{
+ "ep": 84,
+ "date": "2027-01-11",
+ "topic": "눈길 소금",
+ "field": "과학",
+ "cat": "물의 변신",
+ "home": {
+  "f": "눈길에 왜 소금을 뿌릴까?",
+  "q": "아주 추운 날엔 왜 모래를 뿌릴까?",
+  "tag": "물의 변신 · 눈길 소금"
+ },
+ "cover": {
+  "h": "눈길에<br>왜 소금을<br>뿌릴까?",
+  "label": "눈 위의 소금"
+ },
+ "scenes": [
+  {
+   "k": "얼음",
+   "h": "물은 0도가 되면<br>얼음이 된다",
+   "b": "물은 0도가 되면 얼기 시작해. 아주 작은 물 알갱이들이 서로 붙어 <em>얼음결정</em>이 되거든.",
+   "step": "차갑게 하기",
+   "cap": "물이 얼어 생긴 얼음결정"
+  },
+  {
+   "k": "소금물",
+   "h": "소금이 녹으면<br>얼기 어려워진다",
+   "b": "소금은 눈 위의 얇은 물기에 녹아 <em>소금물</em>이 돼. 소금이 물 알갱이가 얼음으로 붙는 걸 막아.",
+   "step": "소금 뿌리기",
+   "cap": "눈 위에 뿌린 소금 알갱이"
+  },
+  {
+   "k": "어는점",
+   "h": "소금물은 0도보다<br>더 추워야 언다",
+   "b": "그래서 0도보다 추워도 눈이 녹아 물이 돼. 소금이 많이 녹을수록 <em>어는점</em>이 더 내려가.",
+   "step": "녹여 보기",
+   "cap": "소금이 닿아 녹은 눈길"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "물은 0도가 되면<br>얼음이 된다.",
+   "소금은 물이 얼음으로<br>붙는 걸 막는다.",
+   "소금물은 0도보다<br>더 추워야 언다."
+  ],
+  "words": [
+   [
+    "얼음결정",
+    "물 알갱이가 붙어 생긴<br>얼음 조각"
+   ],
+   [
+    "소금물",
+    "소금이 녹아 있는 물"
+   ],
+   [
+    "어는점",
+    "물이 얼기 시작하는 온도"
+   ]
+  ]
+ },
+ "end": {
+  "q": "아주 추운 날엔 왜 모래를 뿌릴까?",
+  "a": "영하 9도쯤보다 추우면 소금이 잘 듣지 않거든. 모래는 녹이진 않아도 덜 미끄럽게 해 줘.",
+  "h": "얼음 두 조각 중<br>하나에만 소금을<br>뿌려 비교해 봐.",
+  "btn": "답 보기"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single small rounded mound of fluffy white snow centered, large, filling most of the picture, with sparkling coarse white salt crystals sprinkled over its top, the little crystals glinting like tiny cubes, and a glossy wet melting dip where the salt sits, soft pale blue shading on the snow, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. No rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A big close-up view of a small shallow puddle of clear water on snow, freezing: delicate feathery six-sided ice crystals and needle-like frost patterns grow across the water surface from the edges toward the middle, sparkling, while the center is still dark clear water. Snow banks around the puddle. Frosty blue, silver and soft white palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. No rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A large close-up of a patch of fresh white snow on the ground with coarse white rock-salt crystals scattered on it; each salt crystal has sunk into a tiny glistening wet dimple where the snow around it is melting into shiny clear water droplets. A few snowflakes drifting down. Lavender, soft white and silver palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. No rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A quiet winter park path at dusk winding gently into the distance: the middle of the path, where salt was scattered, has melted into dark wet ground with small shining puddles and a few leftover white salt crystals, while both edges of the path, the bushes and the bare trees stay covered in thick white snow. One old-fashioned lamppost glows warmly beside the path. An empty path, no cars, no vehicles, no footprints, no benches. Teal and warm amber palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. No rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. On a wooden kitchen table, a small round white plate holds two clear ice cubes side by side: the left ice cube is dry and frosty; the right ice cube has coarse white salt crystals sprinkled on top and is visibly melting, with little grooves on its surface and a shiny puddle of water around it. A small open glass jar of salt stands beside the plate. Behind, a window with snowflakes falling outside. Warm honey and icy blue palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "물은 0도가 되면 얼음이 된다",
+   "url": "https://science.howstuffworks.com/road-salt.htm",
+   "note": "'Ice forms when the temperature of water reaches 32 degrees Fahrenheit (0 degrees Celsius).'"
+  },
+  {
+   "claim": "물 알갱이(물 분자)들이 붙어 단단한 얼음결정이 된다",
+   "url": "https://www.scientificamerican.com/article/salt-doesnt-melt-ice-heres-how-it-makes-winter-streets-safer/",
+   "note": "'The salt impedes the ability of the water molecules to form solid ice crystals.' — 물이 얼 때 물 분자가 얼음결정을 이룬다는 뜻으로 씀"
+  },
+  {
+   "claim": "소금은 눈·얼음 위의 얇은 물기에 녹아야 효과가 있다(소금물)",
+   "url": "https://science.howstuffworks.com/road-salt.htm",
+   "note": "'there has to be at least a tiny bit of water on the road for freezing point depression to work.' / brine = 'a mixture of salt and liquid water'. 사이언티픽 아메리칸도 'the salt must be in a solution with liquid water'"
+  },
+  {
+   "claim": "소금이 물 분자가 얼음결정을 이루는 것을 막는다",
+   "url": "https://www.scientificamerican.com/article/salt-doesnt-melt-ice-heres-how-it-makes-winter-streets-safer/",
+   "note": "'The salt impedes the ability of the water molecules to form solid ice crystals.' 서울시 내 손안에 서울: '물에 녹아서 전기를 통하게 할 수 있는 물질들은 대체로 물이 얼어붙는 것을 방해하는 경향이 있다', '소금만 뿌려도 물은 덜 얼어붙게 된다'"
+  },
+  {
+   "claim": "소금물은 0도보다 더 추워야 언다 / 그래서 0도보다 추워도 눈이 녹아 물이 된다",
+   "url": "https://www.pbs.org/newshour/science/why-does-salt-melt-road-ice",
+   "note": "'So instead of freezing at 0 degrees Celsius, it might freeze at -4 degrees Celsius'. 서울시(mediahub.seoul.go.kr/archives/2016448): '눈에 염화칼슘을 뿌리면 … 녹아서 물이 된 상태로 변하기가 훨씬 쉽다'"
+  },
+  {
+   "claim": "소금이 많이 녹을수록 어는점이 더 내려간다",
+   "url": "https://www.pbs.org/newshour/science/why-does-salt-melt-road-ice",
+   "note": "'The more salt is dissolved in the water, the more the freezing point is depressed.' HowStuffWorks: 10% 소금물은 영하 6도, 20%는 영하 16도에서 언다"
+  },
+  {
+   "claim": "어는점이 내려가는 현상(어는점 내림)",
+   "url": "https://mediahub.seoul.go.kr/archives/2016448",
+   "note": "'이런 현상을 \"어는점 내림\"이라고 부르기도 한다.'"
+  },
+  {
+   "claim": "영하 9도쯤보다 추우면 소금이 거의 듣지 않아 모래를 뿌린다, 모래는 녹이지 않고 미끄럼을 줄인다",
+   "url": "https://science.howstuffworks.com/road-salt.htm",
+   "note": "도로가 'lower than about 15 degrees F (minus 9 C)'이면 소금이 얼음에 효과가 없어 DOT는 접지력을 위해 모래를 뿌린다고 함. 사이언티픽 아메리칸: 모래는 'doesn't change the melting temperature'. (HowStuffWorks FAQ에는 영하 18도라는 다른 수치도 있어 '쯤'을 붙이고 '거의'로 씀)"
+  }
+ ]
+}
