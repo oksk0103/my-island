@@ -1,0 +1,115 @@
+{
+ "ep": 113,
+ "date": "2027-01-10",
+ "topic": "세계의 인사",
+ "field": "국어",
+ "cat": "세계 이야기",
+ "home": {
+  "f": "세계 사람들은 어떻게 인사할까?",
+  "q": "우리말 '안녕'은 무슨 뜻일까?",
+  "tag": "세계 이야기 · 나라마다 다른 인사"
+ },
+ "cover": {
+  "h": "세계에선<br>어떻게<br>인사할까?",
+  "label": "세계의 인사"
+ },
+ "scenes": [
+  {
+   "k": "일본",
+   "h": "허리 굽혀<br>인사한다",
+   "b": "일본에서는 허리를 굽혀 <em>절</em>하듯 인사해. 깊이 숙일수록 상대를 더 높인다는 뜻이래.",
+   "step": "숙여 보기",
+   "cap": "서로 고개 숙인 두루미"
+  },
+  {
+   "k": "태국",
+   "h": "두 손을<br>모아 인사한다",
+   "b": "태국에서는 두 손을 가슴 앞에 모으는 <em>와이</em>로 인사해. 상대를 존중하는 몸짓이야.",
+   "step": "모아 보기",
+   "cap": "고개 숙인 두 코끼리"
+  },
+  {
+   "k": "뉴질랜드",
+   "h": "코를 맞대어<br>인사한다",
+   "b": "뉴질랜드 <em>마오리</em> 사람들은 코를 맞대는 홍이로 인사해. 평화롭게 만났다는 뜻이래.",
+   "step": "맞대 보기",
+   "cap": "부리를 맞댄 키위새"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "일본에서는 허리를<br>굽혀 인사한다.",
+   "태국에서는 두 손을<br>가슴 앞에 모은다.",
+   "마오리 사람들은 코를<br>맞대어 인사한다."
+  ],
+  "words": [
+   [
+    "절",
+    "몸을 굽혀 하는 인사"
+   ],
+   [
+    "와이",
+    "두 손을 모으는<br>태국 인사"
+   ],
+   [
+    "홍이",
+    "코를 맞대는<br>마오리 인사"
+   ]
+  ]
+ },
+ "end": {
+  "q": "우리말 '안녕'은 무슨 뜻일까?",
+  "a": "'안녕'은 걱정이나 탈 없이 편안하다는 뜻이야. 편안하냐고 묻는 인사지.",
+  "h": "식구들과<br>고개 숙여<br>인사해 봐.",
+  "btn": "답 보기"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single round planet Earth globe centered, large, filling most of the picture, showing blue oceans and green-brown continents with soft white clouds, gently glowing warm rim light, a small soft golden sparkle near the top, friendly and wondrous, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no faces, no logos.",
+  "s0": "[고정 앞머리, 단 'Borderless vignette with soft cloudy edges' 대신 'The scene melts smoothly into darkness at its edges, no rectangular frame or border, no clouds or fog around it.'] A quiet snowy marsh in northern Japan at soft winter dawn: exactly two elegant red-crowned cranes, white bodies with black neck and black tail feathers and a small red patch on the crown, stand facing each other in the center, large, both politely bowing their heads and long necks low toward each other at the same time, as if greeting. Snow-covered reeds, a calm silver stream, gentle falling snow, distant soft blue hills. Pale pink dawn, snowy white and soft blue palette. [고정 끝]",
+  "s1": "[고정 앞머리, 단 'Borderless vignette with soft cloudy edges' 대신 'The scene melts smoothly into darkness at its edges, no rectangular frame or border, no clouds or fog around it.'] A warm golden evening by a calm canal in Thailand: a traditional wooden Thai stilt house with a steep tiled roof among banana palms on the left, a lotus pond in front with pink lotus flowers and tall closed pink lotus buds. In the center, large, exactly two grey Asian elephants, a small young one and a larger one, stand facing each other a little apart, and both gently dip their heads forward and down in a slow polite bow, their trunks hanging straight down and curled softly inward, not touching each other. Natural realistic elephant shapes, four legs each. Warm gold, lotus pink and soft green palette. [고정 끝] (2번째 시도 — 첫 그림은 아기 코끼리가 코를 맞대어 '와이'가 아니라 코 인사처럼 보임)",
+  "s2": "[고정 앞머리, 단 'Borderless vignette with soft cloudy edges' 대신 'The scene melts smoothly into darkness at its edges, no rectangular frame or border, no clouds or fog around it.'] A lush New Zealand fern forest at night under a soft moon: large silver tree ferns with curled fronds, glowing tiny blue glowworm lights on a mossy bank. In the center, large, exactly two round fluffy brown kiwi birds with long thin pale beaks and sturdy legs stand facing each other, gently touching the tips of their long beaks together in a calm, peaceful greeting. Deep green, silver and soft moonlit teal palette. [고정 끝]",
+  "end": "[고정 앞머리, 단 'Borderless vignette with soft cloudy edges' 대신 'The scene melts smoothly into darkness at its edges, no rectangular frame or border, no clouds or fog around it.'] A calm, peaceful early morning in a traditional Korean hanok courtyard: curved dark tiled roof, wooden doors with paper panes softly glowing, a bare persimmon tree with a few orange persimmons, and on its branch, large, a black-and-white Korean magpie with a long tail looking cheerful in the soft golden sunrise light, light frost on the ground, a few soft winter stars fading. Warm gold, soft peach and cool blue palette. [고정 끝]"
+ },
+ "src": [
+  {
+   "claim": "일본에서는 허리를 굽혀 절하듯 인사한다",
+   "url": "https://en.japantravel.com/guide/how-to-greet/59043",
+   "note": "bowing is 'a standard way to acknowledge people and can range from a small head nod to a deep waist bend'; 인사(hello·goodbye)에 씀"
+  },
+  {
+   "claim": "일본 사람들은 인사로 절하는 데 익숙하다(보조)",
+   "url": "https://www.japan.travel/en/guide/understanding-and-mastering-japanese-manners-and-etiquette/",
+   "note": "일본정부관광국: 일본 사람들은 인사로 절하는 데 익숙하고, 격식 있는 자리에선 깊이 오래 숙여 존중을 나타낸다"
+  },
+  {
+   "claim": "깊이 숙일수록 상대를 더 높인다는 뜻이다",
+   "url": "https://en.japantravel.com/guide/how-to-greet/59043",
+   "note": "'The deeper the bow the greater the deference to the other person.' deference를 '상대를 높임'으로 풀고 '~래'로 씀"
+  },
+  {
+   "claim": "태국에서는 두 손바닥을 가슴 앞에 모으는 와이로 인사한다",
+   "url": "https://thailandfoundation.or.th/?p=513755",
+   "note": "Thailand Foundation 'Wai: The Thai Greeting': 'put your hands, palms facing each other, together, placing them in front of your chest', 'sometimes simultaneously bowing down slightly'"
+  },
+  {
+   "claim": "와이는 상대를 존중하는 마음을 담은 몸짓이다",
+   "url": "https://thailandfoundation.or.th/?p=513755",
+   "note": "태국 왕립학회 사전 풀이 인용: 'a gesture to show respect by putting hands together'"
+  },
+  {
+   "claim": "뉴질랜드 마오리 사람들은 코를 맞대는 홍이로 인사한다",
+   "url": "https://www.teara.govt.nz/en/photograph/41175/the-hongi",
+   "note": "뉴질랜드 정부 백과 Te Ara: 'Two kuia (women elders) press noses in the ancient Māori greeting called the hongi.'"
+  },
+  {
+   "claim": "홍이는 평화롭게 만났다는 걸 확인하는 인사다",
+   "url": "https://teara.govt.nz/en/maori-manners-and-social-behaviour-nga-mahi-tika/page-1",
+   "note": "Te Ara 'Māori manners': 환영 의식 끝의 홍이는 'to confirm that the two groups are meeting in peace'. 격식 있는 환영 자리의 설명이라 '~래'로 씀"
+  },
+  {
+   "claim": "'안녕'은 걱정이나 탈 없이 편안하다는 뜻이다",
+   "url": "https://hangulhanja.com/en/words/안녕",
+   "note": "국립국어원 사전 내용을 옮긴 사전: 'The state of being comfortable with no worry nor problem.' 安寧. 국립국어원 사이트에서 직접 열어 확인하지는 못함. 둘째 문장('편안하냐고 묻는 인사')은 뜻을 풀어 쓴 말"
+  }
+ ]
+}

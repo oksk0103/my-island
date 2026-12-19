@@ -1,0 +1,120 @@
+{
+ "ep": 114,
+ "date": "2027-01-11",
+ "topic": "짜장면과 자장면",
+ "field": "국어",
+ "cat": "말의 유래",
+ "home": {
+  "f": "짜장면일까, 자장면일까?",
+  "q": "그때 함께 표준어가 된 말은?",
+  "tag": "말의 유래 · 짜장면"
+ },
+ "cover": {
+  "h": "짜장면일까,<br>자장면일까?",
+  "label": "짜장면 한 그릇"
+ },
+ "scenes": [
+  {
+   "k": "본디 말",
+   "h": "중국에서<br>건너온 말이다",
+   "b": "짜장면은 중국말 '자장'과 <em>면</em>이 합쳐진 말이야. 그래서 중국말 규칙대로 '자장면'이라 적었어.",
+   "step": "볶아 보기",
+   "cap": "보글보글 볶는 까만 장"
+  },
+  {
+   "k": "말소리",
+   "h": "사람들은<br>'짜장'이라 한다",
+   "b": "그런데 대부분의 사람이 <em>'짜장'</em>이라고 말했어. 서울 사람 열에 일곱 넘게 짜장면이라 썼대.",
+   "step": "불러 보기",
+   "cap": "짜장면을 부르는 강아지"
+  },
+  {
+   "k": "표준어",
+   "h": "2011년에<br>둘 다 바른 말",
+   "b": "그래서 2011년부터 짜장면도 <em>표준어</em>가 됐어. 이제 짜장면, 자장면 둘 다 바른 말이야.",
+   "step": "둘 다 놓기",
+   "cap": "나란히 놓인 두 그릇"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "자장면은 중국에서<br>건너온 말이다.",
+   "사람들은 대부분<br>'짜장'이라고 말했다.",
+   "2011년에 짜장면도<br>표준어가 되었다."
+  ],
+  "words": [
+   [
+    "표준어",
+    "나라에서 바른 말로<br>정한 말"
+   ],
+   [
+    "외래어",
+    "다른 나라에서 와서<br>우리말처럼 쓰는 말"
+   ],
+   [
+    "복수 표준어",
+    "뜻이 같은 두 말을<br>다 인정한 것"
+   ]
+  ]
+ },
+ "end": {
+  "q": "그때 함께 표준어가 된 말은?",
+  "a": "'맨날'도 그때 표준어가 됐어. 전에는 뜻이 같은 '만날'만 바른 말이었거든.",
+  "h": "식구들에게<br>짜장면인지<br>자장면인지 물어봐.",
+  "btn": "답 보기"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single steaming bowl of Korean jjajangmyeon centered, large, seen from a slight angle: a plain smooth white round bowl with no pattern and no writing, thick wheat noodles topped with glossy dark brown black-bean sauce with diced onion and small pieces, thin fresh green cucumber strips on top, soft curls of steam rising, appetizing, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no faces, no logos.",
+  "s0": "[고정 앞머리, 단 'Borderless vignette with soft cloudy edges' 대신 'The scene melts smoothly into darkness at its edges, no rectangular frame or border, no clouds or fog around it.'] A cozy warm kitchen counter at night: in the center, large, a big black iron wok on a small flame with glossy dark brown black-bean sauce bubbling with diced onions, a wooden ladle resting in it; beside it on a wooden board a neat nest of fresh pale wheat noodles dusted with flour and a plain white empty bowl with no pattern. a small brown puppy with floppy ears, a cream chest and a red collar peeks curiously over the edge of the counter, sniffing the steam. Warm amber, deep brown and cream palette. [고정 끝]",
+  "s1": "[고정 앞머리, 단 'Borderless vignette with soft cloudy edges' 대신 'The scene melts smoothly into darkness at its edges, no rectangular frame or border, no clouds or fog around it.'] A cheerful small neighborhood noodle restaurant table by a big window with a rainy blue evening outside and warm lamps inside. In the center, large, a small brown puppy with floppy ears, a cream chest and a red collar sits on a chair, mouth wide open in a big happy joyful bark, eyes sparkling, looking at a steaming bowl of jjajangmyeon (noodles with dark black-bean sauce and green cucumber strips) in a plain white bowl with no pattern in front of it, a pair of wooden chopsticks resting beside. Soft musical-feeling swirls of steam. Warm orange, rainy blue and brown palette. No speech bubbles. [고정 끝]",
+  "s2": "[고정 앞머리, 단 'Borderless vignette with soft cloudy edges' 대신 'The scene melts smoothly into darkness at its edges, no rectangular frame or border, no clouds or fog around it.'] A festive celebratory table: exactly two identical steaming bowls of jjajangmyeon (noodles with glossy dark black-bean sauce and fresh green cucumber strips) in plain white bowls with no pattern, sitting side by side as equals in the center, large, under a soft golden spotlight with gentle golden sparkles and paper confetti floating down. Behind them, a small brown puppy with floppy ears, a cream chest and a red collar wags its tail happily between the two bowls. Gold, warm red and cream palette. [고정 끝]",
+  "end": "[고정 앞머리, 단 'Borderless vignette with soft cloudy edges' 대신 'The scene melts smoothly into darkness at its edges, no rectangular frame or border, no clouds or fog around it.'] A cozy home dining corner in the evening: a small brown puppy with floppy ears, a cream chest and a red collar, large in the center, sits happily licking its nose, next to an empty plain white bowl with no pattern; a warm lamp, a window with a sunny morning on one side and a starry night on the other side, suggesting every day. Warm amber, cream and soft blue palette. [고정 끝]"
+ },
+ "src": [
+  {
+   "claim": "짜장면(자장면)은 중국말 '자장'과 '면'이 합쳐진 말이다",
+   "url": "https://www.korean.go.kr/nkview/nklife/2011_4/2011_0405.pdf",
+   "note": "국립국어원 「새국어생활」 2011 겨울 '언어 현실과 표준어 정책' 각주: \"'자장면'은 '자장(Zhajiang, 炸醬)'과 '면(麵)'이 합성된 말로\""
+  },
+  {
+   "claim": "중국말 적는 규칙(중국어 외래어 표기법)대로 '자장면'이라고 적어 왔다",
+   "url": "https://www.korean.go.kr/nkview/nklife/2011_4/2011_0405.pdf",
+   "note": "\"그동안 중국에서 온 외래어로 다루어져 현행 중국어 외래어 표기법에 따라 '자장면'으로 표기되어 왔고\""
+  },
+  {
+   "claim": "자장면 표기의 까닭(보조)",
+   "url": "https://www.korean.go.kr/nkview/nknews/200005/22_6.htm",
+   "note": "국립국어원 소식지(2000): 炸醬麵에서 온 말, '자장'과 한자어 '면'이 결합한 말로 보고 '자장면'으로 적음. 실제로는 '짜장면'이 더 널리 쓰인다고 함"
+  },
+  {
+   "claim": "대부분의 사람이 '짜장'이라고 말했다",
+   "url": "https://www.korean.go.kr/nkview/nklife/2011_4/2011_0405.pdf",
+   "note": "\"대다수의 한국어 화자가 이를 '짜장'으로 소리 내는 언어 현실에 따라 '자장면'과 '짜장면'을 둘 다 인정하게 된 것이다.\" '대다수'를 '대부분의 사람'으로 풀어 씀"
+  },
+  {
+   "claim": "서울 사람에게 물으니 열에 일곱 넘게 짜장면이라 썼다",
+   "url": "https://www.korean.go.kr/nkview/nklife/2011_4/2011_0405.pdf",
+   "note": "같은 글의 표: 서울시 거주자 2,500명 조사에서 '짜장면' 사용률 73.9%, '자장면' 21.8%"
+  },
+  {
+   "claim": "2011년부터 짜장면도 표준어가 됐다(전에는 자장면만 표준어)",
+   "url": "https://www.korean.go.kr/nkview/nklife/2011_4/2011_0401.pdf",
+   "note": "\"2011년 8월 31일은 표준어 정책사에서 의미 있는 날이었다.\" \"누구나 먹는 '짜장면'은 생소한 '자장면'에 표준어 자리를 양보해야만 했었다.\" 0405: \"그동안 비표준어로 간주되었던 '짜장면'이 표준어가 됐다\""
+  },
+  {
+   "claim": "짜장면·자장면 둘 다 바른 말(복수 표준어)",
+   "url": "https://dhnews.co.kr/news/view/179511089496852",
+   "note": "국립국어원 발표 인용 기사(2011-09-01): 표기 복수 인정 '짜장면'(자장면), '택견'(태껸), '품새'(품세). 0405에도 '자장면'과 '짜장면'을 둘 다 인정"
+  },
+  {
+   "claim": "표준어는 나라에서 바른 말로 정한 말이다",
+   "url": "https://encykorea.aks.ac.kr/Article/E0078689",
+   "note": "한국민족문화대백과: 표준어 규정 제1항 '교양 있는 사람들이 두루 쓰는 현대 서울말로 정함을 원칙'. 낱말 풀이는 아이 눈높이로 줄여 씀"
+  },
+  {
+   "claim": "'맨날'도 그때 표준어가 됐고, 전에는 뜻이 같은 '만날'만 바른 말이었다",
+   "url": "https://www.korean.go.kr/nkview/nklife/2011_4/2011_0401.pdf",
+   "note": "\"'간지럽히다, 맨날, 허접쓰레기' 등은 … '간질이다, 만날, 허섭스레기' 등과 같은 표준어와 의미가 같다는 이유로 잘못된 말로 취급되었다.\" 0405: \"'만날'과 뜻이 같고 '맨날'의 사용률이 높아 복수 표준어로 처리하였다.\""
+  }
+ ]
+}
