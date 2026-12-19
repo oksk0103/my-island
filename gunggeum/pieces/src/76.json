@@ -1,0 +1,110 @@
+{
+ "ep": 76,
+ "date": "2027-01-03",
+ "topic": "눈 색깔",
+ "field": "과학",
+ "cat": "빛",
+ "home": {
+  "f": "눈은 왜 하얄까?",
+  "q": "얼음 덩어리는 왜 투명할까?",
+  "tag": "빛 · 눈 색깔"
+ },
+ "cover": {
+  "h": "눈은 왜<br>하얄까?",
+  "label": "반짝 눈송이"
+ },
+ "scenes": [
+  {
+   "k": "얼음 알갱이",
+   "h": "눈은 작은 얼음<br>알갱이 덩어리다",
+   "b": "눈송이는 아주 작은 <em>얼음결정</em> 수백 개가 모인 거야. 얼음 하나하나는 유리처럼 투명해.",
+   "step": "확대해 보기",
+   "cap": "투명한 얼음 알갱이들"
+  },
+  {
+   "k": "튕기는 빛",
+   "h": "빛이 얼음 면에<br>부딪혀 튕긴다",
+   "b": "얼음 알갱이는 울퉁불퉁 면이 많아. 빛이 그 면에 부딪혀 <em>사방으로</em> 튕겨 나가.",
+   "step": "빛 비추기",
+   "cap": "사방으로 튕기는 빛"
+  },
+  {
+   "k": "모든 색",
+   "h": "모든 색 빛이<br>섞여 하얗다",
+   "b": "햇빛엔 빨강, 파랑 같은 여러 색이 섞여 있어. 모든 색이 <em>골고루</em> 튕겨 오니 하얗게 보여.",
+   "step": "눈밭 보기",
+   "cap": "불빛에 반짝이는 눈 언덕"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "눈은 투명한 얼음<br>알갱이가 모인 것이다.",
+   "빛이 얼음 면에 부딪혀<br>사방으로 튕긴다.",
+   "모든 색 빛이 골고루<br>튕겨 와 하얗게 보인다."
+  ],
+  "words": [
+   [
+    "얼음결정",
+    "물이 얼어 생긴<br>작은 얼음 알갱이"
+   ],
+   [
+    "투명",
+    "빛이 그대로 지나가<br>속이 비쳐 보이는 것"
+   ],
+   [
+    "햇빛",
+    "여러 색 빛이<br>섞여 있는 빛"
+   ]
+  ]
+ },
+ "end": {
+  "q": "얼음 덩어리는 왜 투명할까?",
+  "a": "덩어리 속에선 빛이 똑바로 지나가거든. 눈처럼 사방으로 안 튕겨.",
+  "h": "투명한 얼음과<br>하얀 눈을<br>나란히 놓아 봐.",
+  "btn": "답 보기"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single big six-branched snowflake centered, large, filling most of the picture, sparkling bright white with delicate icy pale-blue facets and tiny glints, symmetrical feathery branches, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A magnified close-up of one fluffy snowflake clump drifting in the air, shown as a cluster of many tiny six-sided ice crystals stuck together. Each little crystal is perfectly clear and transparent like glass, with faint pale-blue edges, so you can see through them. A few separate tiny clear crystals float around it. Glassy clear, icy blue and silver palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos. (저장할 때 가운데 840x560만 잘라 키움)",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A single soft warm golden beam of sunlight comes in from the upper left and hits a small heap of tiny faceted clear ice crystals in the center. Where it touches them, the light bounces off the many crystal faces and breaks into dozens of thin shining rays and sparkles spreading out in every direction, up, down, left and right, like a gentle burst. Gold, ice-blue and white palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no oval window shape. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A cozy snowy hill at blue dusk under a deep navy sky with a few stars: one big rounded hill fully covered in thick snow in the center, a few small snow-covered pine trees on it. A warm golden lantern glow from a small wooden lamp post lights the snow, and where the light falls the snow glows bright pure white, with tiny glints sparkling in many colors, red, yellow, green and blue, like little rainbow sparkles. The snow at the edges of the picture sinks into deep blue shadow that melts into the navy. Bright white, honey gold and deep blue palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos. (첫 시안은 밝은 타원 창처럼 가장자리가 끊겨 다시 그림) (저장할 때 가운데 1000x667만 잘라 키움)",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. On a wooden windowsill, a round light-blue ceramic plate holds two things side by side: on the left one big crystal-clear transparent block of ice, so clear you can see the plate pattern through it, and on the right a small fluffy heap of bright white snow. Warm lamplight shines straight through the clear ice block. Through the window behind, gentle snow falls in the blue evening. Honey, ice-blue and white palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "눈송이는 아주 작은 얼음결정 수백 개가 모인 것이다",
+   "url": "https://www.livescience.com/why-is-snow-white.html",
+   "note": "snowflakes 'are made up of hundreds of teeny-tiny ice crystals varying in shape and structure'"
+  },
+  {
+   "claim": "얼음 하나하나는 투명하다(빛이 그대로 지나간다)",
+   "url": "https://www.popsci.com/science/why-snow-is-white/",
+   "note": "'ice, like water, looks clear to the naked eye.' livescience: ice의 'visible rays generally pass straight through without their paths being disturbed'"
+  },
+  {
+   "claim": "얼음 알갱이는 면이 많고 울퉁불퉁하다",
+   "url": "https://www.popsci.com/science/why-snow-is-white/",
+   "note": "'each multi-sided ice crystal, or snowflake, scatters the colors like a tiny prism.' livescience: 'irregular surfaces'"
+  },
+  {
+   "claim": "빛이 그 면에 부딪혀 사방으로 튕겨 나간다",
+   "url": "https://www.livescience.com/why-is-snow-white.html",
+   "note": "'When light strikes these irregular surfaces, it reflects and scatters in all directions.'"
+  },
+  {
+   "claim": "햇빛(가시광선)에는 여러 색이 섞여 있다",
+   "url": "https://www.livescience.com/why-is-snow-white.html",
+   "note": "튕겨 나오는 빛은 'include all of the composite wavelength colors of visible light'"
+  },
+  {
+   "claim": "모든 색이 골고루 튕겨 와 하얗게 보인다",
+   "url": "https://www.popsci.com/science/why-snow-is-white/",
+   "note": "'All those colors shine equally in all directions, and our eyes, in turn, perceive all those colors colliding as white.'"
+  },
+  {
+   "claim": "얼음 덩어리 속에선 빛이 똑바로 지나가고, 눈처럼 이리저리 튕기지 않는다",
+   "url": "https://www.popsci.com/science/why-snow-is-white/",
+   "note": "'Sometimes with an ice cube, the light will be able to go straight through it.' 눈은 'broken mirror effect'. livescience도 얼음은 빛이 'pass straight through'라고 씀. 'Sometimes'라는 단서가 있어 답에 '대부분/항상'은 쓰지 않음"
+  }
+ ]
+}

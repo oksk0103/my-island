@@ -1,0 +1,125 @@
+{
+ "ep": 77,
+ "date": "2027-01-04",
+ "topic": "나비 탈바꿈",
+ "field": "과학",
+ "cat": "곤충",
+ "home": {
+  "f": "애벌레는 어떻게 나비가 될까?",
+  "q": "갓 나온 나비는 왜 바로 못 날까?",
+  "tag": "곤충 · 나비 탈바꿈"
+ },
+ "cover": {
+  "h": "애벌레는<br>어떻게<br>나비가 될까?",
+  "label": "초록 애벌레"
+ },
+ "scenes": [
+  {
+   "k": "애벌레",
+   "h": "애벌레는 먹고<br>또 먹으며 큰다",
+   "b": "애벌레가 할 일은 먹고 자라는 거야. 크면서 <em>허물</em>을 벗고, 다 크면 가만히 <em>번데기</em>가 돼.",
+   "step": "잎 먹기",
+   "cap": "잎을 갉아 먹는 애벌레"
+  },
+  {
+   "k": "번데기 속",
+   "h": "번데기 속에서<br>몸이 풀어진다",
+   "b": "번데기 속 애벌레 몸은 거의 다 풀어져. 날개, 다리가 될 세포 무리만 <em>그대로</em> 남아.",
+   "step": "속 보기",
+   "cap": "번데기 속 반짝이는 변화"
+  },
+  {
+   "k": "새 몸",
+   "h": "남은 세포가<br>나비 몸을 짓는다",
+   "b": "그 세포 무리가 풀어진 몸을 <em>영양분</em> 삼아 쑥쑥 자라. 날개, 다리, 눈이 새로 생겨 나비가 돼.",
+   "step": "나비 짓기",
+   "cap": "번데기 속에 접힌 나비"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "애벌레는 먹고 자라<br>번데기가 된다.",
+   "번데기 속에서<br>애벌레 몸이 풀어진다.",
+   "남은 세포 무리가<br>나비 몸을 새로 짓는다."
+  ],
+  "words": [
+   [
+    "허물",
+    "자라면서 벗는<br>몸의 껍질"
+   ],
+   [
+    "번데기",
+    "나비가 되기 전<br>움직이지 않는 때"
+   ],
+   [
+    "세포",
+    "몸을 이루는<br>아주 작은 조각"
+   ]
+  ]
+ },
+ "end": {
+  "q": "갓 나온 나비는 왜 바로 못 날까?",
+  "a": "새 날개가 아직 젖어 있고 접혀 있거든. 날개를 쫙 펴서 굳을 때까지 기다려.",
+  "h": "종이 나비를<br>접었다 펴며<br>날개를 펼쳐 봐.",
+  "btn": "답 보기"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single plump cute lime-green caterpillar centered, large, filling most of the picture, curved in a gentle S shape, soft round body segments with a row of small yellow dots along its side, a round light-green head, many tiny stubby legs underneath, resting on one fresh green leaf, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A leafy plant stem in warm sunlight. In the center, a large plump lime-green caterpillar with a row of small yellow dots along its side and a round light-green head is munching the edge of a big green leaf; the leaf has round bite holes. On another leaf nearby lies a tiny thin pale shed skin. Higher on the stem, hanging from a twig, is a smooth jade-green chrysalis with a few tiny gold dots. Fresh green and sunny yellow palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A large smooth jade-green chrysalis with a few tiny gold dots hangs from a small twig in the center, drawn as a glowing translucent lantern so we can see inside. Inside is only a gentle swirl of soft golden-green glowing light, like warm honey mist, with a few small bright sparkling beads of light floating in it. Calm, magical and pretty, not creepy. Jade green, honey gold and navy palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos. (저장할 때 가운데 900x600만 잘라 키움)",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A large jade-green chrysalis hanging from a twig, now thin and see-through like frosted glass and softly glowing. Inside it we can clearly see a small butterfly neatly folded up: two folded wings in sky-blue and lemon-yellow pressed against its body, thin curled antennae and slender legs tucked in. Tiny sparkles around it. Pretty and gentle. Sky-blue, lemon-yellow and jade palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos. (저장할 때 가운데 900x600만 잘라 키움)",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Early morning on a leafy twig: an empty, split-open pale chrysalis shell hangs from the twig, and just below it a newly emerged butterfly clings to the shell with its six thin legs, its wings sky-blue and lemon-yellow, still soft and a little crumpled, slowly unfolding. Two thin antennae. Dewdrops on leaves, warm dawn light. Sky-blue, lemon-yellow and peach palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "애벌레가 할 일은 먹고 자라는 것이다",
+   "url": "https://www.nationalgeographic.com/animals/reference/science-of-metamorphosis-butterflies-caterpillars/",
+   "note": "'Larvae eat as if there's no tomorrow', 'A larva's main job is to grow and molt'"
+  },
+  {
+   "claim": "애벌레는 크면서 허물(껍질)을 여러 번 벗는다",
+   "url": "https://www.discoverwildlife.com/wildlife/insects-invertebrates/how-does-a-caterpillar-turn-into-a-butterfly",
+   "note": "'It will shed its skin several times in response to ecdysone, each time forming a new instar (stage)'"
+  },
+  {
+   "claim": "다 자라면 움직이지 않는 번데기가 된다",
+   "url": "https://genent.cals.ncsu.edu/bug-bytes/morphogenesis",
+   "note": "NC주립대 곤충학과: 'When fully grown, larvae molt to an immobile pupal stage and undergo a complete transformation.'"
+  },
+  {
+   "claim": "번데기 속에서 애벌레 몸은 거의 다 풀어진다",
+   "url": "https://www.scientificamerican.com/article/caterpillar-butterfly-metamorphosis-explainer/",
+   "note": "'the caterpillar digests itself, releasing enzymes to dissolve all of its tissues.' 카네기자연사박물관: 'the larval body breaks down into fluid'. 아이용이라 '녹는다/죽' 대신 '풀어진다'로 씀"
+  },
+  {
+   "claim": "날개와 다리가 될 세포 무리(성충원기, imaginal disc)만 그대로 남는다",
+   "url": "https://www.scientificamerican.com/article/caterpillar-butterfly-metamorphosis-explainer/",
+   "note": "'Certain highly organized groups of cells known as imaginal discs survive the digestive process.' 어른 몸의 부분마다 하나씩 있음(눈, 날개, 다리 등)"
+  },
+  {
+   "claim": "그 세포 무리가 풀어진 몸을 영양분 삼아 쑥쑥 자란다",
+   "url": "https://www.discoverwildlife.com/wildlife/insects-invertebrates/how-does-a-caterpillar-turn-into-a-butterfly",
+   "note": "'The interior is, at this stage, mostly a nutrient soup, feeding the embryonic imaginal discs'. SciAm: 영양분 많은 주변 물질로 빠르게 세포 분열"
+  },
+  {
+   "claim": "날개, 다리, 눈이 새로 생겨 나비가 된다",
+   "url": "https://www.scientificamerican.com/article/caterpillar-butterfly-metamorphosis-explainer/",
+   "note": "imaginal disc가 눈·날개·다리 같은 어른 몸 부분이 됨. Discover Wildlife: 'destined to become adult features such as antennae, wings, legs'"
+  },
+  {
+   "claim": "세포는 몸을 이루는 아주 작은 조각이다",
+   "url": "https://medlineplus.gov/genetics/understanding/basics/cell",
+   "note": "'Cells are the basic building blocks of all living things.'"
+  },
+  {
+   "claim": "갓 나온 나비의 날개는 젖어 있어 펴질 때까지 시간이 걸린다",
+   "url": "https://www.nationalgeographic.com/animals/reference/science-of-metamorphosis-butterflies-caterpillars/",
+   "note": "'its wings are wet and need a couple of hours to expand before taking flight.'"
+  },
+  {
+   "claim": "날개를 쫙 펴고 굳을 때까지 기다린다",
+   "url": "https://carnegiemnh.org/insect-metamorphosis-the-key-to-a-fresh-new-start/",
+   "note": "'the newly emerged adult insect forces air and fluid into its new wings to unfurl them fully before they harden.'"
+  }
+ ]
+}
