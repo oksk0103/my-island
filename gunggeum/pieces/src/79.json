@@ -1,0 +1,125 @@
+{
+ "ep": 79,
+ "date": "2027-01-06",
+ "topic": "구름과 비",
+ "field": "과학",
+ "cat": "날씨",
+ "home": {
+  "f": "구름은 어떻게 비가 될까?",
+  "q": "비구름은 왜 회색일까?",
+  "tag": "날씨 · 구름과 비"
+ },
+ "cover": {
+  "h": "구름은<br>어떻게<br>비가 될까?",
+  "label": "비구름"
+ },
+ "scenes": [
+  {
+   "k": "수증기",
+   "h": "물이 수증기가 되어<br>하늘로 올라간다",
+   "b": "물이 증발하면 눈에 잘 안 보이는 <em>수증기</em>가 돼. 수증기는 하늘 높이 올라가며 식어.",
+   "step": "증발하기",
+   "cap": "연못에서 올라가는 수증기"
+  },
+  {
+   "k": "작은 물방울",
+   "h": "식은 수증기가<br>물방울이 된다",
+   "b": "식은 수증기는 먼지에 붙어 작은 물방울이 돼. 가벼운 물방울이 잔뜩 모여 뜬 게 <em>구름</em>이야.",
+   "step": "가까이 보기",
+   "cap": "작은 물방울로 된 구름"
+  },
+  {
+   "k": "빗방울",
+   "h": "합쳐진 물방울이<br>비로 떨어진다",
+   "b": "구름 속 물방울끼리 부딪쳐 <em>하나로</em> 합쳐져. 점점 커져 무거워지면 비로 떨어져.",
+   "step": "비 내리기",
+   "cap": "커진 물방울이 비가 되어"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "물이 증발해<br>수증기가 되어 오른다.",
+   "식은 수증기가<br>작은 물방울 구름이 된다.",
+   "물방울이 합쳐져 무거워져<br>비로 떨어진다."
+  ],
+  "words": [
+   [
+    "수증기",
+    "물이 변한 기체,<br>눈에 잘 안 보여"
+   ],
+   [
+    "구름",
+    "하늘에 뜬 아주<br>작은 물방울 무리"
+   ],
+   [
+    "빗방울",
+    "크기 0.5~6밀리미터쯤"
+   ]
+  ]
+ },
+ "end": {
+  "q": "비구름은 왜 회색일까?",
+  "a": "비구름은 아주 두껍거든. 두꺼울수록 햇빛이 덜 지나와서 어둡게 보여.",
+  "h": "차가운 컵 겉에<br>물방울이 맺히는지<br>살펴봐.",
+  "btn": "답 보기"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single big fluffy rounded rain cloud centered, large, filling most of the picture, white on top shading to soft blue-grey underneath, with a few plump shiny sky-blue raindrops falling from its bottom, friendly storybook shape, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos, no face on the cloud.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A calm round pond surrounded by green reeds and smooth stones on a warm sunny morning, the sun low on the upper right. From the glittering water surface many faint, almost transparent shimmering wisps of warm air rise gently straight upward toward a clear pale sky, barely visible like heat shimmer. No clouds yet. Fresh green, gold and pale turquoise palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A magical magnified close-up of the edge of a white cloud high in the cool sky: the cloud is revealed to be made of countless tiny round glistening water droplets floating in the air, each droplet clear and sparkling with a tiny speck of golden dust at its center. On the right the droplets crowd together densely into a soft fluffy white cloud; on the left they are spread out and larger so we can see them. Cool silver-blue, white and soft gold palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos. (네모 테두리가 보여 (145,88)-(1125,741)만 잘라 저장)",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A big thick blue-grey rain cloud fills the upper part of the picture. Inside its lower edge, small clear droplets bump into each other and merge into bigger plump shiny drops, and from the bottom of the cloud many round raindrops fall down onto rolling green hills with a little red-roofed barn and round trees below, puddles shining. Slate blue, fresh green and silver palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A cozy wooden windowsill seen from the front: in the middle a tall clear glass of ice water with ice cubes, its outside covered with many small shiny beads of water droplets, a few droplets running down. Beside it a small potted green plant on the left and a folded yellow cloth on the right. Behind, through the window, thick grey rain clouds and gentle rain streaks. Warm honey, cool grey-blue and green palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "물이 증발하면 기체인 수증기가 된다",
+   "url": "https://scijinks.gov/rain",
+   "note": "NOAA SciJinks: 'When it evaporates—that is, rises from Earth's surface into the atmosphere—water is in the form of a gas, water vapor.'"
+  },
+  {
+   "claim": "수증기는 공기 속에 많지만 대개 눈에 보이지 않는다",
+   "url": "https://www.usgs.gov/water-science-school/science/condensation-and-water-cycle",
+   "note": "'The air is full of water vapor, although most of the time we can't see it.'"
+  },
+  {
+   "claim": "수증기는 하늘로 올라가며 식는다",
+   "url": "https://www.metoffice.gov.uk/learning/precipitation/rain",
+   "note": "'As the water vapour rises, it cools and condenses into clouds and eventually rain.'"
+  },
+  {
+   "claim": "식은 수증기는 먼지 같은 알갱이에 붙어 작은 물방울이 된다",
+   "url": "https://scijinks.gov/rain",
+   "note": "'Water vapor turns into clouds when it cools and condenses', 'the water vapor must have a solid to glom onto', 'a speck of dust or pollen…' USGS: 'combine with tiny particles of dust, salt, and smoke in the air to form cloud droplets'"
+  },
+  {
+   "claim": "구름은 아주 작고 가벼워 공중에 뜨는 물방울이 잔뜩 모인 것이다",
+   "url": "https://scied.ucar.edu/kids/clouds-raindrops/cloud-questions",
+   "note": "UCAR: 'Clouds that are low in the atmosphere are made of liquid water droplets.', 'Each droplet is so small and light that it can float in the air.', 'made of millions of tiny water droplets'. 높은 구름은 얼음 알갱이라 '낮은 구름'이 정확하지만 2학년 글이라 줄임"
+  },
+  {
+   "claim": "구름 속 물방울끼리 부딪쳐 하나로 합쳐지며 커진다",
+   "url": "https://www.noaa.gov/jetstream/global/learning-lesson-atmospheric-collisions",
+   "note": "'Collision and coalescence are the processes by which cloud droplets grow large enough to fall as rain.', 'these droplets will stick together and become one large drop'. Met Office: 'Some droplets collide with others in order to become larger'"
+  },
+  {
+   "claim": "너무 무거워져 구름에 떠 있지 못하면 비로 떨어진다",
+   "url": "https://scijinks.gov/rain",
+   "note": "'When they get too heavy to stay suspended in the cloud, even with updrafts within the cloud, they fall to Earth as rain.'"
+  },
+  {
+   "claim": "빗방울 크기는 0.5~6밀리미터쯤이다",
+   "url": "https://www.metoffice.gov.uk/learning/precipitation/rain",
+   "note": "'The size of raindrops is highly variable, from as small as 0.5mm in diameter to 6mm.'"
+  },
+  {
+   "claim": "비구름은 두꺼워서, 두꺼울수록 햇빛이 덜 지나와 회색으로 어둡게 보인다",
+   "url": "https://www.scientificamerican.com/article/why-do-clouds-turn-gray-b/",
+   "note": "'It is the thickness, or height of clouds, that makes them look gray.', 'the thicker they are, the less light makes it through.'"
+  },
+  {
+   "claim": "차가운 컵 겉에 물방울이 맺히는 것도 수증기가 물이 되는 것(집에서 해 보기)",
+   "url": "https://www.usgs.gov/water-science-school/science/condensation-and-water-cycle",
+   "note": "'Have you ever seen water on the outside of a cold glass on a humid day? That's condensation.'"
+  }
+ ]
+}

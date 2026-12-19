@@ -1,0 +1,120 @@
+{
+ "ep": 78,
+ "date": "2027-01-05",
+ "topic": "딸꾹질",
+ "field": "과학",
+ "cat": "우리 몸",
+ "home": {
+  "f": "딸꾹질은 왜 날까?",
+  "q": "동물도 딸꾹질을 할까?",
+  "tag": "우리 몸 · 딸꾹질"
+ },
+ "cover": {
+  "h": "딸꾹질은<br>왜 날까?",
+  "label": "딸꾹 햄스터"
+ },
+ "scenes": [
+  {
+   "k": "가로막",
+   "h": "폐 아래에<br>가로막이 있다",
+   "b": "폐 바로 아래에 둥근 지붕 같은 근육이 있어. 가슴과 배를 가로로 막아서 <em>가로막</em>이라 해.",
+   "step": "몸속 보기",
+   "cap": "폐 아래 둥근 가로막"
+  },
+  {
+   "k": "움찔!",
+   "h": "가로막이 갑자기<br>움찔 당겨진다",
+   "b": "가로막은 숨 쉴 때 쓰는 가장 중요한 근육이야. 가끔 저절로 <em>움찔</em> 당겨지면 숨이 훅 들어와.",
+   "step": "움찔하기",
+   "cap": "움찔한 가로막과 훅 들어온 숨"
+  },
+  {
+   "k": "딸꾹 소리",
+   "h": "목이 탁 닫혀<br>딸꾹 소리가 난다",
+   "b": "들어오던 숨을 목 안의 <em>성대</em>가 갑자기 탁 막아. 그 순간 딸꾹 하는 소리가 나는 거야.",
+   "step": "딸꾹 듣기",
+   "cap": "딸꾹! 깜짝 놀란 햄스터"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "폐 아래에 둥근<br>가로막이 있다.",
+   "가로막이 저절로<br>움찔 당겨진다.",
+   "성대가 탁 닫히며<br>딸꾹 소리가 난다."
+  ],
+  "words": [
+   [
+    "가로막",
+    "가슴과 배 사이의<br>숨 쉬는 근육"
+   ],
+   [
+    "성대",
+    "목 안에서 열리고<br>닫히는 곳"
+   ],
+   [
+    "딸꾹질",
+    "가로막이 저절로<br>움찔하는 것"
+   ]
+  ]
+ },
+ "end": {
+  "q": "동물도 딸꾹질을 할까?",
+  "a": "응, 여러 동물에게서 딸꾹질이 보인대. 엄마 배 속 아기도 딸꾹질을 해.",
+  "h": "숨을 크게 쉬며<br>배가 움직이는 걸<br>느껴 봐.",
+  "btn": "답 보기"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single chubby round golden-brown hamster with a cream belly and small pink ears centered, large, filling most of the picture, sitting upright, looking surprised with wide shiny black eyes, a tiny hop in its body as if it just hiccuped, one small clear round soap-like bubble floating beside its mouth, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A large chubby round golden-brown hamster with a cream belly and small pink ears, seen from the side in profile, sitting calmly. Its round body is drawn as a soft glowing see-through window like an X-ray picture book page, gently showing the inside of its chest and tummy: in the upper chest two small soft rosy-pink puffy lungs, and directly under them a thin smooth coral-peach muscle sheet shaped like a gentle upward dome, stretching across the whole body from front to back like a curved floor, separating the chest from the tummy below, where a small round cream stomach sits. Simple, clean, cute, not gross, no blood, no veins, no bones. Honey-gold, rosy pink and coral palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no logos. (첫 시안은 폐와 가로막만 그렸더니 얼굴처럼 보여 햄스터 몸속 투시로 다시 그림)",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. The very same chubby round golden-brown hamster with cream belly as in the reference, same see-through glowing body window showing two rosy-pink lungs above and a small cream stomach below. Now the coral-peach muscle sheet between them has suddenly pulled down and become an almost perfectly flat, straight horizontal band, lying lower than before, with tiny springy wobble lines at both ends showing a quick jolt. The lungs above have puffed up bigger, and a quick gust of pale mint-blue air swirls in through the hamster's slightly open mouth. The hamster's ears perk up in surprise. Lively, playful, not gross, no blood, no veins, no bones. Honey-gold, mint and coral palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no logos. (s0 그림을 referenceImages로 줌, 세 번째 시도)",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A cozy bedroom corner at night: a chubby round golden-brown hamster with a cream belly and small pink ears, large in the middle, sitting on a plump lavender cushion, caught in a little startled hop in the air with its eyes wide and its mouth snapped shut, a few tiny golden sparkles bursting around its head and one small clear round bubble popping near its mouth. A small bowl of sunflower seeds beside the cushion, a warm night lamp glowing on the left. Lavender, honey-gold and navy palette. The hamster has four short legs and no visible human features. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A cozy knitted blanket on a wooden floor by a window with stars: a fluffy cream puppy, a small grey tabby kitten and a chubby golden-brown hamster with a cream belly sit together in a row, each with a tiny clear round bubble floating up from it as if they are all hiccuping, looking at each other cheerfully. A warm lamp glow from the left. Each animal has four legs. Honey, sage and navy palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos. (오른쪽·아래 네모 테두리가 보여 (70,10)-(1175,747)만 잘라 저장)"
+ },
+ "src": [
+  {
+   "claim": "폐 바로 아래에 둥근 지붕(돔) 모양 근육(가로막)이 있고, 가슴과 배를 나눈다",
+   "url": "https://www.nhlbi.nih.gov/health/lungs/body-controls-breathing",
+   "note": "'This dome-shaped muscle below your lungs separates the chest cavity from the abdominal cavity.'"
+  },
+  {
+   "claim": "배와 가슴 사이를 가로로 막아서 가로막이라고 부른다",
+   "url": "https://www.korean.go.kr/nkview/nknews/199906/11_4.htm",
+   "note": "국립국어원 새국어소식: '이 횡격막을 우리말로는 가로막이라고 한다. 뱃속을 가로로 막고 있는 막이라 해서 붙여진 이름이다.' / '포유류의 배와 가슴 사이에 있는 근육성의 막'"
+  },
+  {
+   "claim": "가로막은 숨 쉴 때 쓰는 가장 중요한 근육이다",
+   "url": "https://www.nhlbi.nih.gov/health/lungs/body-controls-breathing",
+   "note": "'The diaphragm is the main muscle used for breathing.'"
+  },
+  {
+   "claim": "딸꾹질은 가로막이 저절로(마음대로 못 하게) 갑자기 움찔하는 것이다",
+   "url": "https://www.mayoclinic.org/diseases-conditions/hiccups/symptoms-causes/syc-20352613",
+   "note": "'Hiccups are repeated spasms or sudden movements of the diaphragm that you can't control.' MedlinePlus: 'an unintentional movement (spasm) of the diaphragm'. MSD 한국어판: '횡경막의 비자발적 연축이 반복되는 것'"
+  },
+  {
+   "claim": "가로막이 움찔하면 숨이 훅 들어온다",
+   "url": "https://www.healthlinkbc.ca/healthwise/hiccups-1",
+   "note": "'The spasm causes an intake of breath that is suddenly stopped by the closing of the vocal cords (glottis).'"
+  },
+  {
+   "claim": "들어오던 숨을 성대가 갑자기 닫아 막고, 그때 딸꾹 소리가 난다",
+   "url": "https://www.scientificamerican.com/article/what-causes-hiccups/",
+   "note": "'the glottis (commonly called the vocal cords) clamp shut, making the \"hic\" sound.' Mayo Clinic: 'causes your vocal cords to suddenly close, producing a \"hic\" sound.' HealthLinkBC: 'This closing causes the sound of the hiccup.'"
+  },
+  {
+   "claim": "여러 동물에게서 딸꾹질이 보인다",
+   "url": "https://www.scientificamerican.com/article/what-causes-hiccups/",
+   "note": "'Hiccups are seen in a wide variety of animals.'"
+  },
+  {
+   "claim": "엄마 배 속 아기도 딸꾹질을 한다",
+   "url": "https://www.scientificamerican.com/article/what-causes-hiccups/",
+   "note": "'Hiccups appear before breathing movements as the fetus develops.' 배 속 아기에게 흔하고 초음파로 보인다고 함"
+  },
+  {
+   "claim": "숨을 들이쉬면 가로막이 수축해 아래로 내려간다(집에서 해 보기: 배가 움직이는 것 느끼기)",
+   "url": "https://www.nhlbi.nih.gov/health/lungs/breathing-benefits",
+   "note": "'When you breathe in, or inhale, your diaphragm contracts and moves downward.' — '배가 움직인다'는 직접 문장은 없고 가로막이 내려간다는 데서 이은 것(약한 고리)"
+  }
+ ]
+}
