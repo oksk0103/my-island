@@ -1,0 +1,120 @@
+{
+ "ep": 82,
+ "date": "2027-01-09",
+ "topic": "낙타 혹",
+ "field": "과학",
+ "cat": "동물",
+ "home": {
+  "f": "낙타 혹에는 뭐가 들었을까?",
+  "q": "지방을 왜 혹에만 모아 둘까?",
+  "tag": "동물 · 낙타 혹"
+ },
+ "cover": {
+  "h": "낙타 혹에는<br>뭐가<br>들었을까?",
+  "label": "사막의 낙타"
+ },
+ "scenes": [
+  {
+   "k": "물 마시기",
+   "h": "물을 한 번에<br>엄청 많이 마신다",
+   "b": "낙타는 물을 한 번에 <em>145리터</em>까지 마셔. 그런데 그 물은 혹에 담아 두지 않아.",
+   "step": "물 마시기",
+   "cap": "오아시스에서 물 마시는 낙타"
+  },
+  {
+   "k": "처진 혹",
+   "h": "먹이가 모자라면<br>혹이 처진다",
+   "b": "먹을 게 모자라면 혹이 작아져 한쪽으로 <em>털썩</em> 기울어. 잘 먹고 쉬면 다시 우뚝 서.",
+   "step": "며칠 지나기",
+   "cap": "꼿꼿한 혹과 처진 혹"
+  },
+  {
+   "k": "혹 속",
+   "h": "혹 속에는<br>지방이 들었다",
+   "b": "<em>지방</em>은 몸에 모아 둔 기름 같은 영양분이야. 먹을 게 없을 때 이걸 꺼내 힘으로 써.",
+   "step": "혹 속 보기",
+   "cap": "지방이 가득한 혹 속"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "낙타는 물을 한 번에<br>아주 많이 마신다.",
+   "먹을 게 모자라면<br>혹이 작아져 처진다.",
+   "혹에는 힘으로 쓸<br>지방이 들어 있다."
+  ],
+  "words": [
+   [
+    "혹",
+    "낙타 등에 솟은<br>둥근 덩어리"
+   ],
+   [
+    "지방",
+    "몸에 모아 둔<br>기름 같은 영양분"
+   ],
+   [
+    "쌍봉낙타",
+    "혹이 두 개인 낙타"
+   ]
+  ]
+ },
+ "end": {
+  "q": "지방을 왜 혹에만 모아 둘까?",
+  "a": "혹에 모아 두면 몸의 열을 내보내기 쉽거든. 그래서 더운 사막에서 잘 견뎌.",
+  "h": "베개를 등에 얹고<br>낙타처럼 천천히<br>걸어 봐.",
+  "btn": "답 보기"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single friendly one-humped dromedary camel centered, large, filling most of the picture, standing in side view facing right, with one tall round plump hump in the middle of its back, four long slender legs, a long curved neck, warm sandy-tan fur, gentle half-closed eyes, soft warm rim light on the fur, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. No rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A small desert oasis in warm golden afternoon light: a round clear blue pool surrounded by a few green date palm trees and golden sand dunes. A large one-humped dromedary camel with warm sandy-tan fur and one tall round hump stands at the edge of the pool, its long neck bent down, drinking the water, with gentle ripples spreading from its mouth. The camel is big, in side view, four long legs. Golden sand, palm green and clear blue palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. One single continuous scene, not split into panels, No rectangular frame or border: the scene is an irregular organic vignette that gradually dissolves into the deep night-navy background (#172650), plain flat navy at all four edges; keep every important element inside the central 80% of the frame. On one wide dusky desert under a soft lavender evening sky with a few small dry shrubs, two one-humped dromedary camels with the same warm sandy-tan fur stand side by side in side view, both facing left. The camel on the left is well fed and its single hump stands tall, round and plump. The camel on the right has a small, shrunken, soft hump that flops over and droops down to one side of its back. The difference between the upright plump hump and the drooping floppy hump is clear and big. Each camel has four legs and one hump. Lavender, peach and sandy-tan palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos. (첫 시도는 두 칸 액자로 나와 다시 그림)",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. No rectangular frame or border: the scene is an irregular organic vignette that gradually dissolves into the deep night-navy background (#172650), plain flat navy at all four edges; keep every important element inside the central 80% of the frame. A big, clear friendly science-picture-book view of one one-humped dromedary camel with warm sandy-tan fur standing in side view facing right on a small moonlit sand dune under a few stars and a crescent moon. Its single tall hump is shown as a cutaway, like a round window cut into the hump, revealing that the inside is filled with soft, glowing, creamy pale-yellow fat in rounded buttery lumps, softly shining like stored treasure. There is no water inside the hump. Four legs. Moonlit indigo, sandy-tan and warm butter-yellow palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. No rectangular frame or border: the scene is an irregular organic vignette that gradually dissolves into the deep night-navy background (#172650), plain flat navy at all four edges; keep every important element inside the central 80% of the frame. A cozy child's bedroom floor at evening seen from the front: on a soft round rug in the middle stands a cute plush toy dromedary camel with sandy-tan fabric and exactly one round hump, and a small fluffy white pillow is balanced on top of its hump. A little warm night lamp glows on the left, a small potted plant and a soft cushion on the right, and a window behind shows a crescent moon over faraway dunes. No books. Warm honey, sand and plum palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "낙타는 물을 한 번에 145리터까지 마실 수 있다",
+   "url": "https://animals.sandiegozoo.org/node/173",
+   "note": "샌디에이고 동물원: 'drink up to 32 gallons (145 liters) of water in one drinking session!'"
+  },
+  {
+   "claim": "낙타는 물을 한꺼번에 많이 마신다",
+   "url": "https://www.loc.gov/everyday-mysteries/zoology/item/how-much-water-does-a-camels-hump-hold/",
+   "note": "미국 의회도서관: 'They drink large amounts of water – up to 20 gallons at a time.' NHM: 'they take in vast amounts of liquid quite quickly'"
+  },
+  {
+   "claim": "마신 물은 혹에 담아 두지 않는다",
+   "url": "https://www.loc.gov/everyday-mysteries/zoology/item/how-much-water-does-a-camels-hump-hold/",
+   "note": "'A camel's hump does not hold water at all', 'The hump is not used for water storage'. (의회도서관은 물이 핏속에 저장된다고 하고 NHM은 'they don't store it for later'라고 해 서로 달라서, 물이 어디 저장되는지는 쓰지 않음)"
+  },
+  {
+   "claim": "먹을 게 모자라면 혹이 작아져 한쪽으로 기울고 처진다",
+   "url": "https://animals.sandiegozoo.org/node/173",
+   "note": "'When food is scarce, the camel's body uses the fat stored in the hump, causing the hump to lean over and droop.' livescience: 'the hump will shrink and fall to one side.'"
+  },
+  {
+   "claim": "잘 먹고 쉬면 혹이 다시 선다",
+   "url": "https://www.loc.gov/everyday-mysteries/zoology/item/how-much-water-does-a-camels-hump-hold/",
+   "note": "'With proper food and rest the hump will return to normal.' livescience: 'Refueling and a good night's sleep will return the hump to its upright position.'"
+  },
+  {
+   "claim": "혹에는 지방이 들어 있다",
+   "url": "https://www.nhm.ac.uk/discover/how-do-camels-survive-in-deserts.html",
+   "note": "영국 자연사박물관: 'they don't store water in them. Instead, their humps are made of fat.' 의회도서관: 'it actually stores fat.'"
+  },
+  {
+   "claim": "먹을 게 없을 때 혹의 지방을 꺼내 힘으로 쓴다",
+   "url": "https://animals.sandiegozoo.org/node/173",
+   "note": "'The fat becomes an energy source for the camel.' 의회도서관: 'The camel uses it as nourishment when food is scarce.'"
+  },
+  {
+   "claim": "쌍봉낙타는 혹이 두 개다",
+   "url": "https://www.nhm.ac.uk/discover/how-do-camels-survive-in-deserts.html",
+   "note": "'Domestic and wild Bactrian camels have two humps.'"
+  },
+  {
+   "claim": "지방을 혹에 모아 두면 몸의 열을 내보내기 쉬워 더위를 견딘다",
+   "url": "https://www.nhm.ac.uk/discover/how-do-camels-survive-in-deserts.html",
+   "note": "'most of a camel's fat is stored in its humps, which allows for better thermoregulation. It makes it easier for them to release heat from their bodies in hot weather.'"
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "ep": 83,
+ "date": "2027-01-10",
+ "topic": "바닷가 모래",
+ "field": "과학",
+ "cat": "땅",
+ "home": {
+  "f": "바닷가 모래는 어디서 왔을까?",
+  "q": "검은 모래는 어디서 왔을까?",
+  "tag": "땅 · 모래"
+ },
+ "cover": {
+  "h": "바닷가 모래는<br>어디서<br>왔을까?",
+  "label": "모래 더미"
+ },
+ "scenes": [
+  {
+   "k": "바위",
+   "h": "바위가 조금씩<br>부서져 작아진다",
+   "b": "비, 얼음, 바람, 더위와 추위가 바위를 쪼개. 수천 년 동안 <em>조약돌</em>이 되고 모래알이 돼.",
+   "step": "바위 쪼개기",
+   "cap": "얼음과 뿌리에 갈라진 바위"
+  },
+  {
+   "k": "강물",
+   "h": "강물이 돌을<br>바다로 나른다",
+   "b": "작은 돌은 강을 따라 바다까지 굴러가. 가는 길에 서로 부딪혀 점점 더 <em>잘게</em> 부서져.",
+   "step": "강 따라가기",
+   "cap": "강바닥을 구르는 조약돌"
+  },
+  {
+   "k": "조개껍데기",
+   "h": "조개껍데기도<br>모래가 된다",
+   "b": "파도가 조개껍데기와 산호를 잘게 부숴. 바닷가 모래엔 이런 <em>껍데기</em> 조각도 섞여 있어.",
+   "step": "파도 치기",
+   "cap": "파도에 부서지는 조개껍데기"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "바위가 오랫동안<br>부서져 모래알이 된다.",
+   "강물이 돌을 나르며<br>더 잘게 부순다.",
+   "조개껍데기도 부서져<br>모래가 된다."
+  ],
+  "words": [
+   [
+    "모래알",
+    "아주 작게 부서진<br>돌 조각"
+   ],
+   [
+    "석영",
+    "잘 안 부서지는<br>단단한 돌 알갱이"
+   ],
+   [
+    "산호",
+    "단단한 뼈대를<br>만드는 바다 동물"
+   ]
+  ]
+ },
+ "end": {
+  "q": "검은 모래는 어디서 왔을까?",
+  "a": "화산의 용암이 굳은 검은 돌이 부서져 생겼어. 그래서 모래가 까만 거야.",
+  "h": "놀이터 모래를<br>검은 종이에 놓고<br>돋보기로 봐 봐.",
+  "btn": "답 보기"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single small heap of warm golden beach sand centered, large, filling most of the picture, the sand made of many visible tiny grains in gold, cream, pink and grey, with one pink-and-cream spiral seashell and two smooth little pebbles resting on top, soft warm light, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. No rectangular frame or border: the scene is an irregular organic vignette that gradually dissolves into the deep night-navy background (#172650), plain flat navy at all four edges; keep every important element inside the central 80% of the frame. One big grey speckled granite boulder sitting on a small rocky mountain ledge at a frosty pink dawn, with a few snowy peaks softly behind. The boulder has a deep crack, with glittering white ice inside the crack and a small green plant with roots growing out of it. Around the base of the boulder lie broken chunks of rock, smaller pebbles and a scatter of tiny sand grains, from big to small. Granite grey, frosty pink and moss green palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos. (첫 시도는 사각 테두리가 생겨 다시 그림)",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. No rectangular frame or border, no straight cut edges: the scene is an irregular rounded organic vignette that gradually dissolves into the deep night-navy background (#172650), plain flat navy at all four edges; keep every important element inside the central 80% of the frame. A close, side cross-section view of a clear shallow river, like looking through glass: above the water line, grassy green banks and a few reeds; below, sunlit clear teal water flowing to the right, and on the riverbed many smooth rounded pebbles of grey, tan and rust colors, with small pebbles and fine sand grains tumbling and rolling along the bottom in the current, little swirls of sand in the water. Teal, pebble-grey and sunny gold palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos. (첫 시도는 양옆이 곧게 잘려 다시 그림)",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. No rectangular frame or border: the scene is an irregular organic vignette that gradually dissolves into the deep night-navy background (#172650), plain flat navy at all four edges; keep every important element inside the central 80% of the frame. A small sunny patch of shoreline seen up close from a low angle: a gentle turquoise wave with white foam curls and rolls onto pale sand. On the wet sand in front lie seashells — a pink scallop shell, a white clam shell, a little spiral snail shell and a small branch of pale coral — and beside them their broken pieces, getting smaller and smaller until they blend into the speckled cream-and-pink sand. Bright light, sparkles on the water. Turquoise, coral pink and cream palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos. (첫 시도는 사각 테두리가 생겨 다시 그림)",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. No rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A cozy wooden desk in warm afternoon light seen from the front: in the middle a sheet of black paper with a small pile of sand on it, the tiny grains sparkling in many colors, white, pink, grey and black. Beside it lies a round brass magnifying glass resting on the desk, a small glass jar of sand with a cork on the left, and two seashells on the right. A window behind with soft light. Honey wood, black and soft pastel palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "비, 얼음, 바람, 더위와 추위가 바위를 쪼갠다",
+   "url": "https://www.whoi.edu/know-your-ocean/did-you-know/how-is-beach-sand-created/",
+   "note": "우즈홀 해양연구소: 'Over time, rain, ice, wind, heat, cold, and even plants and animals break rock into smaller pieces.'"
+  },
+  {
+   "claim": "수천 년 동안 바위가 조약돌, 모래알로 작아진다",
+   "url": "https://www.whoi.edu/know-your-ocean/did-you-know/how-is-beach-sand-created/",
+   "note": "'Over thousands of years they break down into smaller and smaller rocks, pebbles, and grains of sand.' NOAA: 'over thousands and even millions of years'"
+  },
+  {
+   "claim": "작은 돌은 강을 따라 바다까지 가며 계속 부서진다",
+   "url": "https://oceanservice.noaa.gov/facts/sand.html",
+   "note": "NOAA: 'rocks slowly travel down rivers and streams, constantly breaking down'"
+  },
+  {
+   "claim": "돌이 서로 부딪혀 더 잘게 부서진다",
+   "url": "https://www.whoi.edu/know-your-ocean/did-you-know/how-is-beach-sand-created/",
+   "note": "'These motions knock rocks, pebbles, and sand grains against each other.' (파도·밀물썰물의 움직임에 대한 문장. 강에서는 NOAA의 'constantly breaking down'을 근거로 함)"
+  },
+  {
+   "claim": "파도가 조개껍데기를 잘게 부숴 모래 크기 조각이 된다",
+   "url": "https://www.whoi.edu/know-your-ocean/did-you-know/how-is-beach-sand-created/",
+   "note": "'Shells and other hard pieces from marine organisms wash up on shore. Pounding waves break them into smaller, sand-sized pieces.'"
+  },
+  {
+   "claim": "산호의 뼈대와 조개껍데기도 파도에 닳아 모래가 된다",
+   "url": "https://manoa.hawaii.edu/exploringourfluidearth/physical/coastal-interactions/beaches-and-sand",
+   "note": "하와이대: 산호·연체동물 껍데기 등의 탄산칼슘 뼈대가 파도와 파랑비늘돔·성게에 닳아 모래가 된다(biogenic sand)"
+  },
+  {
+   "claim": "석영은 단단해 오래 남아 모래를 이룬다",
+   "url": "https://www.whoi.edu/know-your-ocean/did-you-know/how-is-beach-sand-created/",
+   "note": "'quartz and feldspar, are much tougher. These two minerals last longer than others and make up a typical sandy beach.'"
+  },
+  {
+   "claim": "검은 모래는 용암 같은 화산 돌이 부서져 생긴다",
+   "url": "https://oceanservice.noaa.gov/facts/sand.html",
+   "note": "NOAA: 'Black sand comes from eroded volcanic material such as lava, basalt rocks, and other dark-colored rocks and minerals'"
+  }
+ ]
+}
