@@ -1,0 +1,125 @@
+{
+ "ep": 74,
+ "date": "2027-01-01",
+ "topic": "중력",
+ "field": "과학",
+ "cat": "힘",
+ "home": {
+  "f": "우리는 왜 지구에서 안 떨어질까?",
+  "q": "달에서는 왜 더 높이 뛸 수 있을까?",
+  "tag": "힘 · 중력"
+ },
+ "cover": {
+  "h": "우리는 왜<br>지구에서<br>안 떨어질까?",
+  "label": "둥근 지구"
+ },
+ "scenes": [
+  {
+   "k": "끌어당김",
+   "h": "물체는 서로<br>끌어당긴다",
+   "b": "무게가 있는 것은 모두 서로 끌어당겨. 이 힘을 <em>중력</em>이라고 해.",
+   "step": "당겨 보기",
+   "cap": "서로 끌어당기는 지구와 달"
+  },
+  {
+   "k": "큰 지구",
+   "h": "무거울수록<br>세게 당긴다",
+   "b": "더 무거운 것일수록 중력이 세. 아주 무거운 <em>지구</em>는 우리를 땅 쪽으로 꼭 붙잡고 있어.",
+   "step": "사과 보기",
+   "cap": "땅으로 떨어지는 사과"
+  },
+  {
+   "k": "아래쪽",
+   "h": "아래는 지구<br>가운데 쪽이다",
+   "b": "지구는 모든 것을 <em>가운데</em> 쪽으로 당겨. 그래서 지구 반대편에서도 아래는 늘 땅 쪽이야.",
+   "step": "반대편 보기",
+   "cap": "지구 곳곳에 선 집과 나무"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "무게가 있는 것은<br>서로 끌어당긴다.",
+   "무거운 지구는<br>우리를 세게 당긴다.",
+   "지구는 모든 것을<br>가운데 쪽으로 당긴다."
+  ],
+  "words": [
+   [
+    "중력",
+    "무게 있는 것끼리<br>서로 당기는 힘"
+   ],
+   [
+    "아래",
+    "지구 가운데 쪽"
+   ],
+   [
+    "반대편",
+    "지구 위 정반대 자리"
+   ]
+  ]
+ },
+ "end": {
+  "q": "달에서는 왜 더 높이 뛸 수 있을까?",
+  "a": "달은 지구보다 훨씬 가벼워서 중력이 약해. 그래서 6배쯤 높이 뛸 수 있어.",
+  "h": "공을 살짝<br>던져 올리고<br>어디로 오는지 봐.",
+  "btn": "답 보기"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single planet Earth centered, large, filling most of the picture, a round globe with bright blue oceans, green and sandy-gold continents and soft white swirls of clouds, a gentle glowing light-blue atmosphere halo around its edge, warm light from the upper left, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. In space: on the left a large round planet Earth with blue oceans, green continents and white clouds; on the upper right a smaller pale grey-cream Moon with soft craters. Between them a few faint, gentle ribbons of soft golden light curve from the Moon toward the Earth, like an invisible pull made visible. Small twinkling stars scattered in the dark navy. Blue, cream and soft gold palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A cozy green hilltop at golden sunset: a big leafy apple tree full of shiny red apples on the left, one red apple falling straight down through the air toward the grass, a few apples already resting on the grass below. On the right a small orange tabby cat sits firmly on the grass looking up at the falling apple, four legs, one tail, two ears. A wooden swing hangs still from the tree. Warm apple red, grass green and honey gold palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless, no rectangular frame or border, no panels. One single even deep night-navy background (#172650) across the whole wide picture, the same color edge to edge; keep every important element inside the central 80% of the frame. In the center a big round little-planet Earth, blue sea and green land, like a tiny storybook world. Standing on its curved surface all the way around, each rooted firmly to the ground and pointing straight out away from the planet: on top a cottage with a red roof, on the left side a round green tree sticking out sideways, on the right side a red-and-white lighthouse sticking out sideways, and on the very bottom a pine tree and a little white cottage upside down, still firmly standing on the ground. Only houses, trees and a lighthouse on the planet. A few tiny stars far away. Blue, green and warm red palette. Absolutely no arrows, no pointers, no lines, no text, no letters, no numbers, no labels, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A cozy playroom corner in warm lamplight: a soft round red-and-yellow striped ball in mid-air above a thick round woolly rug, as if it was just tossed up, a round window behind showing a big crescent moon and stars, a small wooden toy rocket and a plush teddy bear sitting on the wooden floor beside the rug. Warm red, honey yellow and navy palette. No books, no text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "중력은 물체를 서로 끌어당기는 보이지 않는 힘이다",
+   "url": "https://spaceplace.nasa.gov/what-is-gravity",
+   "note": "NASA Space Place: gravity is 'an invisible force that pulls objects toward each other.'"
+  },
+  {
+   "claim": "무게(질량)가 있는 것은 모두 중력을 가진다",
+   "url": "https://spaceplace.nasa.gov/what-is-gravity",
+   "note": "'Anything that has mass also has gravity.' (질량을 아이 말로 '무게가 있는 것'으로 풀어 씀)"
+  },
+  {
+   "claim": "지구와 달도 서로 끌어당긴다",
+   "url": "https://www.esa.int/kids/en/learn/Our_Universe/Story_of_the_Universe/Gravity",
+   "note": "ESA Kids: 'The Moon also exerts its force of gravity', 지구 중력이 없으면 달이 'would just float away into space'. NASA: 달의 끌어당김이 바닷물을 당겨 밀물·썰물을 만든다"
+  },
+  {
+   "claim": "더 무거운(질량이 큰) 것일수록 중력이 세다",
+   "url": "https://spaceplace.nasa.gov/what-is-gravity",
+   "note": "'Objects with more mass have more gravity.' ESA Kids: 'The gravitational force is determined by the mass of an object.'"
+  },
+  {
+   "claim": "지구의 중력이 우리를 땅에 붙잡아 두고 물건을 떨어지게 한다",
+   "url": "https://spaceplace.nasa.gov/what-is-gravity",
+   "note": "'Earth's gravity is what keeps you on the ground and what makes things fall.'"
+  },
+  {
+   "claim": "지구는 모든 것을 가운데 쪽으로 당긴다",
+   "url": "https://windows2universe.org/kids_space/earth_grav.html",
+   "note": "Windows to the Universe: 'Every object pulls towards its center.', 그림의 화살표가 'all point to the center of the Earth.'"
+  },
+  {
+   "claim": "지구 어디에 있든 '아래'는 지구 가운데 쪽이고, 반대편에서도 마찬가지다",
+   "url": "https://windows2universe.org/kids_space/earth_grav.html",
+   "note": "'Each child, no matter where they are standing, can look \"down\" and it will be toward the center of the Earth.' 지구 반대편에 가면 중력 방향이 집과 반대가 된다고 설명"
+  },
+  {
+   "claim": "달은 지구보다 훨씬 가벼워서 중력이 약하다",
+   "url": "https://www.keele.ac.uk/about/news/2019/august/curious-kids/jump-moon.php",
+   "note": "킬대 Curious Kids: 'the moon actually has 80 times less mass than Earth', 'the gravity on the moon is ... six times as weak.' ESA(esa.int/articles/moving-on-the-moon): 'about one sixth of Earth's'"
+  },
+  {
+   "claim": "달에서는 6배쯤 높이 뛸 수 있다",
+   "url": "https://www.keele.ac.uk/about/news/2019/august/curious-kids/jump-moon.php",
+   "note": "'you'd be able to jump six times as high there as you can here on Earth.' (어림이라 '쯤'을 붙임)"
+  },
+  {
+   "claim": "던져 올린 공은 중력 때문에 땅으로 다시 떨어진다(집에서 해 보기)",
+   "url": "https://spaceplace.nasa.gov/what-is-gravity",
+   "note": "'Earth's gravity is ... what makes things fall.'"
+  }
+ ]
+}

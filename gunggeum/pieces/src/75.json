@@ -1,0 +1,120 @@
+{
+ "ep": 75,
+ "date": "2027-01-02",
+ "topic": "아가미",
+ "field": "과학",
+ "cat": "동물",
+ "home": {
+  "f": "물고기는 물속에서 어떻게 숨 쉴까?",
+  "q": "돌고래도 아가미로 숨 쉴까?",
+  "tag": "동물 · 아가미"
+ },
+ "cover": {
+  "h": "물속 물고기는<br>어떻게<br>숨 쉴까?",
+  "label": "헤엄치는 금붕어"
+ },
+ "scenes": [
+  {
+   "k": "물속 산소",
+   "h": "물에도 산소가<br>녹아 있다",
+   "b": "물에는 <em>산소</em>가 조금 녹아 있어. 물고기는 이 산소로 숨을 쉬어.",
+   "step": "물속 보기",
+   "cap": "햇살 비치는 맑은 물속"
+  },
+  {
+   "k": "물길",
+   "h": "입으로 들어간 물이<br>아가미로 나간다",
+   "b": "물고기는 입으로 물을 꿀꺽 들이켜. 그 물은 머리 옆 <em>아가미</em>를 지나 밖으로 나가.",
+   "step": "물 마시기",
+   "cap": "입으로 들어와 아가미로 나가는 물"
+  },
+  {
+   "k": "아가미 속",
+   "h": "아가미가 산소를<br>핏줄로 옮긴다",
+   "b": "아가미엔 가는 실이 빽빽하고 실마다 <em>핏줄</em>이 가득해. 물속 산소가 핏줄로 쏙 들어가.",
+   "step": "아가미 보기",
+   "cap": "빨간 실이 겹겹인 아가미"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "물속에는 산소가<br>조금 녹아 있다.",
+   "입으로 들어간 물이<br>아가미로 나간다.",
+   "아가미가 물속 산소를<br>핏줄로 옮긴다."
+  ],
+  "words": [
+   [
+    "아가미",
+    "물고기가 숨 쉬는 곳"
+   ],
+   [
+    "아가미 뚜껑",
+    "아가미를 덮어 지키는<br>단단한 판"
+   ],
+   [
+    "핏줄",
+    "피가 지나가는 가는 길"
+   ]
+  ]
+ },
+ "end": {
+  "q": "돌고래도 아가미로 숨 쉴까?",
+  "a": "돌고래는 아가미 대신 허파로 숨 쉬어. 그래서 자주 물 위로 올라와.",
+  "h": "어항 물고기의<br>입과 아가미를<br>번갈아 봐.",
+  "btn": "답 보기"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single bright orange-and-cream goldfish-like river fish centered, large, filling most of the picture, seen from the side facing left, swimming, with a clearly visible curved gill cover behind its round eye, mouth slightly open, flowing fins and tail, shiny scales, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, no bubbles, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A clear calm underwater pond scene: soft golden sunbeams slanting down through the water surface, swaying green water plants rising from sandy pebbles at the bottom, and tiny glittering specks of light floating everywhere in the water like fine sparkling dust. One small orange-and-cream fish swims among the plants in the middle. Aqua teal, sunny gold and leaf green palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. No rectangular frame, no border, no box, no panel: the picture floats on a deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. The same orange-and-cream goldfish as the reference, whole body visible, side view facing left, large in the center, with a soft glow of teal water around it that melts into the navy. Its mouth is open taking in water, shown by a gentle ribbon of clear water swirling into the mouth, and behind its eye the curved gill cover is lifted slightly at its back edge with a soft ribbon of clear water flowing out from under it toward the tail. A few tiny bubbles. Teal, warm orange and cream palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no logos. (표지 그림을 referenceImages로 줌)",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. No rectangular frame, no border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. The same orange-and-cream goldfish as the reference, whole body including tail fully visible, side view facing left, large in the center. Its gill cover behind the eye is painted clear like glass so we can see inside: four neat curved rows of soft coral-red feathery gill filaments, like tiny combs of fine red threads, with clear water gently streaming between them. Clean, gentle and pretty, not scary. Teal water glow, coral red and orange-cream palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no logos. (표지 그림을 referenceImages로 줌)",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. No rectangular frame, no border, no box, no picture-in-picture: the scene itself fades softly into a deep night-navy background (#172650) toward all four edges, plain flat navy at the edges; keep every important element inside the central 80% of the frame. A calm sea at twilight under a big crescent moon and stars: a friendly grey bottlenose dolphin rising at the water surface in the center, its rounded back and the small blowhole on top of its head just above the water, puffing a small soft misty spray from the blowhole. Gentle silvery-turquoise waves with moonlight sparkles. Turquoise, silver and soft gold palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no logos."
+ },
+ "src": [
+  {
+   "claim": "물속에는 산소가 아주 조금 녹아 있고 물고기는 이 녹은 산소로 숨 쉰다",
+   "url": "https://www.usgs.gov/water-science-school/science/dissolved-oxygen-and-water",
+   "note": "USGS: 'A small amount of oxygen, up to about ten molecules of oxygen per million of water, is actually dissolved in water.' 'This dissolved oxygen is breathed by fish and zooplankton'. 물 분자(H2O) 속 산소는 생물이 쓰는 산소가 아니라고 함"
+  },
+  {
+   "claim": "물고기는 입으로 물을 들이켜 아가미 쪽으로 보낸다",
+   "url": "https://www.nps.gov/articles/blue-in-the-face-breathing-underwater.htm",
+   "note": "미국국립공원청: 'Water flows in through a fish's mouth and out over its gills.' 'bony fish can actively swallow water and push it through their gills.' Ask Dr. Universe: 'takes in a gulp of oxygen-rich water and pushes the water down to the gills.'"
+  },
+  {
+   "claim": "아가미는 머리 옆 아가미 뚜껑 밑에 있고, 물은 아가미를 지나 밖으로 나간다",
+   "url": "https://www.nps.gov/articles/blue-in-the-face-breathing-underwater.htm",
+   "note": "'The operculum rests directly above the gills and covers them.' Ask Dr. Universe(askdruniverse.wsu.edu/2018/01/07/how-do-fish-breathe/): 이산화탄소가 'flows out along with water that's depleted of oxygen', 나가는 곳을 'gill slits'라 부름. '머리 옆'은 아가미 뚜껑 위치를 아이 말로 쓴 것"
+  },
+  {
+   "claim": "아가미 뚜껑은 아가미를 덮어 지키는 단단한(뼈) 판이다",
+   "url": "https://oceanconservancy.org/blog/2020/01/17/gills/",
+   "note": "오션컨서번시: 'All bony fish also have a bony plate called an operculum, which opens and closes to protect the gills.'"
+  },
+  {
+   "claim": "아가미에는 가는 실(아가미 필라멘트)이 빽빽하고 그 속에 가는 핏줄이 가득하다",
+   "url": "https://askdruniverse.wsu.edu/2018/01/07/how-do-fish-breathe/",
+   "note": "Ask Dr. Universe(워싱턴주립대): 각 filament가 'full of tiny blood vessels called capillaries', 사진 설명에서 아가미를 'small, red threads'라 함. AMNH: 아가미에는 filament가 많고 각각 잔주름(lamellae)이 수천 개"
+  },
+  {
+   "claim": "물이 아가미를 지나갈 때 물속 산소가 핏줄 속 피로 들어간다",
+   "url": "https://askdruniverse.wsu.edu/2018/01/07/how-do-fish-breathe/",
+   "note": "'As it flows over the gill filaments, oxygen in the water moves into the blood-filled capillaries.' 오션컨서번시: 'blood in the capillaries picks up oxygen that's dissolved in the water.'"
+  },
+  {
+   "claim": "돌고래는 아가미가 아니라 허파로 공기를 마신다",
+   "url": "https://oceanservice.noaa.gov/facts/dolphin.html",
+   "note": "NOAA: 'Unlike fish, who breathe through gills, dolphins breathe air using lungs.'"
+  },
+  {
+   "claim": "돌고래는 숨 쉬러 자주 물 위로 올라온다(머리 위 숨구멍)",
+   "url": "https://oceanservice.noaa.gov/facts/dolphin.html",
+   "note": "'Dolphins must make frequent trips to the surface of the water to catch a breath.' 머리 위 숨구멍(blowhole)이 코 구실을 해 올라오기 쉽다고 설명"
+  },
+  {
+   "claim": "뼈 있는 물고기는 물을 들이켜 아가미로 내보낸다(어항 물고기 입과 아가미 뚜껑 관찰하기)",
+   "url": "https://oceanconservancy.org/blog/2020/01/17/gills/",
+   "note": "'As the fish opens its mouth, water runs over the gills.' 아가미 뚜껑이 'opens and closes'"
+  }
+ ]
+}
