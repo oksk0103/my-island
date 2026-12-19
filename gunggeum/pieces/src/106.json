@@ -1,0 +1,21 @@
+{"ep": 106, "date": "2027-01-04", "topic": "설렘", "field": "국어", "cat": "맞춤법",
+ "home": {"f": "설렘일까, 설레임일까?", "q": "‘만들다’에 ‘ㅁ’을 붙이면 어떻게 쓸까?", "tag": "맞춤법 · 설렘"},
+ "cover": {"h": "설렘일까,<br>설레임일까?", "label": "설레는 토끼"},
+ "scenes": [
+  {"k": "설레다", "h": "‘설레다’는<br>두근대는 마음이다", "b": "<em>설레다</em>는 마음이 들떠서 두근거린다는 뜻이야. 첫눈 오는 밤 같은 마음이지.", "step": "말해 보기", "cap": "첫눈에 잠 못 드는 토끼"},
+  {"k": "ㅁ 붙이기", "h": "받침이 없으면<br>‘ㅁ’만 붙인다", "b": "‘설레다’에서 ‘다’를 떼면 ‘설레’가 남아. 받침 없이 끝나니까 바로 <em>ㅁ</em>을 붙여 ‘설렘’이 돼.", "step": "붙여 보기", "cap": "썰매 탈 채비를 하는 토끼"},
+  {"k": "설렘", "h": "‘설렘’이<br>바른 말이다", "b": "‘설레임’은 잘못된 말 ‘설레이다’에서 나온 꼴이야. 그러니 두근두근할 땐 <em>설렘</em>이라고 써.", "step": "바로 쓰기", "cap": "두근두근 첫 썰매"}],
+ "sum": {"lines": ["‘설레다’는 들떠서<br>두근거린다는 뜻이다.", "받침 없이 끝나면<br>‘ㅁ’만 붙여 ‘설렘’이다.", "‘설레임’은 틀린 말이고<br>‘설렘’이 바른 말이다."],
+  "words": [["설레다", "마음이 들떠서<br>두근거리다"], ["설렘", "설레는 마음"], ["만듦", "‘만들다’에 ‘ㅁ’을<br>붙인 말"]]},
+ "end": {"q": "‘만들다’에 ‘ㅁ’을 붙이면 어떻게 쓸까?", "a": "‘만듦’이라고 써. ㄹ 받침으로 끝나는 말도 ‘ㅁ’을 바로 붙이거든.", "h": "요즘 설레는<br>일 하나를<br>말해 봐.", "btn": "답 보기"},
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single small fluffy snow-white rabbit with long upright ears with pink insides and a red knitted scarf, centered, large, standing on its hind legs with front paws held close to its chest, eyes sparkling, ears perked up, looking excited and fluttery with joyful anticipation, round fluffy tail, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no hearts, no people, no hands, no logos.",
+  "s0": "[고정 앞머리, 'soft cloudy edges' 뺌, 'no split panels' 더함] Inside a cozy little burrow bedroom at night: a small fluffy snow-white rabbit with long upright ears with pink insides and a red knitted scarf, drawn large, sits wide awake on a small round bed under a patchwork quilt, ears standing straight up, eyes wide and sparkling with excitement, gazing out of a round window at the first big snowflakes falling under a crescent moon; a small red wooden sled leans against the wall by the bed. Warm amber lamp glow inside, cool blue outside. [고정 끝]",
+  "s1": "[고정 앞머리] Early morning by a wooden door: the same rabbit, drawn large, seen from the side, is happily stuffing a pair of green knitted mittens into a small brown canvas backpack on the floor, a woolly hat already beside it, a small red wooden sled waiting by the door, a soft pink dawn light coming through a small window with snow outside. Soft green, cream and rosy palette. [고정 끝]",
+  "s2": "[고정 앞머리] A bright sunny snowy hillside: the same rabbit with its red scarf fluttering behind, drawn large, rides a small red wooden sled zooming down the gentle slope from left to right, ears blown back, joyful, a spray of sparkling powder snow behind the sled, snowy pine trees and a pale blue sky with soft clouds. [고정 끝]",
+  "end": "[고정 앞머리] Late afternoon golden light in a snowy meadow: the same rabbit, drawn large, stands proudly beside a freshly made small snowman made of two snowballs with a carrot nose, pebble eyes and twig arms and a green knitted mitten on one twig, the small red wooden sled resting nearby, long soft lilac shadows, a few birch trees. Warm gold, lilac and white palette. [고정 끝]"},
+ "src": [
+  {"claim": "‘설레다’는 마음이 가라앉지 않고 들떠서 두근거린다는 뜻이다", "url": "https://www.korean.go.kr/nkview/nknews/200111/40_9.html", "note": "국립국어원 새국어소식 ‘궁금증을 풀어 드립니다’: ‘설레다’는 “마음이 가라앉지 아니하고 들떠서 두근거리다.”라는 의미"},
+  {"claim": "‘설레다’에서 ‘다’를 떼면 ‘설레’가 남고, 받침 없이(모음으로) 끝나니 바로 ‘ㅁ’을 붙여 ‘설렘’이 된다", "url": "https://www.korean.go.kr/nkview/nknews/200502/79_3.html", "note": "국립국어원 ‘한글 맞춤법의 이해 — 있음/있슴’(정호성): “어간 말음이 모음이면 (1)과 같이 어간에 바로 ‘-ㅁ’이 결합된다.” (1)의 예에 ‘감, 삼, 냄, 캠, 섬, 설렘, 벰, 봄, 옴, 됨’. ‘어간 말음이 모음’을 ‘받침 없이 끝나니까’로 풀어 씀"},
+  {"claim": "‘설레임’은 잘못된 말 ‘설레이다’에서 나온 꼴이고 ‘설렘’으로 써야 한다", "url": "https://www.korean.go.kr/nkview/nknews/200111/40_9.html", "note": "같은 글: “‘설레이다’는 ‘설레다’의 잘못된 말”, “‘설레이는/설레인’, ‘설레인다’, ‘설레임’, ‘설레였다’ 따위는 각각 ‘설렌’, ‘설렌다’, ‘설렘’, ‘설레었다/설렜다’로 써야 합니다.” ‘설레임’을 ‘설레이다’의 꼴로 묶어 든 글의 설명을 따름"},
+  {"claim": "‘만들다’에 ‘ㅁ’을 붙이면 ‘만듦’, ㄹ 받침으로 끝나는 말도 ‘ㅁ’을 바로 붙인다", "url": "https://www.korean.go.kr/nkview/nknews/200502/79_3.html", "note": "같은 글: 어간 말음이 모음이거나 ㄹ이면 바로 ‘-ㅁ’ — 예 삶(살다), 만듦(만들다), 이끎(이끌다)"}]}
