@@ -1,0 +1,110 @@
+{
+ "ep": 98,
+ "date": "2026-12-27",
+ "topic": "별주부전",
+ "field": "국어",
+ "cat": "옛이야기",
+ "home": {
+  "f": "토끼는 어떻게 용궁에서 빠져나왔을까?",
+  "q": "이 이야기를 노래로도 부를까?",
+  "tag": "옛이야기 · 별주부전"
+ },
+ "cover": {
+  "h": "토끼는<br>어떻게<br>빠져나왔을까?",
+  "label": "용궁에 간 토끼"
+ },
+ "scenes": [
+  {
+   "k": "자라의 꾐",
+   "h": "자라가 토끼를<br>용궁으로 꾄다",
+   "b": "용왕님 약에 쓸 토끼 간을 구하러 자라가 뭍에 왔어. 용궁에 가면 높은 <em>벼슬</em>을 준다며 토끼를 꾀었지.",
+   "step": "따라가 보기",
+   "cap": "토끼를 등에 태운 자라"
+  },
+  {
+   "k": "토끼의 꾀",
+   "h": "토끼는 간을<br>두고 왔다고 한다",
+   "b": "용궁에서 속은 줄 안 토끼는 얼른 <em>꾀</em>를 냈어. 간을 뭍에 두고 왔다고 둘러댔지.",
+   "step": "꾀 내기",
+   "cap": "용궁에서 꾀를 내는 토끼"
+  },
+  {
+   "k": "뭍으로",
+   "h": "뭍에 닿자<br>숲으로 달아난다",
+   "b": "용왕은 간을 가져오라며 자라와 토끼를 함께 보냈어. 뭍에 닿자 토끼는 숲속으로 <em>깡충</em> 달아났지.",
+   "step": "달아나기",
+   "cap": "숲으로 달아나는 토끼"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "자라는 벼슬 얘기로<br>토끼를 용궁에 꾀었다.",
+   "토끼는 간을 뭍에<br>두고 왔다고 둘러댔다.",
+   "뭍에 닿자 토끼는<br>숲으로 달아났다."
+  ],
+  "words": [
+   [
+    "뭍",
+    "물이 아닌 땅"
+   ],
+   [
+    "꾀",
+    "일을 잘 풀어 내는<br>재치 있는 생각"
+   ],
+   [
+    "둘러대다",
+    "그럴듯한 말로<br>꾸며 대다"
+   ]
+  ]
+ },
+ "end": {
+  "q": "이 이야기를 노래로도 부를까?",
+  "a": "응, 판소리 <수궁가>로 불러. 판소리 다섯 마당 가운데 하나야.",
+  "h": "토끼가 되어<br>둘러댈 말을<br>지어 봐.",
+  "btn": "답 보기"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single clever wild rabbit centered, large, sitting upright with long tall ears, soft grey-brown fur with a cream-white belly, bright dark eyes, a sly confident little smile, one front paw raised to its chin as if thinking up a trick, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "[고정 앞머리 — 'soft cloudy edges' 대신 'Borderless scene with no clouds, no mist, no smoke, no rectangular frame or border: the picture simply fades smoothly into plain flat deep night-navy (#172650) toward all four edges'] A moonlit sea: a large olive-green soft-shell turtle with a flat smooth round shell, long pointed snout and four flippers swims to the right across gentle silver waves, and on its back sits a grey-brown rabbit with long ears and a cream-white belly, holding on happily and looking ahead with curious excitement. Behind them on the left, a rocky green shore with pine trees; ahead on the right, a faint glow under the water hinting at a palace. Big round moon reflected on the water. Cool silver-teal palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "[고정 앞머리 — 'soft cloudy edges' 대신 'Borderless scene with no clouds, no mist, no smoke, no rectangular frame or border: the picture simply fades smoothly into plain flat deep night-navy (#172650) toward all four edges'] Deep under the sea, in front of a grand traditional Korean palace with curved tiled roofs and red pillars, made glowing by coral and pearls: a grey-brown rabbit with long ears and a cream-white belly stands on a round pearl-white stone in the middle, one paw raised to its chin, eyes bright with a clever idea, ears perked up. Around it a crowd of sea creatures listens in surprise: an olive-green soft-shell turtle with a flat round shell, a big red octopus, a flounder, small yellow fish, a jellyfish. Tiny bubbles rising. Glowing aqua, coral-pink and gold palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "[고정 앞머리 — 'soft cloudy edges' 대신 'Borderless scene with no clouds, no mist, no smoke, no rectangular frame or border: the picture simply fades smoothly into plain flat deep night-navy (#172650) toward all four edges'] Morning on a sandy seashore at the edge of a green pine forest: a grey-brown rabbit with long ears and a cream-white belly leaps joyfully mid-air toward the forest on the right, ears streaming back. On the left, at the water's edge, an olive-green soft-shell turtle with a flat smooth round shell and long pointed snout has just come out of the waves and looks after it in surprise. Warm sunrise light, golden sand, fresh green trees. Warm gold and fresh green palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "[고정 앞머리 — 'soft cloudy edges' 대신 'Borderless scene with no clouds, no mist, no smoke, no rectangular frame or border: the picture simply fades smoothly into plain flat deep night-navy (#172650) toward all four edges'] A still life on a straw mat in a quiet traditional Korean courtyard at dusk: a round Korean barrel drum (buk) with a red-brown wooden body and leather heads lying on its side with a wooden drumstick, and beside it a half-open white folding fan. Behind, a paper lantern glows warm on a wooden floor edge and a small grey-brown rabbit with long ears peeks out from behind the drum, listening. Warm amber and deep plum palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "용왕 약에 쓸 토끼 간을 구하러 자라가 뭍에 나와 토끼를 꾀어 용궁으로 데려간다",
+   "url": "https://encykorea.aks.ac.kr/Article/E0031241",
+   "note": "한국민족문화대백과 '수궁가': '용왕이 병이 들자 약에 쓸 토끼의 간을 구하기 위하여 자라는 세상에 나와 토끼를 꾀어 용궁으로 데리고 간다.' 병은 원고에서 빼고 '약에 쓸'만 씀"
+  },
+  {
+   "claim": "자라는 용궁에 가면 높은 벼슬을 준다며 토끼를 꾀었다",
+   "url": "https://encykorea.aks.ac.kr/Article/E0059167",
+   "note": "한국민족문화대백과 '토끼전' 줄거리: 별주부 자라가 육지에서 토끼를 만나 수궁에 가면 높은 벼슬과 좋은 대우를 받는다고 꾀어 용궁에 이름(도구 요약으로 확인)"
+  },
+  {
+   "claim": "토끼는 자라 등에 타고 용궁에 갔다(그림·cap)",
+   "url": "https://folklore.usc.edu/rabbit-and-turtle/",
+   "note": "USC 민속 자료(보조): 'the rabbit rides on the back of the turtle and goes to the palace.' 한국민족문화대백과는 '자라를 따라 용궁에 이른다'고만 씀"
+  },
+  {
+   "claim": "속은 줄 안 토끼는 꾀를 내어 간을 뭍에 두고 왔다고 둘러댔다",
+   "url": "https://encykorea.aks.ac.kr/Article/E0059167",
+   "note": "'토끼전': 속았다는 것을 안 토끼가 '꾀를 내어 간을 육지에 두고 왔다고 한다'"
+  },
+  {
+   "claim": "용왕은 간을 가져오라며 자라와 토끼를 함께 보냈다",
+   "url": "https://encykorea.aks.ac.kr/Article/E0059167",
+   "note": "'토끼전': 용왕은 토끼를 환대하며 간을 가져오라고 자라를 함께 보냄(도구 요약으로 확인)"
+  },
+  {
+   "claim": "뭍에 닿자 토끼는 숲속으로 달아났다",
+   "url": "https://encykorea.aks.ac.kr/Article/E0059167",
+   "note": "'토끼전': 육지에 이르러 자라에게 욕을 하고 '숲 속으로 도망가 버린다'. 욕하는 대목은 다툼이라 뺌. '깡충'은 꾸밈말"
+  },
+  {
+   "claim": "이 이야기는 판소리 수궁가로도 부르고, 수궁가는 판소리 다섯 마당 가운데 하나다",
+   "url": "https://encykorea.aks.ac.kr/Article/E0031241",
+   "note": "'수궁가': '판소리 다섯마당 가운데 하나.' 다른 이름 '별주부타령'. '토끼전' 항목: 판소리 명칭으로는 수궁가, 토별가"
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "ep": 97,
+ "date": "2026-12-26",
+ "topic": "요일 이름",
+ "field": "국어",
+ "cat": "말의 유래",
+ "home": {
+  "f": "요일 이름은 어디서 왔을까?",
+  "q": "천왕성 요일은 왜 없을까?",
+  "tag": "말의 유래 · 요일"
+ },
+ "cover": {
+  "h": "요일 이름은<br>어디서<br>왔을까?",
+  "label": "해와 달"
+ },
+ "scenes": [
+  {
+   "k": "해와 달",
+   "h": "일요일은 해,<br>월요일은 달이다",
+   "b": "일요일의 <em>일</em>은 해, 월요일의 <em>월</em>은 달을 뜻하는 한자야. 영어 선데이도 해의 날이라는 뜻이래.",
+   "step": "해·달 보기",
+   "cap": "바다에 뜨는 해와 새벽 초승달"
+  },
+  {
+   "k": "다섯 별",
+   "h": "화수목금토는<br>다섯 행성이다",
+   "b": "화성, 수성, 목성, 금성, 토성은 맨눈에 보이는 <em>행성</em>이야. 옛사람들도 이 다섯을 알았어.",
+   "step": "행성 보기",
+   "cap": "화성·수성·목성·금성·토성"
+  },
+  {
+   "k": "칠요",
+   "h": "일곱 빛이<br>일곱 날이 된다",
+   "b": "해와 달, 다섯 행성을 합쳐 <em>칠요</em>라고 불렀어. 일곱 날에 하나씩 붙여 요일 이름이 됐대.",
+   "step": "이름 붙이기",
+   "cap": "해·달·다섯 행성의 일곱 등불"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "일요일은 해의 날,<br>월요일은 달의 날이다.",
+   "화수목금토는 맨눈에<br>보이는 다섯 행성이다.",
+   "해·달·다섯 행성의<br>이름이 요일이 됐다."
+  ],
+  "words": [
+   [
+    "요일",
+    "일주일의 날마다 붙인 이름"
+   ],
+   [
+    "행성",
+    "해 둘레를 도는 둥근 천체"
+   ],
+   [
+    "칠요",
+    "해와 달, 다섯 행성을<br>함께 부르는 말"
+   ]
+  ]
+ },
+ "end": {
+  "q": "천왕성 요일은 왜 없을까?",
+  "a": "천왕성은 맨눈으로 보기 어려워 1781년에야 행성인 줄 알았어. 요일 이름이 생긴 한참 뒤였지.",
+  "h": "달력을 보며<br>요일마다 해·달·<br>행성을 짚어 봐.",
+  "btn": "답 보기"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single warm golden sun with soft painted rays and a pale silver crescent moon nestled against its right side, overlapping like one emblem, centered, large, no faces, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "[고정 앞머리] A calm dawn seashore: on the left a big warm golden sun rising out of the sea with an orange-pink glow on the water, on the right high in the still-dark blue sky a large pale silver crescent moon; between them, in the foreground, a brown rooster with a red comb standing on a thatched cottage roof, a pine tree beside it. Sun and moon are both large and clear, the sky shifts from warm peach on the sun side to deep blue on the moon side. [고정 끝]",
+  "s1": "(2번째 시도 — 첫 그림은 가장자리에 회색 구름 띠가 생겨 'soft cloudy edges'를 빼고 다시 그림. 받은 그림에 네모 테두리가 생겨 안쪽만 남기고 가장자리를 남색으로 부드럽게 흐림) A clear starry night sky above dark teal rolling hills with a pine tree and a small owl on a branch. Exactly five planets float large in a gentle arc across the sky from left to right: a rusty red Mars, a small grey cratered Mercury, a very big Jupiter with cream and brown stripes, a bright pearly yellow-white Venus, and a golden Saturn with wide rings. Only these five planets, each clearly separate, no sun, no moon, tiny background stars. Cool indigo and teal palette with warm planet colors. [고정 끝]",
+  "s2": "(2번째 시도 — 구름 얼룩 때문에 'soft cloudy edges' 대신 'no clouds, no mist… fades smoothly into plain flat deep night-navy'로 바꿈) Exactly seven round glowing paper lanterns hanging in one row from a rope strung between two old pine trees over a small arched wooden bridge. From left to right the lanterns show: a golden sun, a silver crescent moon, a rusty red planet Mars, a small grey planet Mercury, a striped cream-brown planet Jupiter, a pearly yellow-white planet Venus, a golden ringed planet Saturn — each lantern painted with just that one celestial body and glowing in its color. A small grey tabby cat sits on the bridge looking up. Warm festive glow, amber and plum palette. [고정 끝]",
+  "end": "[고정 앞머리] A brass antique telescope on a wooden tripod standing on a grassy hilltop at night, pointing up to the right toward a large pale cyan-blue planet Uranus with one faint thin ring tilted almost vertically, glowing softly among small stars. A small hedgehog sits beside the tripod. Quiet teal and cyan palette with warm brass highlights. [고정 끝]"
+ },
+ "src": [
+  {
+   "claim": "일요일의 일(日)은 해, 월요일의 월(月)은 달을 뜻하는 한자다",
+   "url": "https://en.wikipedia.org/wiki/Names_of_the_days_of_the_week",
+   "note": "(보조·위키백과) 한국어 요일 표: 일요일(日曜日)~토요일(土曜日). 동아시아 요일 이름은 해·달·맨눈에 보이는 다섯 행성 'Seven Luminaries' 차례를 따른다고 설명. 日=해, 月=달 뜻풀이는 사전을 직접 열지 못함(국립국어원 사전 주소가 열리지 않음)"
+  },
+  {
+   "claim": "영어 선데이(Sunday)도 해의 날이라는 뜻이다",
+   "url": "https://merriam-webster.com/wordplay/etymologies-for-every-day-of-the-week",
+   "note": "Merriam-Webster: 'Sunday, the first day of the week, was named after the sun.' 'Monday, was named for the moon.'"
+  },
+  {
+   "claim": "화성·수성·목성·금성·토성은 맨눈으로 보이는 행성이고, 옛사람들도 일찍부터 이 다섯을 알았다",
+   "url": "https://dh.aks.ac.kr/sillokwiki/index.php/%EC%98%A4%EC%84%B1(%E4%BA%94%E6%98%9F)",
+   "note": "한국학중앙연구원 실록위키 '오성': '육안으로 관측되는 행성은 고대 동양이나 서양이 모두 일찍부터 5개로 관측하였다.' 수성·금성·화성·목성·토성"
+  },
+  {
+   "claim": "옛사람들은 다섯 행성만 알았다(보조)",
+   "url": "https://www.airandspace.si.edu/stories/editorial/how-did-we-discover-planets",
+   "note": "Smithsonian: 'Ancient peoples from across the Earth only knew about five of the planets: Mercury, Venus, Mars, Jupiter, and Saturn.' 행성은 'move within their own orbit'"
+  },
+  {
+   "claim": "해와 달, 다섯 행성을 합쳐 칠요라고 불렀다",
+   "url": "https://dh.aks.ac.kr/sillokwiki/index.php/%EC%98%A4%EC%84%B1(%E4%BA%94%E6%98%9F)",
+   "note": "같은 글: '해와 달이 그것인데, 이들까지 합쳐서는 칠요(七曜)라 일컫는다.' 한국민족문화대백과 '칠정력'(https://encykorea.aks.ac.kr/Article/E0080898)에도 '칠정(七政), 즉 태양과 달, 오행성(수성, 금성, 화성, 목성, 토성)'"
+  },
+  {
+   "claim": "일주일의 일곱 날에 이 이름을 하나씩 붙여 요일 이름이 됐다",
+   "url": "https://www.timeanddate.com/calendar/days/7-days-week.html",
+   "note": "timeanddate: 바빌로니아 사람들이 주의 날마다 옛 행성 하나씩을 짝지음 — 'These are the Sun, the Moon, Mars, Mercury, Jupiter, Venus, and Saturn.' webexhibits(https://www.webexhibits.org/calendars/week.html)는 7일 주의 기원은 확실히 알 수 없고 일곱 '행성' 설이 'One viable theory'라고 함 → '~됐대'로 씀. 우리말 요일 이름이 칠요에서 왔다고 바로 밝힌 국내 공식 자료는 열지 못함"
+  },
+  {
+   "claim": "천왕성은 맨눈으로 보기 어렵고 1781년에야 행성인 줄 알았다",
+   "url": "https://spaceplace.nasa.gov/uranus",
+   "note": "NASA Space Place: 1781년 이전에도 여러 번 보였지만 별로 여겨졌고, 윌리엄 허셜이 1781년 3월 13일에 찾음. 밝지 않아 눈이 아주 좋고 자리를 알아야 겨우 보임. Smithsonian: 'discovered by … Sir William Herschel on March 13, 1781'. 실록위키: '망원경이 발명된 뒤로는 천왕성, 해왕성 등이 추가'"
+  },
+  {
+   "claim": "요일 이름이 생긴 것은 그보다 한참 앞이다",
+   "url": "https://www.timeanddate.com/calendar/days/7-days-week.html",
+   "note": "기원전 500년쯤 바빌로니아에서 날마다 행성을 짝지었고, 기원전 1세기쯤 로마에서 날 이름으로 씀"
+  }
+ ]
+}
