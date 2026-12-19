@@ -1,0 +1,25 @@
+{"ep": 102, "date": "2026-12-31", "topic": "제야의 종", "field": "국어", "cat": "우리 문화",
+ "home": {"f": "새해 종은 왜 서른세 번 칠까?", "q": "제야의 종은 언제부터 쳤을까?", "tag": "우리 문화 · 제야의 종"},
+ "cover": {"h": "새해 종은<br>왜 서른세 번<br>칠까?", "label": "보신각 종"},
+ "scenes": [
+  {"k": "종각", "h": "옛 서울은 종으로<br>때를 알렸다", "b": "옛날 서울 한가운데 <em>종각</em>에선 날마다 종을 두 번 쳤어. 성문을 닫고 여는 때를 알리는 신호였지.", "step": "종 치기", "cap": "해 질 녘 서울의 종각"},
+  {"k": "저녁 종", "h": "밤에는 종을<br>스물여덟 번 친다", "b": "밤 10시쯤 종이 <em>스물여덟</em> 번 울리면 성문이 닫혔어. 이 저녁 종을 인정이라고 불러.", "step": "문 닫기", "cap": "문이 꼭 닫힌 밤의 성문"},
+  {"k": "새벽 종", "h": "새벽에는 종을<br>서른세 번 친다", "b": "새벽 4시쯤 종이 <em>서른세</em> 번 울리면 여덟 성문이 열렸어. 새해 종도 새날을 여는 이 종처럼 33번 울린대.", "step": "문 열기", "cap": "새벽에 활짝 열린 성문"}],
+ "sum": {"lines": ["옛 서울에선 종소리로<br>성문 여닫을 때를 알렸다.", "밤에는 종을 28번 쳐서<br>성문을 닫았다.", "새벽 종은 33번이고,<br>새해 종도 33번 친다."],
+  "words": [["종각", "큰 종을 매달아 둔 집"], ["인정", "밤에 성문을 닫는<br>스물여덟 번의 종"], ["파루", "새벽에 성문을 여는<br>서른세 번의 종"]]},
+ "end": {"q": "제야의 종은 언제부터 쳤을까?", "a": "보신각 제야의 종 행사는 1953년부터 이어졌어. 자정이 되면 종이 33번 울려 새해를 알려.", "h": "새해 종소리를<br>식구들과<br>함께 세어 봐.", "btn": "답 보기"},
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single large traditional Korean bronze bell centered, large, filling most of the picture: a tall rounded bell shape with a small curled dragon loop on top, smooth warm greenish-bronze surface with glowing gold highlights, decorated only with simple raised horizontal bands, little round studs and soft cloud and flower swirl patterns (no figures, no faces, no people), tied with a short red cord knot, a few soft golden ripples of sound and tiny sparkles around the bell, with empty navy space all around. Perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no figures, no hands, no faces, no logos. (3번째 — 첫 그림은 종에 사람 모양 무늬, 둘째는 끈이 그림 밖으로 잘려 다시 그림)",
+  "s0": "[고정 앞머리 — 'soft cloudy edges' 대신 'Borderless vignette that dissolves smoothly into the background'] Old Joseon-era Seoul at dusk seen from slightly above: in the middle a large traditional Korean wooden bell pavilion with a curved grey tiled roof, red pillars and colorful dancheong eaves, a big bronze bell inside glowing with lantern light; rows of small tiled-roof hanok houses with warm windows, chimney smoke, mountains behind under a lavender and peach sunset sky. [고정 끝]",
+  "s1": "[고정 앞머리] A grand traditional Korean city gate at night, like Sungnyemun: massive stone base with an arched tunnel, two-story wooden gate tower with a curved double tiled roof. The two big wooden gate doors are firmly closed. Stone city wall on both sides, thin crescent moon and stars, two small lanterns, a sleepy owl on the roof edge. Cool indigo and silver-blue palette. [고정 끝]",
+  "s2": "[고정 앞머리 + no white or pale glow around the edges] The same grand traditional Korean city gate at early dawn, the two big wooden gate doors swung wide open, golden morning light pouring through the arch onto the road, rose and gold sunrise sky, a few magpies flying out, morning mist on the stone wall. [고정 끝]",
+  "end": "[고정 앞머리] A snowy New Year's midnight: a traditional Korean bell pavilion with a snow-covered curved tiled roof, red pillars and a big bronze bell inside glowing warm gold, soft golden rings of light spreading from the bell, falling snow, modern city buildings with lit windows far behind, a few golden fireworks in the starry sky. [고정 끝]"},
+ "src": [
+  {"claim": "옛날 서울 종각에선 날마다 종을 두 번 쳐서 통행금지 시작과 해제(성문 닫고 여는 때)를 알렸다", "url": "https://mediahub.seoul.go.kr/archives/2006624", "note": "'보신각 타종은 조선시대부터 이어져 온 전통이다.' '1396년 조선 태조 때 백성들에게 통금 시작과 해제를 알리기 위해 하루 두 번씩 쳤다는 것에서 유래됐다.'"},
+  {"claim": "도성 문은 종소리에 맞추어 여닫았다", "url": "https://encykorea.aks.ac.kr/Article/E0047016", "note": "한국민족문화대백과 '인정': 태조가 1395년 도성을 쌓고 '8개의 문을 종루의 종소리에 맞추어 개폐하도록 하였다.' (문을 쌓은 해 1395, 타종 유래 1396으로 자료마다 달라 원고엔 해를 쓰지 않음)"},
+  {"claim": "밤 10시쯤 종을 28번 치면 성문이 닫혔고, 이를 인정이라 한다", "url": "https://encykorea.aks.ac.kr/Article/E0059560", "note": "'파루': '밤 10시경에 종을 28번 쳐서 인정(人定)을 알리면 도성의 문이 닫히고 통행금지가 시작되며'. '인정' 항목도 '매일 밤 10시경에 28번의 종을 쳐서 성문을 닫고'"},
+  {"claim": "새벽 4시쯤 종을 33번 치면 여덟 성문이 열렸고, 이를 파루라 한다", "url": "https://encykorea.aks.ac.kr/Article/E0059560", "note": "'새벽 4시경인 오경삼점(五更三点)에 종을 33번 쳐서 파루를 알리면 도성의 8문이 열리고'"},
+  {"claim": "새해 종도 새날(하루 시작)을 여는 이 종처럼 33번 울린다고 한다", "url": "https://mediahub.seoul.go.kr/archives/2006624", "note": "'자정에 종을 33번 치는 것은 33천(天)에 하루 시작을 고하면서 나라의 태평과 백성의 안녕을 기원한다는 의미를 담고 있다.' 33천은 불교에서 온 말(한국민족문화대백과 '인정': 제석천이 이끄는 33천)이라 계획대로 종교 설명은 넣지 않고 '새날을 여는 종처럼 ~울린대'로만 씀"},
+  {"claim": "보신각 제야의 종 행사는 1953년부터 이어졌다", "url": "https://news.seoul.go.kr/culture/archives/514907", "note": "서울시 문화 누리집: '1953년부터 시작한 ‘제야의 종’ 타종행사', '보신각 종을 33번 울린다.'"},
+  {"claim": "자정이 되면 종이 33번 울려 새해를 알린다", "url": "https://mediahub.seoul.go.kr/archives/2006624", "note": "'2023년 1월 1일 0시. 새해를 알리는 종소리가 울렸다.' '3개 조를 이뤄 각 11회 씩 총 33회에 걸쳐 제야의 종을 울렸다.'"},
+  {"claim": "보신각이라는 이름과 종루(보조)", "url": "https://mediahub.seoul.go.kr/archives/190744", "note": "'보신각이란 명칭은 고종32년(1895년)부터 불렸으며 흔히 종루(鐘樓)로 일컬어졌다.' 새벽 종 '파루', 저녁 종 '인정'"}]}
