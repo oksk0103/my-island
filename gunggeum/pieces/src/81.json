@@ -1,0 +1,115 @@
+{
+ "ep": 81,
+ "date": "2027-01-08",
+ "topic": "빵이 부푸는 까닭",
+ "field": "과학",
+ "cat": "먹을거리",
+ "home": {
+  "f": "빵은 왜 부풀까?",
+  "q": "빵 속 작은 구멍은 뭘까?",
+  "tag": "먹을거리 · 빵"
+ },
+ "cover": {
+  "h": "빵은 왜<br>부풀까?",
+  "label": "갓 구운 빵"
+ },
+ "scenes": [
+  {
+   "k": "효모",
+   "h": "반죽 속에<br>작은 생물이 산다",
+   "b": "빵 반죽에 넣는 <em>효모</em>는 눈에 안 보일 만큼 작은 생물이야. 몸이 세포 하나뿐인데 살아 있어.",
+   "step": "들여다보기",
+   "cap": "반죽 속 아주 작은 효모"
+  },
+  {
+   "k": "기체 방울",
+   "h": "효모가 당분을 먹고<br>기체를 내뿜는다",
+   "b": "효모는 반죽 속 <em>당분</em>을 먹고 살아. 그러고는 <em>이산화탄소</em>라는 기체를 뿜어내.",
+   "step": "먹이 주기",
+   "cap": "효모가 내뿜는 기체 방울"
+  },
+  {
+   "k": "풍선 반죽",
+   "h": "반죽이 풍선처럼<br>기체를 가둔다",
+   "b": "밀가루 반죽은 <em>글루텐</em> 덕에 풍선처럼 늘어나. 기체 방울이 갇혀 커지니 반죽이 부풀어.",
+   "step": "부풀리기",
+   "cap": "기체 방울로 부푼 반죽"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "반죽 속 효모는<br>아주 작은 생물이다.",
+   "효모는 당분을 먹고<br>기체를 내뿜는다.",
+   "늘어나는 반죽이<br>기체를 가둬 부푼다."
+  ],
+  "words": [
+   [
+    "효모",
+    "빵을 부풀리는 아주 작은 생물"
+   ],
+   [
+    "이산화탄소",
+    "효모가 내뿜는 기체"
+   ],
+   [
+    "글루텐",
+    "밀가루 반죽을 늘어나게 하는 것"
+   ]
+  ]
+ },
+ "end": {
+  "q": "빵 속 작은 구멍은 뭘까?",
+  "a": "효모가 낸 기체 방울이 있던 자리야. 빵을 구우면 반죽이 굳어 구멍이 남아.",
+  "h": "빵 한 조각을<br>찢어 속 구멍을<br>살펴봐.",
+  "btn": "답 보기"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single plump round loaf of freshly baked bread centered, large, filling most of the picture, with a shiny golden-brown crust, a light dusting of flour and a curved score on top that has opened into a crisp ridge, three soft wisps of steam rising, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. On the lower left, a pale cream ball of bread dough sits in a round sage-green ceramic bowl on a wooden table. Above it on the right floats a large glowing round magnified view, like looking through a magnifying glass, showing many tiny oval cream-and-honey colored yeast cells floating in soft dough, some with a small round bud growing on one end. The yeast cells are simple smooth ovals with no faces. Sage green, cream and honey palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A big close magnified view inside soft bread dough: a few large oval honey-cream yeast cells, simple smooth ovals with no faces, surrounded by tiny glittering white sugar sparkles. From each yeast cell, small clear shiny round gas bubbles float out and drift upward, growing a little as they go. Warm amber glow, soft peach dough texture in the background. Honey, peach and pearl palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A big puffy dome of pale cream bread dough risen high above the rim of a round sage-green ceramic bowl, shown as a friendly cutaway: the cut side shows many round shiny gas bubbles of different sizes trapped inside, each wrapped in a thin stretchy skin of dough like small balloons, with fine elastic dough strands between them. Warm kitchen glow. Sage green, cream and honey palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A wide horizontal composition at eye level: on a warm wooden cutting board in the centre, a golden loaf of bread with one thick slice cut and leaning against it, the soft cream inside of the slice clearly full of many small round and oval air holes of different sizes. On the left a small jar of honey, on the right a little glass of milk. Soft morning light from behind. Golden brown, cream and honey palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "효모는 눈에 안 보일 만큼 작은 생물이고, 세포 하나로 된 균류다",
+   "url": "https://askdruniverse.wsu.edu/2026/04/30/bread-expand-oven/",
+   "note": "워싱턴주립대 Ask Dr. Universe: 'Yeast is a microscopic, single-celled fungus.' Science News Explores(snexplores.org/blog/scientists-say/scientists-say-yeast): 'These are single-celled fungi.'"
+  },
+  {
+   "claim": "반죽에 넣은 효모는 살아 있다",
+   "url": "https://www.sciencefocus.com/nature/why-does-yeast-make-bread-rise/",
+   "note": "BBC Science Focus: 'Yeast is a single-celled fungus, and the cells are still alive when you mix them into the dough.'"
+  },
+  {
+   "claim": "효모는 반죽 속 당분을 먹는다",
+   "url": "https://www.sciencefocus.com/nature/why-does-yeast-make-bread-rise/",
+   "note": "'The yeast releases enzymes that convert the flour starch into sugar, which the cells absorb and metabolise.' Dr. Universe: 'It gets that energy by eating sugar.'"
+  },
+  {
+   "claim": "효모는 당분을 먹고 이산화탄소 기체를 내뿜는다",
+   "url": "https://www.snexplores.org/blog/scientists-say/scientists-say-yeast",
+   "note": "'fermentation, which produces carbon dioxide gas and alcohol.' 'Without carbon dioxide gas from yeast, bread would not rise.' (알코올은 아이 글에서 뺌)"
+  },
+  {
+   "claim": "밀가루 반죽은 글루텐 덕분에 풍선처럼 늘어나고, 효모가 낸 이산화탄소를 작은 풍선처럼 가둔다",
+   "url": "https://www.howstuffworks.com/bread.htm",
+   "note": "HowStuffWorks: 'The flour-and-water mixture in bread becomes stretchy like a balloon because of a protein in wheat known as gluten.' 'Gluten gives bread dough the ability to capture the carbon dioxide produced by yeast in tiny flour balloons.'"
+  },
+  {
+   "claim": "갇힌 기체 방울이 커지면서 반죽이 부푼다",
+   "url": "https://www.sciencefocus.com/nature/why-does-yeast-make-bread-rise/",
+   "note": "'This process releases CO2 gas, which forms bubbles that become trapped in the stretchy dough.' 'During baking, the oven's heat expands the bubbles even further.' Exploratorium(annex.exploratorium.edu/cooking/bread/bread_science.html): 부풀 때 글루텐이 기체 방울로 채워진다"
+  },
+  {
+   "claim": "빵 속 작은 구멍은 효모가 낸 기체 방울이 있던 자리다",
+   "url": "https://www.howstuffworks.com/bread.htm",
+   "note": "'If you pick up a slice of bread and examine it closely, you can see that it is full of air holes.' 'The carbon dioxide gas created by yeast is what gives bread its airy texture'"
+  },
+  {
+   "claim": "빵을 구우면 반죽이 굳어 구멍이 그대로 남는다",
+   "url": "https://annex.exploratorium.edu/cooking/bread/bread_science.html",
+   "note": "Exploratorium: 구우면 기체 주머니가 더 커지다가 효모가 죽고 'the gluten hardens, and the dough solidifies' (페이지 요약을 옮김)"
+  }
+ ]
+}

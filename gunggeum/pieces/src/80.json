@@ -1,0 +1,115 @@
+{
+ "ep": 80,
+ "date": "2027-01-07",
+ "topic": "배가 뜨는 까닭",
+ "field": "과학",
+ "cat": "힘",
+ "home": {
+  "f": "무거운 배는 왜 물에 뜰까?",
+  "q": "짐을 실은 배는 어떻게 될까?",
+  "tag": "힘 · 배"
+ },
+ "cover": {
+  "h": "무거운 배는<br>왜 물에<br>뜰까?",
+  "label": "커다란 짐배"
+ },
+ "scenes": [
+  {
+   "k": "밀려난 물",
+   "h": "배가 물을<br>옆으로 밀어낸다",
+   "b": "배가 물에 들어가면 그 자리의 물이 비켜나야 해. 그래서 물높이가 <em>올라가</em>.",
+   "step": "배 띄우기",
+   "cap": "배가 밀어내 높아진 물"
+  },
+  {
+   "k": "떠받치는 물",
+   "h": "밀어낸 물 무게만큼<br>물이 떠받친다",
+   "b": "물은 배를 위로 떠받쳐. 그 힘은 배가 밀어낸 물의 <em>무게</em>와 똑같아.",
+   "step": "무게 견주기",
+   "cap": "아래에서 배를 받치는 물"
+  },
+  {
+   "k": "속이 빈 배",
+   "h": "속이 빈 큰 모양이<br>배를 띄운다",
+   "b": "쇠 덩어리는 물보다 무거워 가라앉아. 배는 속이 비어 <em>공기</em>가 많아서 물보다 가벼워.",
+   "step": "속 들여다보기",
+   "cap": "가라앉은 쇠와 속이 빈 배"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "배가 물에 들어가면<br>물을 밀어낸다.",
+   "밀어낸 물 무게만큼<br>물이 배를 떠받친다.",
+   "속이 빈 배는 공기가 많아<br>물보다 가볍다."
+  ],
+  "words": [
+   [
+    "밀어내다",
+    "있던 자리에서 비키게 하다"
+   ],
+   [
+    "떠받치다",
+    "아래에서 위로 받쳐 올리다"
+   ],
+   [
+    "강철",
+    "큰 배를 만드는 단단한 쇠"
+   ]
+  ]
+ },
+ "end": {
+  "q": "짐을 실은 배는 어떻게 될까?",
+  "a": "물에 더 깊이 잠겨. 무거워진 만큼 물을 더 밀어내야 뜨거든.",
+  "h": "찰흙 공과<br>찰흙 배를<br>물에 띄워 봐.",
+  "btn": "답 보기"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single big friendly steel cargo ship centered, large, seen from the side, filling most of the picture: a bright tomato-red lower hull, a clean white upper hull, a cream-white cabin tower with round portholes at the back, and a neat stack of rectangular shipping containers in sunny yellow, teal and orange on the deck, riding on a small low band of turquoise water with gentle white ripples along the hull, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no numbers, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A large clear glass water tank seen from the side at eye level, filled almost to the brim with clear turquoise water. A toy steel ship with a tomato-red lower hull and white upper hull floats in the middle; we can see through the glass that its hull presses down into the water, and the water it pushed aside has risen right up to the rim, with a few round droplets spilling over the top edge and rings of ripples spreading out from the hull to the glass walls. Warm lamp glow. Turquoise, tomato red and honey palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A split view at the waterline of a calm sea at dusk: the sea surface runs horizontally across the upper third. A big steel cargo ship with a plain tomato-red lower hull, plain white upper hull, a cream cabin tower at the back and yellow, teal and orange containers floats on top; below the surface we see its red hull bottom resting in deep clear teal water, and the water beneath it glows with soft luminous upward-rising light rays and gentle swirls that cradle the hull from below, as if the sea is holding the ship up. The hull is completely plain with no markings, no symbols, no anchors. Teal, tomato red and soft gold palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos. (두 번째 그림 — 첫 그림은 뱃머리에 글자 같은 무늬가 있어 다시 그림)",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. An underwater-and-surface split view of clear aqua water. On the right, a large steel cargo ship with a plain tomato-red lower hull, plain white upper hull and a cream cabin tower at the back floats at the surface, drawn as a friendly cutaway so we see inside the hull: it is mostly big empty hollow spaces filled with pale glowing air. On the left, a small solid heavy chunk of shiny dark grey steel, like a thick metal brick, rests on the sandy bottom among a few smooth pebbles and green seaweed. The hull is completely plain with no markings, no symbols, no anchors. Aqua, tomato red and steel grey palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos. (두 번째 그림)",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, the picture simply fades into the navy. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A wide horizontal composition seen from the front at eye level: a large clear glass bowl of water on a warm wooden table that fades softly into navy at its ends. Inside the water, one round ball of orange modeling clay rests on the bottom of the bowl. On the water surface floats a small open bowl-shaped boat pressed from the same orange modeling clay, like a little canoe with thin walls and a hollow middle, no sail. On the left a folded cream towel, on the right a small warm lantern glowing. Orange, clear aqua and honey palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos. (두 번째 그림 — 첫 그림은 사각 테두리가 생겨 다시 그림)"
+ },
+ "src": [
+  {
+   "claim": "배가 물에 들어가면 물을 밀어내고(비켜나게 하고), 그만큼 물높이가 올라간다",
+   "url": "https://mcgill.ca/oss/node/9042",
+   "note": "맥길대 OSS: 아르키메데스가 'the level of the water in a tub rose as he immersed himself in it' 를 알아챘다는 이야기, 물체가 'the fluid displaced by the object' 만큼 떠받쳐진다"
+  },
+  {
+   "claim": "물이 배를 위로 떠받치는 힘은 배가 밀어낸 물의 무게와 같다",
+   "url": "https://www.scientificamerican.com/article/bring-science-home-how-metal-boats-float/",
+   "note": "'The strength of this upward acting force exerted by water is equal to the weight of the water that is displaced.' 맥길대: 'buoyed up by a force equal to the weight of the fluid displaced by the object'"
+  },
+  {
+   "claim": "배는 밀어낸 물의 무게가 배 무게와 같아질 때까지 잠긴다",
+   "url": "https://mcgill.ca/oss/node/9042",
+   "note": "'until the weight of the displaced water equals the weight of the ship.' 스미스소니언(howthingsfly.si.edu/media/ships-and-bouyancy): 'The weight of the ship equals the weight of the water it displaces.' (본문에는 넣지 않고 '떠받친다'까지만 씀)"
+  },
+  {
+   "claim": "강철은 물보다 무겁다(밀도가 크다) — 쇠 덩어리는 가라앉는다",
+   "url": "https://van.physics.illinois.edu/ask/listing/2174",
+   "note": "일리노이대 물리학과 Q&A: 'Ships can also be made of metals like steel (denser than water)'; 배는 'primarily because of its shape' 뜬다. 본문의 '무거워'는 같은 크기끼리 견준 뜻(밀도)을 아이 말로 풀어 쓴 것"
+  },
+  {
+   "claim": "배는 속이 비어 공기가 많아서 같은 크기의 물보다 가볍고, 그래서 뜬다",
+   "url": "https://van.physics.illinois.edu/ask/listing/2174",
+   "note": "'Real ships have lots of air inside, so they weigh less than the same volume of water, so they float.' 'Boats stay afloat with heavy loads because they're hollow'. SciAm: 강철 배는 'encasing air inside the hull' 로 밀도가 낮아져 뜬다"
+  },
+  {
+   "claim": "큰 배는 강철로 만든다",
+   "url": "https://van.physics.illinois.edu/ask/listing/2174",
+   "note": "'Ships can also be made of metals like steel' (낱말 풀이 '큰 배를 만드는 단단한 쇠'의 근거 — '큰 배는 모두 강철'이라고 하진 않음)"
+  },
+  {
+   "claim": "짐을 실은 배는 더 무거워져 물을 더 밀어내므로 물에 더 깊이 잠긴다",
+   "url": "https://howthingsfly.si.edu/media/ships-and-bouyancy",
+   "note": "스미스소니언 항공우주박물관: 'A ship floats lower in the water when it's full than when it's empty, because more weight makes it displace more water.'"
+  },
+  {
+   "claim": "찰흙 공은 가라앉지만 같은 찰흙을 배 모양으로 빚으면 뜬다(집에서 해 보기)",
+   "url": "https://www.teachengineering.org/lessons/duk_float_mary_less",
+   "note": "TeachEngineering(듀크대) 수업안: 찰흙은 물보다 밀도가 커서 뭉친 공은 가라앉고, 학생들이 찰흙을 배 모양으로 빚어 띄운 뒤 짐(와셔)을 싣는다 (페이지 요약을 옮김)"
+  }
+ ]
+}
