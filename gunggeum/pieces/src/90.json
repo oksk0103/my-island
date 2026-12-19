@@ -1,0 +1,115 @@
+{
+ "ep": 90,
+ "date": "2027-01-17",
+ "topic": "솜사탕",
+ "field": "과학",
+ "cat": "먹을거리",
+ "home": {
+  "f": "솜사탕은 어떻게 만들어질까?",
+  "q": "솜사탕은 왜 물에 금방 녹을까?",
+  "tag": "먹을거리 · 솜사탕"
+ },
+ "cover": {
+  "h": "솜사탕은<br>어떻게<br>만들어질까?",
+  "label": "분홍 솜사탕"
+ },
+ "scenes": [
+  {
+   "k": "녹이기",
+   "h": "가운데 통에서<br>설탕이 녹는다",
+   "b": "가운데 작은 통이 설탕을 아주 뜨겁게 데워. 그러면 하얀 알갱이가 녹아서 <em>끈적한</em> 액체로 바뀌어.",
+   "step": "데우기",
+   "cap": "설탕이 녹는 가운데 통"
+  },
+  {
+   "k": "빙글빙글",
+   "h": "통이 돌며<br>녹은 설탕을 뿜는다",
+   "b": "통이 아주 빠르게 돌면 녹은 설탕이 바깥으로 밀려나. 그리고 통 둘레의 <em>작은</em> 구멍마다 가늘게 쭉쭉 뿜어져 나와.",
+   "step": "돌리기",
+   "cap": "빙글 돌며 뿜어지는 설탕"
+  },
+  {
+   "k": "설탕 실",
+   "h": "공기에 식어<br>가는 실로 굳는다",
+   "b": "뿜어진 설탕은 공기에 닿자마자 식어서 굳어. 머리카락 굵기쯤인 <em>가닥</em>이 잔뜩 모이면 폭신한 솜사탕이 돼.",
+   "step": "모으기",
+   "cap": "가닥이 모여 생긴 솜사탕"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "가운데 통이 설탕을<br>뜨겁게 녹인다.",
+   "빠르게 도는 통이<br>작은 구멍으로 뿜는다.",
+   "공기에 식은 설탕이<br>가는 실로 굳는다."
+  ],
+  "words": [
+   [
+    "녹다",
+    "단단한 것이 열을 받아<br>흐르게 되는 것"
+   ],
+   [
+    "굳다",
+    "흐르던 것이<br>단단해지는 것"
+   ],
+   [
+    "가닥",
+    "실처럼 가늘고 긴 줄"
+   ]
+  ]
+ },
+ "end": {
+  "q": "솜사탕은 왜 물에 금방 녹을까?",
+  "a": "가는 가닥이라 물에 닿는 곳이 아주 넓거든. 그래서 설탕 알갱이보다 훨씬 빨리 녹아.",
+  "h": "찬물 두 컵에<br>설탕과 솜사탕을<br>넣어 견줘 봐.",
+  "btn": "답 보기"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single big fluffy cloud of soft pink cotton candy wound around a white paper cone stick, standing upright, centered, large, filling most of the picture, fine glistening sugar threads visible at its airy edges, light and luminous, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A large close-up of the small round silver metal cup at the center of a cotton candy machine, seen from slightly above. A ring of heating coil around it glows warm orange. Inside the cup, sparkling white granulated sugar crystals on one side slowly melt into a shining clear golden-amber liquid that pools on the other side, with a gentle shimmer of heat above. Silver, honey-gold and warm orange palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Top-down view into a big round stainless steel cotton candy bowl. In its center a small silver spinning head with a row of tiny holes around its rim is whirling fast, shown with soft circular motion blur, and from every tiny hole a very fine glowing pink stream of liquid sugar shoots straight outward in all directions like the spokes of a wheel or a firework burst. Silver, rose pink and lilac palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Side view of a large shining stainless steel cotton candy bowl. Countless hair-thin pink sugar threads float in the air inside the bowl and gather together into a big soft fluffy pink cloud of cotton candy that rises above the rim, a white paper cone stick standing up in the middle of the cloud with the threads wrapping around it. Close-up details show each thread is very thin and glossy. Pink, pearl white and silver palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A cozy wooden kitchen table seen from the front with two identical clear drinking glasses of water side by side. In the left glass a small heap of white sugar crystals rests at the bottom, still mostly undissolved. On top of the right glass a little puff of pink cotton candy is sinking into the water and melting away into faint pink swirls. A small dish with more pink cotton candy and a teaspoon lie beside them. Warm honey wood, pink and clear glass palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "솜사탕 기계 가운데 통에서 열선이 설탕을 데워 녹인다",
+   "url": "https://science.howstuffworks.com/question156.htm",
+   "note": "HowStuffWorks: 깔때기 모양 통 아래 전열선이 설탕을 녹이고, 통 머리는 300°F(150°C)쯤까지 데워진다. Scholastic Science World: 'A heating element warms the sugar until it melts.' (온도는 자료마다 150~190°C로 달라 숫자는 쓰지 않음)"
+  },
+  {
+   "claim": "알갱이 설탕이 녹아 흐르는 액체가 된다",
+   "url": "https://www.bmb.colostate.edu/wp-content/uploads/sites/6/2021/06/cottoncandy.pdf",
+   "note": "콜로라도주립대: 'A cotton candy machine melts the floss sugar (solid → liquid)'"
+  },
+  {
+   "claim": "통이 빠르게 돌면 녹은 설탕이 바깥으로 밀려나 작은 구멍으로 뿜어진다",
+   "url": "https://scienceworld.scholastic.com/issues/2020-21/051021/sweet-science.html",
+   "note": "'a metal cup with tiny holes', 'The rotating cup spins at up to 3,450 revolutions per minute, shooting filaments of molten sugar'. physicsworld: centrifugal force pushes the liquid sugar outward"
+  },
+  {
+   "claim": "뿜어진 설탕은 공기에 닿자마자 식어 굳는다",
+   "url": "https://scienceworld.scholastic.com/issues/2020-21/051021/sweet-science.html",
+   "note": "'The liquid sugar sprays out in thin streams and instantly cools upon contact with the surrounding air'. 콜로라도주립대: 'extrudes the liquid sugar through small holes, causing it to freeze (liquid → solid)'"
+  },
+  {
+   "claim": "가닥 굵기는 머리카락 굵기쯤이다",
+   "url": "https://physicsworld.com/?p=96169",
+   "note": "physicsworld: 실 굵기 약 50μm, 'roughly the same as a human hair'(손으로 뽑던 옛 방식 설명). HowStuffWorks: 요즘 기계도 지름 약 50마이크론 실을 뿜는다"
+  },
+  {
+   "claim": "가닥이 잔뜩 모여 솜사탕이 된다",
+   "url": "https://en.wikipedia.org/wiki/Cotton_candy",
+   "note": "'rapidly cool and re-solidify into fine strands', 'The molten sugar solidifies in the air and is caught in a larger bowl' (위키백과, 보조)"
+  },
+  {
+   "claim": "솜사탕은 가는 가닥이라 물에 닿는 면이 넓어 설탕 알갱이보다 훨씬 빨리 녹는다",
+   "url": "https://www.aimacademy.online/wp-content/uploads/2018/11/AimScience-MoreFunWithCandy-Experiments-Handout-1.pdf",
+   "note": "AimScience 실험지 'Vanishing Cotton Candy': 'the surface area of the candy increases', 'more of the sugar is in contact with the water, so it dissolves much faster than plain sugar.' 시카고 ACS 실험 글도 솜사탕과 같은 무게 사탕 녹이기를 견줌(chicagoacs.org/articles/225)"
+  },
+  {
+   "claim": "찬물에 설탕과 솜사탕을 넣어 견주어 보기(집에서 해 보기 — 기계를 쓰지 않는 안전한 활동)",
+   "url": "https://www.aimacademy.online/wp-content/uploads/2018/11/AimScience-MoreFunWithCandy-Experiments-Handout-1.pdf",
+   "note": "같은 실험지의 솜사탕·설탕 물에 녹이기 활동"
+  }
+ ]
+}

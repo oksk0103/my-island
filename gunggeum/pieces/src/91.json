@@ -1,0 +1,115 @@
+{
+ "ep": 91,
+ "date": "2027-01-18",
+ "topic": "몸 떨림",
+ "field": "과학",
+ "cat": "우리 몸",
+ "home": {
+  "f": "추우면 몸이 왜 떨릴까?",
+  "q": "추우면 왜 닭살이 돋을까?",
+  "tag": "우리 몸 · 몸 떨림"
+ },
+ "cover": {
+  "h": "추우면<br>몸이 왜<br>떨릴까?",
+  "label": "떨고 있는 강아지"
+ },
+ "scenes": [
+  {
+   "k": "추위 알림",
+   "h": "살갗이 추위를<br>뇌에 알린다",
+   "b": "우리 몸은 37도쯤으로 따뜻한 게 좋아. 살갗의 <em>감지기</em>가 추위를 느끼면 뇌에 얼른 알려.",
+   "step": "찬바람 불기",
+   "cap": "찬바람을 맞은 강아지"
+  },
+  {
+   "k": "떨림",
+   "h": "근육이 빠르게<br>조였다 풀린다",
+   "b": "그러면 <em>근육</em>이 아주 빠르게 조였다 풀렸다를 되풀이해. 이게 바로 오들오들 <em>떨림</em>이야.",
+   "step": "오들오들",
+   "cap": "오들오들 떠는 강아지"
+  },
+  {
+   "k": "열",
+   "h": "움직인 근육이<br>열을 낸다",
+   "b": "근육은 움직일 때 열을 내. 많이 움직일수록 열이 더 나서 몸이 <em>따뜻해져</em>.",
+   "step": "몸 데우기",
+   "cap": "속부터 따뜻해진 강아지"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "살갗이 추위를 느껴<br>뇌에 알린다.",
+   "근육이 빠르게<br>조였다 풀렸다 한다.",
+   "움직인 근육이<br>열을 내 몸을 데운다."
+  ],
+  "words": [
+   [
+    "감지기",
+    "무엇을 알아채는<br>작은 장치"
+   ],
+   [
+    "근육",
+    "몸을 움직이는<br>힘살"
+   ],
+   [
+    "떨림",
+    "근육이 빠르게<br>조였다 풀리는 것"
+   ]
+  ]
+ },
+ "end": {
+  "q": "추우면 왜 닭살이 돋을까?",
+  "a": "털뿌리의 작은 근육이 조여서 털이 서거든. 선 털 사이에 따뜻한 공기가 갇혀 열이 덜 빠져나가.",
+  "h": "제자리에서<br>콩콩 뛰고 몸이<br>데워지나 느껴 봐.",
+  "btn": "답 보기"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single small fluffy cream-white puppy with floppy light-brown ears and a little red knitted scarf, centered, large, filling most of the picture, sitting and shivering from the cold, shoulders hunched, a few tiny snowflakes resting on its fur, short wobbly shake lines beside its body, cute and gentle, four legs, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A wide snowy winter evening scene: a small fluffy cream-white puppy with floppy light-brown ears and a little red knitted scarf stands on a snowy path among snow-covered pine trees, its fur ruffled by a chilly wind, snowflakes swirling around, its ears perked up as if it has just noticed the cold. Icy blue and silver palette with the red scarf as the only warm accent. The puppy has four legs and one tail. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A big close view of the same small fluffy cream-white puppy with floppy light-brown ears and a little red knitted scarf, curled up sitting in soft snow, trembling: its body outline is drawn doubled and slightly jittery with many short wavy shiver lines around its back and legs, tiny snow crystals shaking off its fur, a small puff of frosty breath. Lavender, pale blue and cream palette. Four legs, one tail. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. The same small fluffy cream-white puppy with floppy light-brown ears and a little red knitted scarf stands in a snowy meadow under falling snow, and a soft warm golden-orange glow radiates from inside its whole body like an inner lantern, gently melting a small round patch of snow around its paws into green grass, with faint wisps of warm steam rising from its fur. Contented, cozy expression. Glowing amber against cool blue snow. Four legs, one tail. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A cozy warm living room seen from the front: on a round woven rug, the same small fluffy cream-white puppy with floppy light-brown ears and a little red knitted scarf is happily hopping up in the air on the spot, all four paws off the rug, with a few small bounce marks under it. Behind it a window shows falling snow outside, a soft knitted cushion and a potted plant nearby. Warm honey, red and cream palette. Four legs, one tail. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "우리 몸은 37도쯤으로 따뜻한 것을 좋아한다",
+   "url": "https://theconversation.com/curious-kids-why-do-we-shiver-when-we-feel-cold-222863",
+   "note": "The Conversation(본드대 의학과 교수진, Curious Kids): 'Our bodies like to be nice and warm, usually around 37°C.'"
+  },
+  {
+   "claim": "살갗의 감지기가 추위를 느끼면 뇌에 알린다",
+   "url": "https://childrensmuseum.org/stories/why-shiver-when-cold",
+   "note": "인디애나폴리스 어린이박물관: 'tiny sensors in your skin send messages to your brain telling you that you need to warm up.'"
+  },
+  {
+   "claim": "뇌(시상하부)가 떨림을 일으킨다 — 원고에선 '그러면'으로만 이음",
+   "url": "https://www.livescience.com/32475-why-do-we-shiver-when-cold.html",
+   "note": "'One warming trick the hypothalamus may set into motion is shivering.'"
+  },
+  {
+   "claim": "떨림은 근육이 아주 빠르게 조였다 풀렸다를 되풀이하는 것이다",
+   "url": "https://childrensmuseum.org/stories/why-shiver-when-cold",
+   "note": "'Your muscles begin to quickly tighten and loosen over and over again in a short period, which is what we call shivering.' LiveScience: muscles 'repeatedly tense and relax in speedy bursts'"
+  },
+  {
+   "claim": "근육은 움직일 때 열을 내고, 많이 움직일수록 열이 더 나 몸이 따뜻해진다",
+   "url": "https://theconversation.com/curious-kids-why-do-we-shiver-when-we-feel-cold-222863",
+   "note": "'Moving our muscles also generates a bit of heat.' 'The more our muscles move, the more heat they generate.' 떨림은 'releases heat that helps to warm us up'"
+  },
+  {
+   "claim": "강아지 같은 포유류도 추우면 떤다(그림을 강아지로 그린 근거)",
+   "url": "https://theconversation.com/curious-kids-why-do-we-shiver-when-we-feel-cold-222863",
+   "note": "'All mammals have the ability to shiver, so your pet cat or dog might shiver when they're cold too.' 'Even birds shiver.'"
+  },
+  {
+   "claim": "닭살은 털뿌리에 붙은 작은 근육이 조여 털이 서는 것이고, 선 털 사이에 따뜻한 공기가 갇혀 열이 덜 빠져나간다",
+   "url": "https://theconversation.com/curious-kids-why-do-we-shiver-when-we-feel-cold-222863",
+   "note": "'Goosebumps happen when tiny muscles connected to the hair follicles … tighten.' 'This causes the little hairs on our arms to stand up, helping to trap in warm air and slow down body heat loss'"
+  },
+  {
+   "claim": "제자리에서 뛰면 근육이 움직여 몸이 데워진다(집에서 해 보기)",
+   "url": "https://theconversation.com/curious-kids-why-do-we-shiver-when-we-feel-cold-222863",
+   "note": "'The more our muscles move, the more heat they generate.'"
+  }
+ ]
+}
