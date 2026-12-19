@@ -8,7 +8,7 @@ EPX[118]={...{"day": "1월 15일", "topic": "세계의 식사 도구", "cat": "�
    tx(S,1120,712,"세계의 식탁 도구",'v22m','middle');
    let on=false;return ()=>{if(on||calm())return;on=true;loop(S,t=>P.setAttribute('transform',`translate(0,${(4*Math.sin(t*.6)).toFixed(1)})`));};}},
  scenes:[
-  {...{"k": "젓가락", "h": "동아시아는<br>젓가락을 쓴다", "b": "젓가락은 5000년쯤 전 <em>중국</em>에서 생겼대. 우리나라, 일본, 베트남도 젓가락을 써.", "steps": ["집어 보기"]},
+  {...{"k": "젓가락", "h": "동아시아는<br>젓가락을 쓴다", "b": "젓가락은 3000년도 더 전에 <em>중국</em>에서 쓰였대. 우리나라, 일본, 베트남도 젓가락을 써.", "steps": ["집어 보기"]},
    draw(S){const W=810,H=540,X=667,Y=112,im=P118(S,'art/118-s0.webp',X,Y,W,H,'m118a',.3);
     const g=grp(S,0);tx(g,X+W/2,Y+H+50,"젓가락이 놓인 밥상",'v28','middle');
     return ()=>U118(im,()=>show(g));}},
@@ -16,7 +16,7 @@ EPX[118]={...{"day": "1월 15일", "topic": "세계의 식사 도구", "cat": "�
    draw(S){const W=810,H=540,X=667,Y=112,im=P118(S,'art/118-s1.webp',X,Y,W,H,'m118b',.3);
     const g=grp(S,0);tx(g,X+W/2,Y+H+50,"포크와 나이프가 놓인 식탁",'v28','middle');
     return ()=>U118(im,()=>show(g));}},
-  {...{"k": "손", "h": "손으로 먹는<br>곳도 많다", "b": "인도에선 씻은 <em>오른손</em>으로 먹는 예절이 있어. 세계엔 손, 젓가락, 포크가 <em>고루</em> 쓰여.", "steps": ["둘러보기"]},
+  {...{"k": "손", "h": "손으로 먹는<br>곳도 많다", "b": "인도에선 씻은 <em>오른손</em>으로 먹는 예절이 있어. 세계엔 손, 젓가락, 포크가 <em>모두</em> 많이 쓰여.", "steps": ["둘러보기"]},
    draw(S){const W=810,H=540,X=667,Y=112,im=P118(S,'art/118-s2.webp',X,Y,W,H,'m118c',.3);
     const g=grp(S,0);tx(g,X+W/2,Y+H+50,"바나나잎에 차린 밥상",'v28','middle');
     return ()=>U118(im,()=>show(g));}}],

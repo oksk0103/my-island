@@ -5,7 +5,7 @@ const U101=(im,done)=>play(1100,e=>im.setAttribute('opacity',(.3+.7*e).toFixed(2
 EPX[101]={...{"day": "12월 30일", "topic": "스페인 새해 포도", "cat": "세계 이야기", "field": "국어", "frame": "v2"},
  cover:{h:"새해에<br>포도 열두 알<br>먹는 나라는?",draw(S){
    const P=el('g',{},S);el('image',{href:'art/101-cover.webp',x:800,y:104,width:640,height:560},P);
-   tx(S,1120,712,"열두 알 포도",'v22m','middle');
+   tx(S,1120,712,"포도 한 송이",'v22m','middle');
    let on=false;return ()=>{if(on||calm())return;on=true;loop(S,t=>P.setAttribute('transform',`translate(0,${(4*Math.sin(t*.6)).toFixed(1)})`));};}},
  scenes:[
   {...{"k": "스페인", "h": "스페인은 새해를<br>포도로 맞는다", "b": "스페인에선 12월 31일 밤에 <em>포도</em> 열두 알을 준비해. 자정에 울리는 시계 종소리에 맞춰 먹으려는 거야.", "steps": ["포도 보기"]},

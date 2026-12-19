@@ -1,23 +1,105 @@
-{"ep": 110, "date": "2027-01-07", "topic": "깨끗이", "field": "국어", "cat": "맞춤법",
- "home": {"f": "깨끗이일까, 깨끗히일까?", "q": "‘반듯이’는 ‘이’일까, ‘히’일까?", "tag": "맞춤법 · 깨끗이"},
- "cover": {"h": "깨끗이일까,<br>깨끗히일까?", "label": "갸웃하는 고양이"},
+{
+ "ep": 110,
+ "date": "2027-01-07",
+ "topic": "깨끗이",
+ "field": "국어",
+ "cat": "맞춤법",
+ "home": {
+  "f": "깨끗이일까, 깨끗히일까?",
+  "q": "‘반듯이’는 ‘이’일까, ‘히’일까?",
+  "tag": "맞춤법 · 깨끗이"
+ },
+ "cover": {
+  "h": "깨끗이일까,<br>깨끗히일까?",
+  "label": "갸웃하는 고양이"
+ },
  "scenes": [
-  {"k": "바른 말", "h": "‘깨끗이’가<br>바른 말이다", "b": "‘깨끗히’가 아니라 <em>깨끗이</em>로 적어. “아기 고양이가 몸을 깨끗이 씻었어.”", "step": "씻어 보기", "cap": "몸을 깨끗이 씻은 고양이"},
-  {"k": "소리", "h": "[깨끄시]라고<br>소리 낸다", "b": "깨끗이는 [깨끄시]라고 읽어. 끝소리가 [히]가 아니라 <em>[이]</em>로 나서 ‘이’로 적는 거야.", "step": "읽어 보기", "cap": "소리에 귀 기울이는 고양이"},
-  {"k": "ㅅ 받침", "h": "ㅅ 받침 뒤에는<br>‘이’를 쓴다", "b": "‘깨끗’처럼 <em>ㅅ</em> 받침으로 끝나면 ‘이’를 붙여. 따뜻이, 느긋이도 그렇게 써.", "step": "붙여 보기", "cap": "따뜻이 이불을 덮은 고양이"}],
- "sum": {"lines": ["‘깨끗히’가 아니라<br>‘깨끗이’가 바른 말이다.", "깨끗이는 [깨끄시]로<br>끝소리가 [이]로 난다.", "ㅅ 받침으로 끝나면<br>‘이’를 붙여 쓴다."],
-  "words": [["깨끗이", "더러운 것 없이<br>말끔하게"], ["받침", "글자 아래에<br>받쳐 적는 자음"], ["따뜻이", "덥지 않을 만큼<br>알맞게 따스하게"]]},
- "end": {"q": "‘반듯이’는 ‘이’일까, ‘히’일까?", "a": "‘반듯이’로 적어. ‘반듯’도 ㅅ 받침으로 끝나거든.", "h": "책상 위를<br>깨끗이<br>치워 봐.", "btn": "답 보기"},
+  {
+   "k": "바른 말",
+   "h": "‘깨끗이’가<br>바른 말이다",
+   "b": "‘깨끗히’가 아니라 <em>깨끗이</em>로 적어. “아기 고양이가 몸을 깨끗이 씻었어.”",
+   "step": "씻어 보기",
+   "cap": "몸을 깨끗이 씻은 고양이"
+  },
+  {
+   "k": "소리",
+   "h": "[깨끄시]라고<br>소리 낸다",
+   "b": "깨끗이는 [깨끄시]라고 읽어. [깨끄치]가 아니라 <em>[깨끄시]</em>로 소리 나서 ‘이’로 적는 거야.",
+   "step": "읽어 보기",
+   "cap": "소리에 귀 기울이는 고양이"
+  },
+  {
+   "k": "ㅅ 받침",
+   "h": "ㅅ 받침 뒤에는<br>‘이’를 쓴다",
+   "b": "‘깨끗’처럼 <em>ㅅ</em> 받침으로 끝나면 ‘이’를 붙여. 따뜻이, 느긋이도 그렇게 써.",
+   "step": "붙여 보기",
+   "cap": "따뜻이 이불을 덮은 고양이"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "‘깨끗히’가 아니라<br>‘깨끗이’가 바른 말이다.",
+   "깨끗이는 [깨끄치]가 아니라<br>[깨끄시]로 소리 난다.",
+   "ㅅ 받침으로 끝나면<br>‘이’를 붙여 쓴다."
+  ],
+  "words": [
+   [
+    "깨끗이",
+    "더러운 것 없이<br>말끔하게"
+   ],
+   [
+    "받침",
+    "글자 아래에<br>받쳐 적는 자음"
+   ],
+   [
+    "따뜻이",
+    "덥지 않을 만큼<br>알맞게 따스하게"
+   ]
+  ]
+ },
+ "end": {
+  "q": "‘반듯이’는 ‘이’일까, ‘히’일까?",
+  "a": "‘반듯이’로 적어. ‘반듯’도 ㅅ 받침으로 끝나거든.",
+  "h": "책상 위를<br>깨끗이<br>치워 봐.",
+  "btn": "답 보기"
+ },
  "art": {
   "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single fluffy orange-and-white kitten centered, large, sitting and tilting its head to one side with a curious puzzled look, big round green eyes, pink nose, small sky-blue collar, four legs, fluffy tail curled around its paws, three small shiny soap bubbles floating beside it, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no question marks, no people, no hands, no logos.",
   "s0": "[고정 앞머리 — 'soft cloudy edges' 대신 'Borderless scene with no clouds, no mist, no smoke, no rectangular frame or border: the picture simply fades smoothly into plain flat deep night-navy (#172650) toward all four edges'] In a cozy bathroom corner, a round wooden washtub full of foamy white soap bubbles; a fluffy orange-and-white kitten with big green eyes and a small sky-blue collar, drawn large, sits in the tub with a happy face, fur shiny and clean, a few soap bubbles on its head and floating up around it; a folded soft yellow towel and a rubber duck on a little stool beside the tub. Fresh mint, cream and soft yellow palette. [고정 끝]",
   "s1": "[s0과 같은 앞머리] Morning by an open round window with flower pots: a fluffy orange-and-white kitten with big green eyes and a small sky-blue collar, drawn large, sits on the window sill with its ears perked up, eyes wide, listening carefully to a small yellow songbird singing on a branch just outside the window. A few tiny musical-note-like sparkles floating near the bird. Bright sky blue, soft green and sunny yellow palette. [고정 끝]",
   "s2": "[s0과 같은 앞머리] A cozy winter evening room: a fluffy orange-and-white kitten with big green eyes and a small sky-blue collar, drawn large, snuggles warmly under a thick patchwork quilt in a round basket, only its head and front paws peeking out, eyes half closed and content. Beside it a warm glowing lamp and a steaming cup on a small wooden table; through a window behind, gentle snow falls in the blue night. Warm amber, rose and cozy brown palette with cool blue outside. [고정 끝]",
-  "end": "[고정 앞머리를 'Borderless vignette: the scene is a rounded oval glow in the middle that fades smoothly into plain flat deep night-navy (#172650) on all four sides; absolutely no rectangular panel, no straight edges, no frame, no border, no clouds, no mist. Keep every important element inside the central 70% of the frame.'로 바꿈] A cozy evening corner lit by a warm lamp: a fluffy orange-and-white kitten with big green eyes and a small sky-blue collar, drawn large, sits up very straight and proud on a square red cushion, back upright, tail neatly wrapped around its paws, chin up. Next to it a neat stack of three picture books and a small potted plant on a wooden floor. Soft peach, sage green and warm wood palette. [고정 끝] (2번째 시도 — 첫 그림은 가운데 네모 판과 양옆 남색 띠로 나뉨)"},
+  "end": "[고정 앞머리를 'Borderless vignette: the scene is a rounded oval glow in the middle that fades smoothly into plain flat deep night-navy (#172650) on all four sides; absolutely no rectangular panel, no straight edges, no frame, no border, no clouds, no mist. Keep every important element inside the central 70% of the frame.'로 바꿈] A cozy evening corner lit by a warm lamp: a fluffy orange-and-white kitten with big green eyes and a small sky-blue collar, drawn large, sits up very straight and proud on a square red cushion, back upright, tail neatly wrapped around its paws, chin up. Next to it a neat stack of three picture books and a small potted plant on a wooden floor. Soft peach, sage green and warm wood palette. [고정 끝] (2번째 시도 — 첫 그림은 가운데 네모 판과 양옆 남색 띠로 나뉨)"
+ },
  "src": [
-  {"claim": "부사의 끝음절이 분명히 '이'로만 나면 '-이'로 적는다(한글 맞춤법 제51항)", "url": "https://korean.go.kr/kornorms/regltn/regltnView.do;jsessionid=0287AC89684AE6D442386FCFE901198A", "note": "국립국어원 어문 규범 한글 맞춤법 제51항: '부사의 끝음절이 분명히 이로만 나는 것은 -이로 적고, 히로만 나거나 이나 히로 나는 것은 -히로 적는다.' (주소는 검색 결과에 나온 그대로라 세션 값이 붙어 있음)"},
-  {"claim": "‘깨끗히’가 아니라 ‘깨끗이’로 적는다", "url": "https://korean.go.kr/kornorms/regltn/regltnView.do;jsessionid=0287AC89684AE6D442386FCFE901198A", "note": "제51항 '1. 이로만 나는 것' 예시 목록에 깨끗이·따뜻이·느긋이·반듯이가 있음(도구 요약으로 확인). 새국어소식 199911에도 '-이' 예로 '겹겹이, 깨끗이, 괴로이, 같이, 더욱이'"},
-  {"claim": "깨끗이의 표준 발음은 [깨끄시]다", "url": "https://www.korean.go.kr/nkview/nknews/200404/69_3.html", "note": "국립국어원 새국어소식 '한글 맞춤법의 이해': 'ㅅ'으로 끝나는 어근 깨끗이·따뜻이·산뜻이는 표준 발음이 [깨끄치]가 아니라 [깨끄시]이므로 '-이'로 적는다(도구 요약으로 확인)"},
-  {"claim": "ㅅ 받침으로 끝나는 말 뒤에는 '이'를 붙여 쓴다(따뜻이도 그렇다)", "url": "https://www.korean.go.kr/nkview/nknews/200404/69_3.html", "note": "같은 글: '-이'로 적는 경우 — 'ㅅ'으로 끝나는 어근: 깨끗이, 따뜻이, 산뜻이. 어문 규범 해설에도 'ㅅ' 받침 뒤 예로 기웃이·버젓이·번듯이·지긋이"},
-  {"claim": "느긋이·반듯이도 '이'로 적는다", "url": "https://korean.go.kr/kornorms/regltn/regltnView.do;jsessionid=0287AC89684AE6D442386FCFE901198A", "note": "제51항 '이'로만 나는 것 목록에 느긋이, 반듯이가 있음(도구 요약으로 확인, 원문 목록 전체는 옮겨 받지 못함)"},
-  {"claim": "낱말 풀이(깨끗이 '더러운 것 없이 말끔하게', 받침 '글자 아래에 받쳐 적는 자음', 따뜻이 '알맞게 따스하게')", "url": "https://www.korean.go.kr/nkview/nknews/200404/69_3.html", "note": "이 페이지에 뜻풀이는 없음 — 뜻풀이는 아이 눈높이로 직접 풀어 쓴 것이고 사전 원문으로는 확인하지 못함"}]}
+  {
+   "claim": "부사의 끝음절이 분명히 '이'로만 나면 '-이'로 적는다(한글 맞춤법 제51항)",
+   "url": "https://korean.go.kr/kornorms/regltn/regltnView.do;jsessionid=0287AC89684AE6D442386FCFE901198A",
+   "note": "국립국어원 어문 규범 한글 맞춤법 제51항: '부사의 끝음절이 분명히 이로만 나는 것은 -이로 적고, 히로만 나거나 이나 히로 나는 것은 -히로 적는다.' (주소는 검색 결과에 나온 그대로라 세션 값이 붙어 있음)"
+  },
+  {
+   "claim": "‘깨끗히’가 아니라 ‘깨끗이’로 적는다",
+   "url": "https://korean.go.kr/kornorms/regltn/regltnView.do;jsessionid=0287AC89684AE6D442386FCFE901198A",
+   "note": "제51항 '1. 이로만 나는 것' 예시 목록에 깨끗이·따뜻이·느긋이·반듯이가 있음(도구 요약으로 확인). 새국어소식 199911에도 '-이' 예로 '겹겹이, 깨끗이, 괴로이, 같이, 더욱이'"
+  },
+  {
+   "claim": "깨끗이의 표준 발음은 [깨끄시]다",
+   "url": "https://www.korean.go.kr/nkview/nknews/200404/69_3.html",
+   "note": "국립국어원 새국어소식 '한글 맞춤법의 이해': 'ㅅ'으로 끝나는 어근 깨끗이·따뜻이·산뜻이는 표준 발음이 [깨끄치]가 아니라 [깨끄시]이므로 '-이'로 적는다(도구 요약으로 확인)"
+  },
+  {
+   "claim": "ㅅ 받침으로 끝나는 말 뒤에는 '이'를 붙여 쓴다(따뜻이도 그렇다)",
+   "url": "https://www.korean.go.kr/nkview/nknews/200404/69_3.html",
+   "note": "같은 글: '-이'로 적는 경우 — 'ㅅ'으로 끝나는 어근: 깨끗이, 따뜻이, 산뜻이. 어문 규범 해설에도 'ㅅ' 받침 뒤 예로 기웃이·버젓이·번듯이·지긋이"
+  },
+  {
+   "claim": "느긋이·반듯이도 '이'로 적는다",
+   "url": "https://korean.go.kr/kornorms/regltn/regltnView.do;jsessionid=0287AC89684AE6D442386FCFE901198A",
+   "note": "제51항 '이'로만 나는 것 목록에 느긋이, 반듯이가 있음(도구 요약으로 확인, 원문 목록 전체는 옮겨 받지 못함)"
+  },
+  {
+   "claim": "낱말 풀이(깨끗이 '더러운 것 없이 말끔하게', 받침 '글자 아래에 받쳐 적는 자음', 따뜻이 '알맞게 따스하게')",
+   "url": "https://www.korean.go.kr/nkview/nknews/200404/69_3.html",
+   "note": "이 페이지에 뜻풀이는 없음 — 뜻풀이는 아이 눈높이로 직접 풀어 쓴 것이고 사전 원문으로는 확인하지 못함"
+  }
+ ]
+}

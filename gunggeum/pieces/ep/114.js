@@ -8,7 +8,7 @@ EPX[114]={...{"day": "1월 11일", "topic": "짜장면과 자장면", "cat": "�
    tx(S,1120,712,"짜장면 한 그릇",'v22m','middle');
    let on=false;return ()=>{if(on||calm())return;on=true;loop(S,t=>P.setAttribute('transform',`translate(0,${(4*Math.sin(t*.6)).toFixed(1)})`));};}},
  scenes:[
-  {...{"k": "본디 말", "h": "중국에서<br>건너온 말이다", "b": "짜장면은 중국말 '자장'과 <em>면</em>이 합쳐진 말이야. 그래서 중국말 규칙대로 '자장면'이라 적었어.", "steps": ["볶아 보기"]},
+  {...{"k": "본디 말", "h": "중국에서<br>건너온 말이다", "b": "짜장면은 중국말 '자장'과 <em>면</em>이 합쳐진 말이야. 그래서 처음엔 '자장면'만 바른 말로 적었어.", "steps": ["볶아 보기"]},
    draw(S){const W=810,H=540,X=667,Y=112,im=P114(S,'art/114-s0.webp',X,Y,W,H,'m114a',.3);
     const g=grp(S,0);tx(g,X+W/2,Y+H+50,"보글보글 볶는 까만 장",'v28','middle');
     return ()=>U114(im,()=>show(g));}},

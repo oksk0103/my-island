@@ -3,7 +3,7 @@ const F111=(S,id,x,y,w,h,b=26)=>{const d=el('defs',{},S),f=el('filter',{id:id+'f
 const P111=(S,src,x,y,w,h,id,op=1)=>el('image',{href:src,x,y,width:w,height:h,opacity:op,mask:F111(S,id,x,y,w,h)},S);
 const U111=(im,done)=>play(1100,e=>im.setAttribute('opacity',(.3+.7*e).toFixed(2)),done);
 EPX[111]={...{"day": "1월 8일", "topic": "정월 연날리기", "cat": "우리 문화", "field": "국어", "frame": "v2"},
- cover:{h:"연은 왜<br>겨울에<br>날렸을까?",draw(S){
+ cover:{h:"연은<br>언제<br>날렸을까?",draw(S){
    const P=el('g',{},S);el('image',{href:'art/111-cover.webp',x:800,y:104,width:640,height:560},P);
    tx(S,1120,712,"하늘의 방패연",'v22m','middle');
    let on=false;return ()=>{if(on||calm())return;on=true;loop(S,t=>P.setAttribute('transform',`translate(0,${(4*Math.sin(t*.6)).toFixed(1)})`));};}},

@@ -1,26 +1,120 @@
-{"ep": 107, "date": "2027-01-05", "topic": "윷놀이 도개걸윷모", "field": "국어", "cat": "우리 문화",
- "home": {"f": "도개걸윷모는 무슨 동물일까?", "q": "윷판에는 밭이 몇 개 있을까?", "tag": "우리 문화 · 윷놀이"},
- "cover": {"h": "도개걸윷모는<br>무슨<br>동물일까?", "label": "윷가락 네 개"},
+{
+ "ep": 107,
+ "date": "2027-01-05",
+ "topic": "윷놀이 도개걸윷모",
+ "field": "국어",
+ "cat": "우리 문화",
+ "home": {
+  "f": "도개걸윷모는 무슨 동물일까?",
+  "q": "윷판에는 밭이 몇 개 있을까?",
+  "tag": "우리 문화 · 윷놀이"
+ },
+ "cover": {
+  "h": "도개걸윷모는<br>무슨<br>동물일까?",
+  "label": "윷가락 네 개"
+ },
  "scenes": [
-  {"k": "윷가락", "h": "윷가락 네 개를<br>던진다", "b": "<em>윷놀이</em>는 설날부터 대보름까지 하던 놀이야. 윷가락 넷을 던져 나온 모양대로 말을 옮겨.", "step": "던져 보기", "cap": "달밤에 던진 윷가락 네 개"},
-  {"k": "다섯 끗", "h": "도는 한 밭,<br>모는 다섯 밭", "b": "말이 서는 자리를 <em>밭</em>이라고 해. 도는 한 밭을 가고, 모는 다섯 밭이나 가.", "step": "밭 세어 보기", "cap": "밭을 따라 가는 말"},
-  {"k": "다섯 동물", "h": "큰 동물일수록<br>멀리 간다", "b": "도는 돼지, 개는 개, 걸은 양, 윷은 소, 모는 말이라고 해. 큰 동물일수록 <em>멀리</em> 가는 셈이야.", "step": "동물 보기", "cap": "돼지·개·양·소·말"}],
- "sum": {"lines": ["윷가락 네 개를 던져<br>나온 모양대로 간다.", "도는 한 밭, 모는<br>다섯 밭을 간다.", "도개걸윷모는 돼지·개·<br>양·소·말이라고 한다."],
-  "words": [["윷판", "말을 옮기는 판,<br>밭이 스물아홉 개"], ["밭", "윷판에서 말이<br>서는 자리"], ["걸", "옛날에 양을<br>부르던 말"]]},
- "end": {"q": "윷판에는 밭이 몇 개 있을까?", "a": "스물아홉 개야. 말 네 개가 먼저 다 빠져나오는 편이 이기지.", "h": "식구들과<br>윷을 던지고<br>말을 옮겨 봐.", "btn": "답 보기"},
+  {
+   "k": "윷가락",
+   "h": "윷가락 네 개를<br>던진다",
+   "b": "<em>윷놀이</em>는 설날부터 대보름까지 하던 놀이야. 윷가락 넷을 던져 나온 모양대로 말을 옮겨.",
+   "step": "던져 보기",
+   "cap": "달밤에 던진 윷가락 네 개"
+  },
+  {
+   "k": "다섯 끗",
+   "h": "도는 한 밭,<br>모는 다섯 밭",
+   "b": "말이 서는 자리를 <em>밭</em>이라고 해. 도는 한 밭을 가고, 모는 다섯 밭이나 가.",
+   "step": "밭 세어 보기",
+   "cap": "밭을 따라 가는 말"
+  },
+  {
+   "k": "다섯 동물",
+   "h": "걸음 큰 동물일수록<br>멀리 간다",
+   "b": "도는 돼지, 개는 개, 걸은 양, 윷은 소, 모는 말이라고 해. 걸음이 큰 동물일수록 <em>멀리</em> 가는 셈이야.",
+   "step": "동물 보기",
+   "cap": "돼지·개·양·소·말"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "윷가락 네 개를 던져<br>나온 모양대로 간다.",
+   "도는 한 밭, 모는<br>다섯 밭을 간다.",
+   "도개걸윷모는 돼지·개·<br>양·소·말이라고 한다."
+  ],
+  "words": [
+   [
+    "윷판",
+    "말을 옮기는 판,<br>밭이 스물아홉 개"
+   ],
+   [
+    "밭",
+    "윷판에서 말이<br>서는 자리"
+   ],
+   [
+    "걸",
+    "옛날에 양을<br>부르던 말"
+   ]
+  ]
+ },
+ "end": {
+  "q": "윷판에는 밭이 몇 개 있을까?",
+  "a": "스물아홉 개야. 말 네 개가 먼저 다 빠져나오는 편이 이기지.",
+  "h": "식구들과<br>윷을 던지고<br>말을 옮겨 봐.",
+  "btn": "답 보기"
+ },
  "art": {
   "cover": "Rich children's picture-book illustration, gouache with soft digital painting. Exactly four traditional Korean yut sticks centered, large, lying side by side slightly fanned and tilted: each stick is a thick chunky round-ended stick of warm honey-colored wood, half-cylinder shaped, the two left sticks show their flat pale cut face and the two right sticks show their rounded bark-brown back with visible wood grain, warm golden rim light, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no numbers, no dots, no people, no hands, no logos. (2번째 시도 — 첫 그림은 아이스크림 막대처럼 보이고 색 점이 찍힘)",
   "s0": "[고정 앞머리, 'soft cloudy edges' 뺌, 'no split panels, no visible image edges'와 '바깥 4분의 1은 남색만' 더함] Exactly four honey-colored half-round wooden yut sticks, drawn large, tumbling and spinning in mid-air above a round woven straw mat (meongseok) lying on a small patch of snow, a big glowing full moon behind the sticks, a few stars, gentle golden sparkles trailing the sticks. Deep blue, warm moon-gold and straw-yellow palette. [고정 끝] (2번째 시도 — 첫 그림은 양옆에 네모난 바탕 가장자리가 보였고 윷가락 색이 표지와 달랐음)",
   "s1": "[고정 앞머리, 'no visible image edges' 더함] A close-up of only one corner area of a cream hemp-cloth Korean yut game board lying on a woven straw mat: a single gently curving line of evenly spaced dark round dots painted on the cloth, starting at the lower left and running off past the right side into darkness, the rest of the board unseen. Exactly three small round red wooden game tokens, drawn large: two of them sit squarely on top of dots, covering them, and the third is jumping in a small arc from one dot to the next dot with a faint red motion trail. Warm lantern glow, cloth weave texture. Cream, warm red, straw-gold and navy palette. [고정 끝] (판 전체를 세면 29밭과 달라 귀퉁이 확대로 다시 그림. 5번째 시도 — 바로 앞 그림은 말이 4개이고 바탕이 검었음. 받은 그림의 네모난 판 가장자리를 타원 마스크로 남색에 녹임)",
   "s2": "[고정 앞머리] Exactly five friendly farm animals standing in one row on a gentle snowy green hill, all facing right, growing bigger from left to right: a small pink pig, then a brown Korean dog (Jindo-like) a bit bigger, then a fluffy cream woolly sheep, then a big brown Korean ox with two short horns, then a tall chestnut horse with a dark mane at the far right. One of each, natural realistic shapes, each with four legs, storybook style, a soft pale morning sky with a rising sun. [고정 끝]",
-  "end": "[고정 앞머리] A cozy traditional Korean courtyard on a full-moon winter night: in the foreground a round woven straw mat on light snow, with exactly four honey-colored half-round wooden yut sticks lying in a loose pile and red and blue round wooden tokens scattered beside them; a plain glowing white paper lantern with no pattern on the wooden veranda, a big round full moon above the tiled roof, a calm orange tabby cat curled up asleep at the edge of the mat. No board. [고정 끝] (3번째 시도 — 앞 그림들은 윷가락이 6개이거나 윷판 무늬가 틀려 윷판을 뺌. 받은 그림의 모난 가장자리를 타원 마스크로 남색에 녹임)"},
+  "end": "[고정 앞머리] A cozy traditional Korean courtyard on a full-moon winter night: in the foreground a round woven straw mat on light snow, with exactly four honey-colored half-round wooden yut sticks lying in a loose pile and red and blue round wooden tokens scattered beside them; a plain glowing white paper lantern with no pattern on the wooden veranda, a big round full moon above the tiled roof, a calm orange tabby cat curled up asleep at the edge of the mat. No board. [고정 끝] (3번째 시도 — 앞 그림들은 윷가락이 6개이거나 윷판 무늬가 틀려 윷판을 뺌. 받은 그림의 모난 가장자리를 타원 마스크로 남색에 녹임)"
+ },
  "src": [
-  {"claim": "윷놀이는 설날부터 대보름까지 즐기던 놀이다", "url": "https://encykorea.aks.ac.kr/Article/E0042794", "note": "한국민족문화대백과 ‘윷놀이’: “우리 나라 설날놀이의 하나로 정월 초하루에서부터 대보름날까지 하는 것이 관례로 되어 있다.”"},
-  {"claim": "윷가락 네 개를 던져서 나온 모양대로 말을 옮긴다", "url": "https://www.mcst.go.kr/usr/child/enter/play/yutnori.jsp", "note": "문화체육관광부 어린이 놀이 안내: “윷놀이는 4개의 윷가락을 던져 얻은 끗수[도·개·걸·윷·모]에 따라 29밭으로 구성된 말판 위에 4개의 말[馬]을 이동하여”. 한국민족문화대백과도 엎어지고 젖혀진 개수로 도~모를 정한다고 함"},
-  {"claim": "도는 한 밭, 모는 다섯 밭을 간다(개 둘, 걸 셋, 윷 넷)", "url": "https://encykorea.aks.ac.kr/Article/E0042794", "note": "같은 글: 도는 한 발, 개는 두 발, 걸은 세 발, 윷은 네 발, 모는 다섯 발. 원문은 ‘발’(걸음)로 적었고 원고는 윷판의 ‘밭’으로 셈"},
-  {"claim": "윷판에서 말이 서는 자리를 밭이라고 한다", "url": "https://www.mcst.go.kr/usr/child/enter/play/yutnori.jsp", "note": "‘29밭으로 구성된 말판’ — 말판의 자리를 ‘밭’으로 셈. 낱말 풀이는 이 쓰임에서 풀어 씀"},
-  {"claim": "도는 돼지, 개는 개, 걸은 양, 윷은 소, 모는 말이라고 한다(여러 설 가운데 하나)", "url": "https://encykorea.aks.ac.kr/Article/E0042794", "note": "같은 글: “도는 돼지［豚］를, 개는 개［犬］를, 걸은 양(羊)을, 윷은 소［牛］를, 모는 말［馬］을 가리킨 말이다.” 걸을 코끼리(김문엽)·신마(양주동)로 보는 설도 소개(집필자는 잘못으로 봄). 그래서 ‘~라고 해’로 씀"},
-  {"claim": "동물 설의 다른 갈래: 부여의 마가·우가·저가·구가와 잇는 설(보조)", "url": "https://www.khan.co.kr/article/200502101706571", "note": "경향신문: 신채호가 도는 저가, 개는 구가, 윷은 우가, 모는 마가를 표시하고 걸은 의문으로 남겨 두었다고 소개. 설이 여럿임을 보이는 보조 근거"},
-  {"claim": "큰 동물일수록 멀리 가는 셈이다(설명하는 견해)", "url": "https://encykorea.aks.ac.kr/Article/E0042794", "note": "같은 글: 몸집은 개·양·소·말 순으로 커지고, 걸음은 돼지가 한 걸음 뛸 때 말은 다섯 걸음쯤 뛴다며 이렇게 대비해 끗수를 정한 것으로 보인다고 함. 돼지는 크기 순서에 따로 들지 않으나 걸음은 가장 짧다고 함. 견해이고 앞 문장을 ‘~라고 해’로 밝혀 씀"},
-  {"claim": "걸은 옛날에 양을 부르던 말이다", "url": "https://encykorea.aks.ac.kr/Article/E0042794", "note": "같은 글: 지금의 양을 옛날에는 ‘걸’이라 했다고 설명(한자 결·갈의 음을 빌림)"},
-  {"claim": "윷판에는 밭이 스물아홉 개 있고, 말 네 개가 먼저 다 빠져나오는 편이 이긴다", "url": "https://www.mcst.go.kr/usr/child/enter/play/yutnori.jsp", "note": "‘29밭으로 구성된 말판 위에 4개의 말을 이동하여 가장 먼저 말판을 빠져나오는 편이 이긴다’. 한국민족문화대백과: “각각 4말을 가지고 29밭이 있는 윷판을 쓰는데”"}]}
+  {
+   "claim": "윷놀이는 설날부터 대보름까지 즐기던 놀이다",
+   "url": "https://encykorea.aks.ac.kr/Article/E0042794",
+   "note": "한국민족문화대백과 ‘윷놀이’: “우리 나라 설날놀이의 하나로 정월 초하루에서부터 대보름날까지 하는 것이 관례로 되어 있다.”"
+  },
+  {
+   "claim": "윷가락 네 개를 던져서 나온 모양대로 말을 옮긴다",
+   "url": "https://www.mcst.go.kr/usr/child/enter/play/yutnori.jsp",
+   "note": "문화체육관광부 어린이 놀이 안내: “윷놀이는 4개의 윷가락을 던져 얻은 끗수[도·개·걸·윷·모]에 따라 29밭으로 구성된 말판 위에 4개의 말[馬]을 이동하여”. 한국민족문화대백과도 엎어지고 젖혀진 개수로 도~모를 정한다고 함"
+  },
+  {
+   "claim": "도는 한 밭, 모는 다섯 밭을 간다(개 둘, 걸 셋, 윷 넷)",
+   "url": "https://encykorea.aks.ac.kr/Article/E0042794",
+   "note": "같은 글: 도는 한 발, 개는 두 발, 걸은 세 발, 윷은 네 발, 모는 다섯 발. 원문은 ‘발’(걸음)로 적었고 원고는 윷판의 ‘밭’으로 셈"
+  },
+  {
+   "claim": "윷판에서 말이 서는 자리를 밭이라고 한다",
+   "url": "https://www.mcst.go.kr/usr/child/enter/play/yutnori.jsp",
+   "note": "‘29밭으로 구성된 말판’ — 말판의 자리를 ‘밭’으로 셈. 낱말 풀이는 이 쓰임에서 풀어 씀"
+  },
+  {
+   "claim": "도는 돼지, 개는 개, 걸은 양, 윷은 소, 모는 말이라고 한다(여러 설 가운데 하나)",
+   "url": "https://encykorea.aks.ac.kr/Article/E0042794",
+   "note": "같은 글: “도는 돼지［豚］를, 개는 개［犬］를, 걸은 양(羊)을, 윷은 소［牛］를, 모는 말［馬］을 가리킨 말이다.” 걸을 코끼리(김문엽)·신마(양주동)로 보는 설도 소개(집필자는 잘못으로 봄). 그래서 ‘~라고 해’로 씀"
+  },
+  {
+   "claim": "동물 설의 다른 갈래: 부여의 마가·우가·저가·구가와 잇는 설(보조)",
+   "url": "https://www.khan.co.kr/article/200502101706571",
+   "note": "경향신문: 신채호가 도는 저가, 개는 구가, 윷은 우가, 모는 마가를 표시하고 걸은 의문으로 남겨 두었다고 소개. 설이 여럿임을 보이는 보조 근거"
+  },
+  {
+   "claim": "큰 동물일수록 멀리 가는 셈이다(설명하는 견해)",
+   "url": "https://encykorea.aks.ac.kr/Article/E0042794",
+   "note": "같은 글: 몸집은 개·양·소·말 순으로 커지고, 걸음은 돼지가 한 걸음 뛸 때 말은 다섯 걸음쯤 뛴다며 이렇게 대비해 끗수를 정한 것으로 보인다고 함. 돼지는 크기 순서에 따로 들지 않으나 걸음은 가장 짧다고 함. 견해이고 앞 문장을 ‘~라고 해’로 밝혀 씀"
+  },
+  {
+   "claim": "걸은 옛날에 양을 부르던 말이다",
+   "url": "https://encykorea.aks.ac.kr/Article/E0042794",
+   "note": "같은 글: 지금의 양을 옛날에는 ‘걸’이라 했다고 설명(한자 결·갈의 음을 빌림)"
+  },
+  {
+   "claim": "윷판에는 밭이 스물아홉 개 있고, 말 네 개가 먼저 다 빠져나오는 편이 이긴다",
+   "url": "https://www.mcst.go.kr/usr/child/enter/play/yutnori.jsp",
+   "note": "‘29밭으로 구성된 말판 위에 4개의 말을 이동하여 가장 먼저 말판을 빠져나오는 편이 이긴다’. 한국민족문화대백과: “각각 4말을 가지고 29밭이 있는 윷판을 쓰는데”"
+  }
+ ]
+}

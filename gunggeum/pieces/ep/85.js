@@ -8,7 +8,7 @@ EPX[85]={...{"day": "1월 12일", "topic": "문어 심장", "cat": "동물", "fi
    tx(S,1120,712,"바닷속 문어",'v22m','middle');
    let on=false;return ()=>{if(on||calm())return;on=true;loop(S,t=>P.setAttribute('transform',`translate(0,${(4*Math.sin(t*.6)).toFixed(1)})`));};}},
  scenes:[
-  {...{"k": "파란 피", "h": "문어 피는<br>파란색이다", "b": "문어 피에는 산소를 나르는 <em>구리</em> 단백질이 있어. 이 구리 때문에 피가 파랗게 보여.", "steps": ["피 보기"]},
+  {...{"k": "파란 피", "h": "문어 피는<br>파란색이다", "b": "문어 피엔 산소를 나르는 <em>구리</em>가 든 단백질이 있어. 그래서 피가 파랗게 보여.", "steps": ["피 보기"]},
    draw(S){const W=810,H=540,X=667,Y=112,im=P85(S,'art/85-s0.webp',X,Y,W,H,'m85a',.3);
     const g=grp(S,0);tx(g,X+W/2,Y+H+50,"파란 피가 흐르는 문어",'v28','middle');
     return ()=>U85(im,()=>show(g));}},
