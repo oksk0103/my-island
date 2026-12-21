@@ -1412,13 +1412,13 @@ body{ word-break: keep-all; overflow-wrap: break-word; }
       <div class="note" id="pinNote"></div>
     </form>
   </div>
-  <footer class="foot"><div class="inner"><i></i> 모르는 낱말은 눌러 보기 <b>·</b> 답은 소리로도 들려줘 <b>·</b> <span style="opacity:.6">v220</span></div></footer>
+  <footer class="foot"><div class="inner"><i></i> 모르는 낱말은 눌러 보기 <b>·</b> 답은 소리로도 들려줘 <b>·</b> <span style="opacity:.6">v222</span></div></footer>
 </div>
 
 <section class="log" id="log" hidden>
   <div class="log-in">
     <div class="log-head">
-      <h2>부모님 화면 <small style="font-size:.6em;opacity:.55;font-weight:400">v220</small></h2>
+      <h2>부모님 화면 <small style="font-size:.6em;opacity:.55;font-weight:400">v222</small></h2>
       <div class="row"><button class="chip" id="fsBtn" type="button">전체 화면으로</button><button class="chip" id="logClose" type="button">닫기</button></div>
     </div>
     <div class="card" id="installCard">
@@ -3599,7 +3599,8 @@ ${items.join('\n')}` }], { maxTokens: 2500 });
     const base = innerWidth >= 1800 && innerHeight >= 940 ? 30 : 26, over = () => body.scrollHeight > body.clientHeight + 2 || body.scrollWidth > body.clientWidth + 2;
     const tryFit = (from, to) => { for (let f = from; f >= to; f--) { art.style.setProperty('--pf', f + 'px'); if (!over()) return true; } return false; };
     art.classList.remove('scroll', 'tight'); art.classList.toggle('nopic', !art.dataset.hasimg);
-    let ok = tryFit(base, base);
+    art.classList.remove('wbot'); if (art.dataset.hasimg) { const f = $('ppPhoto'); if (f.clientHeight < f.clientWidth / 1.6 * .85) art.classList.add('wbot'); } // v222: 왼쪽 칸이 좁아 그림이 납작해지면 낱말을 본문 아래 한 줄로 내린다
+    let ok = tryFit(base + 8, base); // v222: 본문이 짧으면 글자를 키워 빈자리를 채운다(최대 +8px)
     if (!ok && art.dataset.hasimg) { art.classList.add('nopic'); ok = tryFit(base, base); }
     if (!ok) { art.classList.add('tight'); ok = tryFit(base, 24); } // 낱말 줄을 접는다(낱말은 본문에 굵게 남는다)
     if (!ok) art.classList.add('scroll');
@@ -4045,7 +4046,7 @@ ${lines.slice(-120).join('\n')}` }], { maxTokens: 600 });
   new MutationObserver(() => { const st = document.querySelector('.app').dataset.state; $('loCap').textContent = st === 'listen' ? '듣고 있어' : st === 'think' ? '생각하는 중…' : ''; }).observe(document.querySelector('.app'), { attributes: true, attributeFilter: ['data-state'] });
   // ---------- 진단 기록 (v67) ----------
   // 배터리·화면켜짐·대기화면·오류·서버 응답을 시간순으로 이 기기에 저장 (최근 400개)
-  const DIAG_KEY = 'gk-diag', BAT_KEY = 'gk-bat', APP_V = 'v220';
+  const DIAG_KEY = 'gk-diag', BAT_KEY = 'gk-bat', APP_V = 'v222';
   const pad2 = n => String(n).padStart(2, '0');
   const stamp = (t = new Date()) => `${t.getMonth() + 1}/${t.getDate()} ${pad2(t.getHours())}:${pad2(t.getMinutes())}:${pad2(t.getSeconds())}`;
   function diag(kind, msg) {
@@ -6880,6 +6881,18 @@ body[data-scr=wx] .tm-badge,body[data-theme=night] .tm-badge{background:rgb(255 
   #saver.saver.face .fc-app[data-tile="tmr"] .tt-ring .k{stroke:rgba(255,255,255,.22)}
   #saver.saver.face .fc-app[data-tile="tmr"] .tt-ring .a{stroke:#fff;stroke-linecap:round}
   #saver.saver.face .fc-app[data-tile="tmr"] .tt-n{font-size:40px;font-weight:700;color:var(--t1);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+}
+@media (min-width:900px){ /* v222: 그림이 납작해지는 화면 — 그림은 1.6:1 그대로 두고 낱말은 본문 아래 한 줄 */
+.rn-art.wbot .rn-aside{display:contents}
+.rn-art.wbot .rn-fig{grid-column:1;grid-row:3;align-self:start;width:100%;height:auto;aspect-ratio:1.6}
+.rn-art.wbot .rn-cap{grid-column:1;grid-row:3;align-self:start;margin-top:calc(var(--cA) / 1.6 + 12px) !important}
+.rn-art.wbot .rn-text{grid-row:3 / 5}
+.rn-art.wbot #ppWord{grid-column:2 / -1;grid-row:5;display:flex !important;align-items:baseline;gap:0 28px;margin-top:14px !important;padding-top:0 !important;border-top:0 !important} /* 선은 더하지 않는다(v177) */
+.rn-art.wbot #ppWord[hidden]{display:none !important}
+.rn-art.wbot #ppWord > .rn-lab{margin:0 !important;white-space:nowrap}
+.rn-art.wbot .rn-word .rn-w{flex-wrap:nowrap !important}
+.rn-art.wbot .rn-word .rn-w > b{flex:0 0 auto !important;font-size:38px !important}
+.rn-art.wbot .rn-word > p{margin:0 !important;padding:0 !important;border:0 !important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 }
 </style>
 <script>

@@ -99,8 +99,8 @@ async function newsTests(b) {
   ok('본문 낱말은 굵은 글자(mark)', await p.evaluate(() => { const m = document.querySelector('#ppBody mark'); return !!m && +getComputedStyle(m).fontWeight >= 700 && getComputedStyle(m).backgroundColor === 'rgba(0, 0, 0, 0)'; }));
   ok('낱말 상자에 한자', await p.evaluate(() => document.querySelectorAll('#ppWord .rn-w span i').length >= 2));
   { const q = await p.evaluate(() => { const R = e => e.getBoundingClientRect(), w = document.querySelector('#ppWord .rn-w'), b = R(w.querySelector('b')), i = R(w.querySelector('span i')), sm = R(w.querySelector('span small')), m = R(document.getElementById('ppM')), hb = getComputedStyle(document.getElementById('ppHome')), nm = getComputedStyle(document.querySelector('.rn-phead .rn-name')), ph = R(document.querySelector('.rn-phead')), nr = R(document.querySelector('.rn-phead .rn-name'));
-      return { rows: b.bottom <= i.top + 2 && i.bottom <= m.top + 2, side: sm.left >= i.right, pill: hb.backgroundColor, name: parseFloat(nm.fontSize), gap: Math.round(ph.bottom - nr.bottom) }; });
-    ok('v168 낱말 칸: 낱말 → 한자(훈·음은 글자 옆) → 뜻 세 줄, 겹치지 않음', q.rows && q.side, q);
+      const one = document.getElementById('ppArt').classList.contains('wbot'); return { one, rows: one ? b.right <= i.left && sm.right <= m.left + 2 && Math.abs(b.bottom - m.bottom) < 24 : b.bottom <= i.top + 2 && i.bottom <= m.top + 2, side: sm.left >= i.right, pill: hb.backgroundColor, name: parseFloat(nm.fontSize), gap: Math.round(ph.bottom - nr.bottom) }; });
+    ok('v168 낱말 칸: 낱말 → 한자(훈·음은 글자 옆) → 뜻 세 줄(v222: 그림이 납작해질 화면은 본문 아래 한 줄), 겹치지 않음', q.rows && q.side, q);
     ok('v168 신문 지면: 홈 단추에 흰 채움 없음, 제호 40이 괘선 가까이(16 이하)', q.pill === 'rgba(0, 0, 0, 0)' && q.name === 40 && q.gap <= 16, q); }
   { const n = await p.evaluate(() => { let k = 0; for (const e of document.querySelectorAll('#paper *')) { const c = getComputedStyle(e); if (c.display === 'none' || c.visibility === 'hidden' || !e.getBoundingClientRect().width) continue; for (const sd of ['Top', 'Right', 'Bottom', 'Left']) if (parseFloat(c['border' + sd + 'Width']) > 0 && c['border' + sd + 'Style'] !== 'none' && c['border' + sd + 'Color'] !== 'rgba(0, 0, 0, 0)') k++; if (c.columnRuleStyle && c.columnRuleStyle !== 'none' && parseFloat(c.columnRuleWidth) > 0) k++; for (const ps of ['::before', '::after']) { const q = getComputedStyle(e, ps); if (q.content !== 'none' && q.display !== 'none' && ((parseFloat(q.width) <= 4 && parseFloat(q.height) > 40) || (parseFloat(q.height) <= 6 && parseFloat(q.width) > 40)) && q.backgroundColor !== 'rgba(0, 0, 0, 0)') k++; } } return k; });
     ok('v177 신문 기사 지면: 선은 머리줄 아래 한 줄뿐(선이 많아 피곤하다는 피드백)', n === 1, n); }
@@ -1001,6 +1001,15 @@ async function newsTests(b) {
       await tapSel(p, '#fcTmr'); s = await tm(p); ok('v218 기준5 이어진 타이머 화면', s.pg === 'tm' && /^[78]:\d\d$/.test(s.num), s); await p.context().close(); }
     { const p = await open(b, { time: T0, pre: async p => p.addInitScript(() => { if (!localStorage.getItem('gk-t-once')) { localStorage.setItem('gk-t-once', '1'); localStorage.setItem('gk-timer', JSON.stringify({ total: 600e3, end: new Date('2026-12-07T16:15:00+09:00').getTime(), paused: null, done: 0 })); } }) });
       const s = await tm(p); ok('v218 꺼진 사이 끝난 타이머 → 소리 없이 끝 화면', s.done && s.pg === 'tm' && s.chimes === 0, s); await p.context().close(); }
+  }
+  // ---------- v222: 짧은 기사도 지면이 비지 않게 — 글자를 키우고, 그림은 납작해지지 않게 ----------
+  for (const [w, h] of [[1600, 722], [1600, 820]]) {
+    const sh = fakeNews(); sh.articles.forEach(a => { a.body = String(a.body).slice(0, 200); });
+    p = await openNews(b, { w, h, news: sh }); await p.front(); await p.tap('#rnFront [data-rn="art"][data-i="0"]'); await p.adv(1200);
+    const q = await p.evaluate(() => { const a = document.getElementById('ppArt'), f = document.getElementById('ppPhoto'), t = document.getElementById('ppBody'), wd = document.getElementById('ppWord');
+      return { pf: parseFloat(getComputedStyle(a).getPropertyValue('--pf')), r: f.clientWidth / Math.max(1, f.clientHeight), pic: !a.classList.contains('nopic'), over: t.scrollHeight > t.clientHeight + 2 || t.scrollWidth > t.clientWidth + 2, word: wd.offsetHeight > 0, scroll: a.classList.contains('scroll') }; });
+    ok(`v222 ${w}x${h} 짧은 기사: 글자가 기본보다 크고(26 초과) 그림은 1.6:1 그대로, 넘침 없음, 낱말 보임`, q.pf > 26 && q.pic && Math.abs(q.r - 1.6) < .1 && !q.over && q.word && !q.scroll, q);
+    await p.context().close();
   }
   // ---------- v219: 표지에 그날 그림 · 지난 호는 표지에 걸지 않음 · 크리스마스 철(12/1~12/25) ----------
   {
