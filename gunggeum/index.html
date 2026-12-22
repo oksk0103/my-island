@@ -2547,10 +2547,13 @@ ${items.join('\n')}` }], { maxTokens: 2500 });
   }
   // ---------- v219: 크리스마스 철 — 12월 1~25일. 날짜로만 켜지고 26일 0시에 저절로 꺼진다(남는 상태 없음) ----------
   const xmasLeft = () => { const d = new Date(); return settings.season !== 'off' && d.getMonth() === 11 && d.getDate() <= 25 ? 25 - d.getDate() : -1; };
+  const newYearSeason = () => { if (settings.season === 'off') return ''; const m = new Date().getMonth(); return m === 0 ? 'jan' : m === 1 ? 'feb' : ''; }; // v221
   const KNUM = ['', '한', '두', '세', '네', '다섯', '여섯', '일곱', '여덟', '아홉', '열', '열한', '열두', '열세', '열네', '열다섯', '열여섯', '열일곱', '열여덟', '열아홉', '스무', '스물한', '스물두', '스물세', '스물네'];
   function xmasPaint() {
     const n = xmasLeft(), pc = $('xmPc'); if (!pc) return;
-    if (n < 0) { if (saverEl.dataset.season) { delete saverEl.dataset.season; pc.hidden = true; $('xmSnow').innerHTML = ''; } return; }
+    const ny = newYearSeason(); // v221: 1월 양띠 · 2월 설날 — 바탕 그림만 바뀌고 남은 날 세기는 없다(부모: 필요 없음)
+    if (n < 0) { if (ny) { if (saverEl.dataset.season !== ny) { saverEl.dataset.season = ny; pc.hidden = true; $('xmSnow').innerHTML = ''; } return; }
+      if (saverEl.dataset.season) { delete saverEl.dataset.season; pc.hidden = true; $('xmSnow').innerHTML = ''; } return; }
     saverEl.dataset.season = 'xmas';
     const sn = $('xmSnow'); if (!sn.firstChild) { let h = '', z = 7; const r = () => (z = (z * 16807) % 2147483647) / 2147483647;
       for (let i = 0; i < 26; i++) h += `<i style="left:${(r() * 100).toFixed(1)}%;--s:${(5 + r() * 6).toFixed(1)}px;--o:${(.2 + r() * .32).toFixed(2)};--d:${(22 + r() * 26).toFixed(0)}s;--w:${(-r() * 48).toFixed(0)}s;--x:${(r() * 60 - 30).toFixed(0)}px"></i>`; sn.innerHTML = h; }
@@ -6836,6 +6839,18 @@ html[data-ds="night"] #saver.saver.face[data-season="xmas"] .xm-snow{opacity:.4}
 .xm-tx b{font:700 56px/68px var(--ds-buri, "MaruBuri", serif);letter-spacing:-.03em;color:#fff;white-space:nowrap;text-shadow:0 2px 16px rgba(6,12,30,.6)}
 .xm-tx b.s{font-size:46px;line-height:60px}
 html[data-ds="night"] #saver.saver.face[data-season="xmas"] .xm-tx{opacity:.82}
+
+/* ===== v221: 1월(양띠, bg/ny-jan.jpg)·2월(설날 까치설, bg/ny-feb.jpg) ===== 둘 다 Figma 종이 공예 그림, 부모가 고름. 크리스마스와 같은 판·막 구조, 눈송이·남은 날 글자 없음.
+   그림은 할 일 아래 빈 자리에 양(1월)·감나무와 양(2월)이 오도록 자리를 잡았다(1600×820 기준을 vw 로). */
+#saver.saver.face:is([data-season="jan"],[data-season="feb"]){--xmv:rgba(16,26,60,.06);--xmg:rgba(26,40,84,.80);--xmc:#C9D3DD}
+html[data-ds="day"] #saver.saver.face:is([data-season="jan"],[data-season="feb"]){--xmv:rgba(14,22,54,.14);--xmg:rgba(22,35,76,.82);--xmc:#B7C2CF}
+html[data-ds="eve"] #saver.saver.face:is([data-season="jan"],[data-season="feb"]){--xmv:rgba(10,16,42,.40);--xmg:rgba(15,24,58,.84);--xmc:#5A6478}
+html[data-ds="night"] #saver.saver.face:is([data-season="jan"],[data-season="feb"]){--xmv:rgba(3,6,18,.74);--xmg:rgba(5,10,28,.86);--xmc:#070C1D}
+#saver.saver.face:is([data-season="jan"],[data-season="feb"]),#saver.saver.face:is([data-season="jan"],[data-season="feb"]) .sv-face{background-color:var(--xmc) !important}
+#saver.saver.face[data-season="jan"] .sv-face::before{background:linear-gradient(var(--xmv),var(--xmv)),url('bg/ny-jan.jpg') -0.275vw -7.328vw / 107.5vw auto no-repeat var(--xmc) !important}
+#saver.saver.face[data-season="feb"] .sv-face::before{background:linear-gradient(var(--xmv),var(--xmv)),url('bg/ny-feb.jpg') -9.375vw -8.682vw / 109.375vw auto no-repeat var(--xmc) !important}
+#saver.saver.face:is([data-season="jan"],[data-season="feb"]) .fc-t:not(.fc-wx){background-color:var(--xmg) !important}
+#saver.saver.face:is([data-season="jan"],[data-season="feb"]) .fc-feat{background-color:color-mix(in srgb,var(--xmg) 55%,#1B2B57) !important}
 </style>
 <style id="tm218">
 /* ===== v218 타이머: 고르기(tmp, 밝은 안쪽 화면) · 도는 중·끝(tm, 홈과 같은 파란 바탕) ===== */

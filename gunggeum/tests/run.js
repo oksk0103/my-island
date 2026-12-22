@@ -1033,6 +1033,13 @@ async function newsTests(b) {
       p = await open(b, { time: t, settings: { season: 'auto' } }); await p.saver(); s = await cov(p); ok(`v219 ${t.slice(5, 10)} 철: ${want || '평소'}`, s.season === want && s.pc === !!want && (!want || (s.tx === tx && s.flakes === 26)) && (want || s.flakes === 0), s); await p.context().close(); }
     p = await open(b, { time: '2026-12-18T07:20' }); await p.saver(); s = await cov(p); ok('v219 설정 season=off 면 12월에도 평소 화면', s.season === '' && !s.pc && s.flakes === 0, s); await p.context().close();
     p = await open(b, { time: '2026-12-25T23:58', settings: { season: 'auto' } }); await p.saver(); s = await cov(p); await p.jump(4 * 60e3); await p.adv(3000); const s2 = await cov(p); ok('v219 12월 26일 0시에 저절로 평소 화면', s.season === 'xmas' && s2.season === '' && !s2.pc && s2.flakes === 0, [s, s2]); await p.context().close();
+    { const bgImg = p => p.evaluate(() => getComputedStyle(document.getElementById('svFace'), '::before').backgroundImage);
+      for (const [t, want] of [['2027-01-01T07:20', 'jan'], ['2027-01-31T21:30', 'jan'], ['2027-02-01T07:20', 'feb'], ['2027-02-28T19:00', 'feb'], ['2027-03-01T07:20', '']]) {
+        p = await open(b, { time: t, settings: { season: 'auto' } }); await p.saver(); s = await cov(p); const bi = await bgImg(p);
+        ok(`v221 ${t.slice(0, 10)} 철: ${want || '평소'} (남은 날 글자·눈송이 없음)`, s.season === want && !s.pc && s.flakes === 0 && (!want || bi.includes('ny-' + want + '.jpg')), [s, bi]); await p.context().close(); }
+      p = await open(b, { time: '2027-01-10T07:20' }); await p.saver(); s = await cov(p); ok('v221 설정 season=off 면 1월에도 평소 화면', s.season === '' && !s.pc, s); await p.context().close();
+      p = await open(b, { time: '2027-01-31T23:58', settings: { season: 'auto' } }); await p.saver(); s = await cov(p); await p.jump(4 * 60e3); await p.adv(3000); const s2 = await cov(p); ok('v221 2월 1일 0시에 1월 그림에서 2월 그림으로', s.season === 'jan' && s2.season === 'feb', [s, s2]); await p.context().close();
+      p = await open(b, { time: '2026-12-25T23:58', settings: { season: 'auto' } }); await p.saver(); await p.jump(4 * 60e3); await p.adv(3000); s = await cov(p); ok('v221 12월 26일은 크리스마스도 새해도 아닌 평소 화면', s.season === '' && s.flakes === 0, s); await p.context().close(); }
     p = await open(b, { time: '2026-12-18T07:20', settings: { season: 'auto' }, pre: async p => p.addInitScript(() => localStorage.setItem('gk-todo', JSON.stringify({ items: [1, 2, 3, 4].map(i => ({ id: 't' + i, text: '할 일 ' + i, due: '2026-12-18', done: false, at: 1 })) }))) }); await p.saver(); s = await cov(p); ok('v219 할 일이 길어 자리가 없으면 트리를 그리지 않음(철 바탕은 그대로)', s.season === 'xmas' && !s.pc, s); await p.context().close();
   }
   await newsTests(b);
