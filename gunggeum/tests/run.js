@@ -1003,7 +1003,7 @@ async function newsTests(b) {
       const s = await tm(p); ok('v218 꺼진 사이 끝난 타이머 → 소리 없이 끝 화면', s.done && s.pg === 'tm' && s.chimes === 0, s); await p.context().close(); }
   }
   // ---------- v223: 밤 대기화면은 요일마다 다른 그림 — 새벽에는 잠든 날(전날)의 그림 ----------
-  for (const [t, wd] of [['2026-12-28T22:40', '1'], ['2026-12-29T02:10', '1'], ['2027-01-02T23:00', '6'], ['2027-01-03T21:30', '0']]) {
+  for (const [t, wd] of [['2026-12-28T22:40', '1'], ['2026-12-29T02:10', '1'], ['2027-01-02T23:00', '6'], ['2027-01-03T22:30', '0']]) {
     p = await open(b, { time: t, read: t.slice(0, 10), settings: { nightScr: 'on', season: 'off' } }); await p.saver(); await p.adv(1500);
     const q = await p.evaluate(() => { const s = document.getElementById('saver'); return { night: s.classList.contains('night'), wd: s.dataset.nwd, bg: getComputedStyle(s).backgroundImage }; });
     ok(`v223 ${t} 밤 화면 그림은 night-${wd}`, q.night && q.wd === wd && q.bg.includes(`bg/night-${wd}.jpg`), q);
