@@ -1258,6 +1258,15 @@ body{ word-break: keep-all; overflow-wrap: break-word; }
 /* 밤 화면(잠자는 시각~아침 7시): 저녁 화면과 같은 자리·같은 글꼴, 따뜻하고 아주 어두운 색 */
 @media (min-width: 900px) {
   #saver.saver.night:not(.dawn){ background: #070B18; }
+  /* v223: 밤 대기화면 요일 그림(종이 공예, 오른쪽) — 시계 쪽은 더 어둡게 덮는다. 동트는 때(.dawn)는 그대로 */
+  #saver.saver.night:not(.dawn)[data-nwd]{ background: linear-gradient(90deg, rgba(3,5,11,.6), rgba(3,5,11,.3) 55%, rgba(3,5,11,.3)), var(--nbg, none) center 40% / cover no-repeat, #070B18; }
+  #saver.saver.night[data-nwd="0"]{ --nbg: url('bg/night-0.jpg'); }
+  #saver.saver.night[data-nwd="1"]{ --nbg: url('bg/night-1.jpg'); }
+  #saver.saver.night[data-nwd="2"]{ --nbg: url('bg/night-2.jpg'); }
+  #saver.saver.night[data-nwd="3"]{ --nbg: url('bg/night-3.jpg'); }
+  #saver.saver.night[data-nwd="4"]{ --nbg: url('bg/night-4.jpg'); }
+  #saver.saver.night[data-nwd="5"]{ --nbg: url('bg/night-5.jpg'); }
+  #saver.saver.night[data-nwd="6"]{ --nbg: url('bg/night-6.jpg'); }
   #saver.saver.night .sv-inner{ align-items: flex-start; justify-content: flex-start; padding: 5.1vw 0 0 5.25vw; }
   #saver.saver.night .sv-date{ align-items: flex-start; }
   #saver.saver.night .sv-time{ font-size: 9.4vw; font-weight: 300; line-height: 1; }
@@ -1412,13 +1421,13 @@ body{ word-break: keep-all; overflow-wrap: break-word; }
       <div class="note" id="pinNote"></div>
     </form>
   </div>
-  <footer class="foot"><div class="inner"><i></i> 모르는 낱말은 눌러 보기 <b>·</b> 답은 소리로도 들려줘 <b>·</b> <span style="opacity:.6">v222</span></div></footer>
+  <footer class="foot"><div class="inner"><i></i> 모르는 낱말은 눌러 보기 <b>·</b> 답은 소리로도 들려줘 <b>·</b> <span style="opacity:.6">v223</span></div></footer>
 </div>
 
 <section class="log" id="log" hidden>
   <div class="log-in">
     <div class="log-head">
-      <h2>부모님 화면 <small style="font-size:.6em;opacity:.55;font-weight:400">v222</small></h2>
+      <h2>부모님 화면 <small style="font-size:.6em;opacity:.55;font-weight:400">v223</small></h2>
       <div class="row"><button class="chip" id="fsBtn" type="button">전체 화면으로</button><button class="chip" id="logClose" type="button">닫기</button></div>
     </div>
     <div class="card" id="installCard">
@@ -2292,6 +2301,7 @@ ${items.join('\n')}` }], { maxTokens: 2500 });
     const line = (LS.get(LINES_KEY, {})[k]) || fallbackLine(d.getHours(), d.getMinutes());
     const [bodyTxt, attr] = line.split(/\s+—\s+(?=[^—]+$)/);
     $('svLine').innerHTML = bodyTxt.replace(/</g, '&lt;').replace(/《([^》]+)》/g, '<b>$1</b>') + (attr ? `<span class="sv-attr">— ${attr.replace(/</g, '&lt;')}</span>` : '');
+    saverEl.dataset.nwd = String(new Date(d.getTime() - 12 * 3600e3).getDay()); // v223: 밤 그림은 잠드는 날의 요일로(새벽 2시에도 전날 그림)
     $('svDow').textContent = DAYS[d.getDay()] + '요일'; $('svMon').textContent = (d.getMonth() + 1) + '월'; $('svDay').textContent = d.getDate() + '일'; $('svTime').innerHTML = `<small>${saverEl.classList.contains('night') ? (d.getHours() >= 18 || d.getHours() < 4 ? '밤' : d.getHours() < 6 ? '새벽' : '아침') : ampm(d.getHours())}</small>${d.getHours() % 12 || 12}:${String(d.getMinutes()).padStart(2, '0')}`;
     if ((!wxCache || Date.now() - wxAt > 20 * 60e3) && Date.now() - wxTryAt > 3 * 60e3) { // 대기화면에 있는 동안에도 날씨를 계속 새로 받음 (실패하면 3분 뒤 다시)
       wxTryAt = Date.now(); fetchWeather().then(() => { if (!saverEl.hidden) renderSaver(); }).catch(e => diag('err', '대기화면 날씨 못 받음: ' + (e.message || e)));
@@ -4046,7 +4056,7 @@ ${lines.slice(-120).join('\n')}` }], { maxTokens: 600 });
   new MutationObserver(() => { const st = document.querySelector('.app').dataset.state; $('loCap').textContent = st === 'listen' ? '듣고 있어' : st === 'think' ? '생각하는 중…' : ''; }).observe(document.querySelector('.app'), { attributes: true, attributeFilter: ['data-state'] });
   // ---------- 진단 기록 (v67) ----------
   // 배터리·화면켜짐·대기화면·오류·서버 응답을 시간순으로 이 기기에 저장 (최근 400개)
-  const DIAG_KEY = 'gk-diag', BAT_KEY = 'gk-bat', APP_V = 'v222';
+  const DIAG_KEY = 'gk-diag', BAT_KEY = 'gk-bat', APP_V = 'v223';
   const pad2 = n => String(n).padStart(2, '0');
   const stamp = (t = new Date()) => `${t.getMonth() + 1}/${t.getDate()} ${pad2(t.getHours())}:${pad2(t.getMinutes())}:${pad2(t.getSeconds())}`;
   function diag(kind, msg) {
