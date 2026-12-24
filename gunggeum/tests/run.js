@@ -191,7 +191,8 @@ async function newsTests(b) {
   const swipe = async dir => { const x = dir > 0 ? 1100 : 500; await p.mouse.move(x, 400); await p.mouse.down(); await p.mouse.move(x - dir * 150, 405, { steps: 4 }); await p.mouse.move(x - dir * 300, 410, { steps: 4 }); await p.mouse.up(); await p.adv(1500); };
   s = await p.st(); ok('처음: 위젯 면', s.saver === 'face', s.saver);
   await swipe(1); s = await p.st(); ok('밀기 → 달력', /\bcal\b/.test(s.saver), s.saver);
-  ok('달력에 오늘 표시와 큰 날짜', await p.evaluate(() => { const t = document.querySelectorAll('#cqGrid span.t'), n = String(new Date().getDate()); return t.length === 1 && t[0].textContent.trim() === n && document.querySelector('#agTtl b').textContent === n && document.querySelectorAll('#cqGrid > span').length % 7 === 0; }));
+  // 공휴일에는 칸에 이름(성탄절 등)이 같이 들어가므로 날짜 숫자(b)만 견준다 (제35호 발행일에 걸림)
+  ok('달력에 오늘 표시와 큰 날짜', await p.evaluate(() => { const t = document.querySelectorAll('#cqGrid span.t'), n = String(new Date().getDate()); return t.length === 1 && t[0].querySelector('b').textContent.trim() === n && document.querySelector('#agTtl b').textContent === n && document.querySelectorAll('#cqGrid > span').length % 7 === 0; }));
   await swipe(1); s = await p.st(); ok('밀기 → 신문 1면', s.saver === 'has-paper paper-hero rnp', s.saver);
   await swipe(1); s = await p.st(); ok('밀기 → 다시 위젯 면 (예전 밤하늘은 넘기기에서 뺌, v178)', s.saver === 'face', s.saver);
   await swipe(1); await swipe(1); await p.mouse.click(800, 520); await p.adv(1500); s = await p.st(); ok('신문을 누르면 신문이 열림', !s.saver && s.paper, s);
