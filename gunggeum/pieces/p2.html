@@ -204,7 +204,25 @@ body.v2 #end .top30{font-size:34px;line-height:1.4;word-break:keep-all}
 body.v2 #end .main h2{font-size:52px;line-height:1.2}
 body.v2.port #end .top30{font-size:42px}
 body.v2.port #end .main h2{font-size:64px}
-@media (prefers-reduced-motion: reduce){body.v2 .scr .L{transform:none;transition:none}}
+/* v226: 읽은 것 하나만 — 보기 셋 가운데 고르기. 맞히면 그 보기만 앰버로 차고, 틀린 보기는 흐려지며 답이 나오는 장으로 가는 길을 준다 */
+body.v2 #quiz .L{top:150px;bottom:auto;width:1160px;display:block;padding-top:0}
+body.v2 #quiz h2{font-size:52px;line-height:1.25;word-break:keep-all;margin:0 0 44px}
+.qz{display:grid;gap:16px;width:820px;max-width:100%}
+.qz button{min-height:84px;padding:12px 40px;border-radius:42px;border:1.5px solid rgba(243,233,210,.38);background:rgba(255,255,255,.04);color:#F3E9D2;font:inherit;font-size:34px;font-weight:600;line-height:1.3;text-align:left;word-break:keep-all;cursor:pointer;transition:opacity .25s ease,background .25s ease,border-color .25s ease,transform .15s ease}
+.qz button:active{transform:scale(.985)}
+.qz button.no{opacity:.3;border-style:dashed;cursor:default}
+.qz button.ok{background:#E9B872;border-color:#E9B872;color:#0C1630}
+.qz.done button:not(.ok){opacity:.3}
+.qz.nudge{animation:qzN .32s ease}
+@keyframes qzN{25%{transform:translateX(-8px)}60%{transform:translateX(8px)}}
+.qzM{min-height:44px;margin:30px 0 0;font-size:28px;line-height:1.5;color:rgba(243,233,210,.78)}
+.qzM button{border:0;background:none;color:#F3E9D2;font:inherit;font-weight:600;text-decoration:underline;text-underline-offset:7px;padding:8px 0;margin-left:14px;cursor:pointer}
+#next.wait{opacity:.35}
+body.v2.port #quiz h2{font-size:64px;margin-bottom:56px}
+body.v2.port .qz{width:100%;gap:24px}
+body.v2.port .qz button{min-height:124px;border-radius:62px;font-size:40px;padding:18px 48px}
+body.v2.port .qzM{font-size:34px}
+@media (prefers-reduced-motion: reduce){body.v2 .scr .L{transform:none;transition:none}.qz.nudge{animation:none}}
 </style>
 </head>
 <body>
@@ -226,6 +244,11 @@ body.v2.port #end .main h2{font-size:64px}
 <section class="scr" id="sum" data-k="sum">
   <div class="L"><div class="k"><b>정리</b>세 줄로</div><ol class="sum" id="sumList"></ol></div>
   <div class="words" id="words"></div>
+</section>
+
+<section class="scr" id="quiz" data-k="quiz">
+  <div class="L"><div class="k"><b>읽은 것</b>하나만</div><h2 id="qzQ"></h2>
+    <div class="qz" id="qzO"></div><p class="qzM" id="qzM" aria-live="polite"></p></div>
 </section>
 
 <section class="scr" id="end" data-k="end">
@@ -1238,7 +1261,7 @@ const tick=()=>{const d=new Date(),h=d.getHours();$('clock').innerHTML=`<small>$
 </script>
 <script type="text/plain" id="mainJs">
 const P=new URLSearchParams(location.search),EN=+P.get('ep')||1,EI=Math.max(1,Math.min(EP.length,EN))-1;
-let E=EPX[EN]||EP[EI],cur=0;const V2=E.frame==='v2',VB=V2?'0 0 1600 820':'0 0 792 540';if(V2)document.body.classList.add('v2');const ORDER=['cover','s0','s1','s2','sum','end'],stepsDone={},runners={};let coverPlay=null;
+let E=EPX[EN]||EP[EI],cur=0;const V2=E.frame==='v2',VB=V2?'0 0 1600 820':'0 0 792 540';if(V2)document.body.classList.add('v2');const QZ1=(window.QZ&&window.QZ[EN])||null,ORDER=QZ1?['cover','s0','s1','s2','sum','quiz','end']:['cover','s0','s1','s2','sum','end'],stepsDone={},runners={};let coverPlay=null;
 window.__piece={id:EN,topic:E.topic};if(V2&&E.field!=='과학')document.body.classList.add('story');
 const dots=$('dots');ORDER.forEach(()=>dots.appendChild(document.createElement('i')));
 function clear(x){while(x.firstChild)x.removeChild(x.firstChild);}
@@ -1246,13 +1269,21 @@ $('ttl').textContent=E.field==='과학'?'오늘의 과학':'오늘의 이야기'
 E.scenes.forEach((sc,j)=>{const x=$('s'+j);x.innerHTML=`<div class="L"><div class="k"><b>${j+1}</b>${sc.k}</div><h2>${sc.h}</h2><p class="b">${sc.b}</p></div><div class="tile"><svg viewBox="${VB}"></svg></div>`;runners['s'+j]={steps:sc.steps,run:sc.draw(x.querySelector('svg'))};});
 $('sumList').innerHTML=E.sum.lines.map(l=>`<li>${l}</li>`).join('');$('words').innerHTML=E.sum.words.map(([a,b])=>`<div class="word"><b>${a}</b><span>${b}</span></div>`).join('');
 $('rcQ').textContent=E.end.q;$('rcA').textContent=E.end.a;$('endH').innerHTML=E.end.h;const rev=E.end.draw($('endSvg'));runners.end={steps:['답 보기',E.end.btn],run:i=>i===0?$('rcA').classList.add('show'):rev()};
+/* v226: 읽은 것 하나만. 맞혀야 다음 장(마무리)으로 간다 — 마무리에 닿아야 앱이 '다 봤다'로 친다. 틀려도 횟수 제한 없이 그 장을 다시 보고 올 수 있다 */
+let qzOk=!QZ1;
+if(QZ1){$('qzQ').textContent=QZ1.q;const ord=[[0,1,2],[1,0,2],[2,1,0],[0,2,1],[1,2,0],[2,0,1]][(((EN*40503)%65536)>>4)%6];/* 편 번호로 정한 순서 — 바른 답 자리가 날마다 달라지게 */
+ ord.forEach(ix=>{const b=document.createElement('button');b.type='button';b.textContent=QZ1.o[ix];b.dataset.ix=ix;
+  b.onclick=()=>{if(qzOk||b.disabled)return;
+   if(ix===0){qzOk=true;b.classList.add('ok');$('qzO').classList.add('done');$('qzM').textContent='맞아.';refresh();}
+   else{b.classList.add('no');b.disabled=true;const at=Math.max(0,Math.min(2,QZ1.at|0));$('qzM').innerHTML='그 답은 아니야.<button type="button" id="qzGo">'+(at+1)+'번째 장 다시 보기</button>';$('qzGo').onclick=()=>go(ORDER.indexOf('s'+at));}};
+  $('qzO').appendChild(b);});}
 const ARW='<svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>';
 const nextStep=k=>{const r=runners[k];return r?r.steps[stepsDone[k]||0]||null:null;};
-function refresh(){const k=ORDER[cur],s=nextStep(k);ORDER.forEach(q=>{const r=runners[q],e=$(q);if(e)e.classList.toggle('did',!r||!(r.steps&&r.steps.length)||(stepsDone[q]||0)>0);});$('next').innerHTML=(s||(k==='end'?'다 봤어':'다음'))+ARW;$('next').classList.toggle('doit',!!s);}
+function refresh(){const k=ORDER[cur],s=nextStep(k);ORDER.forEach(q=>{const r=runners[q],e=$(q);if(e)e.classList.toggle('did',!r||!(r.steps&&r.steps.length)||(stepsDone[q]||0)>0);});$('next').innerHTML=(s||(k==='end'?'다 봤어':'다음'))+ARW;$('next').classList.toggle('doit',!!s);$('next').classList.toggle('wait',k==='quiz'&&!qzOk);}
 function go(i){i=Math.max(0,Math.min(ORDER.length-1,i));cur=i;const k=ORDER[i];document.querySelectorAll('.scr').forEach(x=>x.classList.toggle('on',x.dataset.k===k));
   [...dots.children].forEach((d,j)=>d.classList.toggle('on',j===i));if(k==='end')try{parent.postMessage({gk:'piece-end'},'*');}catch(e){}$('back').style.visibility=k==='cover'?'hidden':'visible';if(k==='cover'&&coverPlay)coverPlay();refresh();}
 function doStep(){const k=ORDER[cur],s=nextStep(k);if(!s)return false;const n=stepsDone[k]||0;stepsDone[k]=n+1;runners[k].run(n);refresh();return true;}
-function primary(){if(BUSY>0)return;if(doStep())return;if(ORDER[cur]==='end')return closeMe();go(cur+1);}
+function primary(){if(BUSY>0)return;if(ORDER[cur]==='quiz'&&!qzOk){const o=$('qzO');o.classList.remove('nudge');void o.offsetWidth;o.classList.add('nudge');if(!$('qzGo'))$('qzM').textContent='셋 가운데 하나를 골라 봐.';return;}if(doStep())return;if(ORDER[cur]==='end')return closeMe();go(cur+1);}
 $('logo').onclick=closeMe;$('next').onclick=primary;$('back').onclick=()=>go(cur-1);$('cvTile').onclick=()=>coverPlay&&coverPlay();
 addEventListener('keydown',e=>{if(e.repeat)return;
   if(['ArrowRight','PageDown',' ','Enter','ArrowDown'].includes(e.key)){e.preventDefault();primary();}
@@ -1261,6 +1292,7 @@ addEventListener('keydown',e=>{if(e.repeat)return;
 go(0);
 document.body.classList.add('on'); // v182: 다 그린 뒤에만 보이게
 </script>
+<script src="quiz.js?q=226"></script>
 <script>
 /* v180: 편 파일(ep/NN.js)을 다 받은 뒤에만 화면을 그린다. 못 받으면 예전 틀(미색 바탕에 남색 상자)로 떨어지지 않고, 두 번 다시 받아 본 뒤 조용히 알리고 앱의 진단 기록에 까닭을 남긴다. */
 (()=>{const q=new URLSearchParams(location.search),n=+q.get('ep')||0,want=q.get('v')==='2'&&n>0;

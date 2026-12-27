@@ -181,7 +181,16 @@ async function gameTests(b) {
   await p.click('#fcFeat [data-cv="piece"]'); await p.adv(1500); { const bx = await p.locator('#fcFeat').boundingBox(); await p.mouse.click(bx.x + 200, bx.y + bx.height / 2); await p.adv(3000); }
   { const f = p.frames().find(f => /p2\.html/.test(f.url())); let mid = null;
     if (f) { await f.waitForFunction(() => document.body.classList.contains('on'), null, { timeout: 8000 }).catch(() => {}); for (let i = 0; i < 3; i++) { await f.evaluate(() => document.getElementById('next').click()); await p.adv(1500); } mid = await p.evaluate(() => JSON.parse(localStorage.getItem('gk-seen') || '{}'));
-      for (let i = 0; i < 40; i++) { const end = await f.evaluate(() => { const on = document.querySelector('.scr.on'); if (on && on.dataset.k === 'end') return true; document.getElementById('next').click(); return false; }).catch(() => true); await p.adv(1300); if (end) break; } }
+      // v226: '읽은 것 하나만' — 다음으로는 못 넘어가고, 틀리면 그 장으로 돌아갔다 와서 다시 고른다
+      const K = () => f.evaluate(() => document.querySelector('.scr.on').dataset.k), seenNow = () => p.evaluate(() => JSON.parse(localStorage.getItem('gk-seen') || '{}'));
+      let hadQuiz = false, blocked = null, afterWrong = null, jumped = null;
+      for (let i = 0; i < 60; i++) { const k = await K().catch(() => 'end'); if (k === 'end') break;
+        if (k === 'quiz') { if (!hadQuiz) { hadQuiz = true; await f.evaluate(() => document.getElementById('next').click()); await p.adv(900); blocked = (await K()) === 'quiz' && await f.evaluate(() => document.getElementById('next').classList.contains('wait'));
+            await f.evaluate(() => document.querySelector('#qzO button:not([data-ix="0"])').click()); await p.adv(600); afterWrong = { seen: !!(await seenNow()).story, k: await K(), link: await f.evaluate(() => !!document.getElementById('qzGo')) };
+            await f.evaluate(() => document.getElementById('qzGo').click()); await p.adv(1300); jumped = await K(); continue; }
+          await f.evaluate(() => document.querySelector('#qzO button[data-ix="0"]').click()); await p.adv(600); }
+        await f.evaluate(() => document.getElementById('next').click()); await p.adv(1300); }
+      if (hadQuiz) ok('v226 읽은 것 하나만: 안 고르면 못 넘어가고, 틀리면 다 본 것이 아니며 답이 나오는 장으로 돌아갈 수 있음', blocked === true && afterWrong && !afterWrong.seen && afterWrong.k === 'quiz' && afterWrong.link && /^s[0-2]$/.test(jumped), [blocked, afterWrong, jumped]); }
     const sn = await p.evaluate(() => JSON.parse(localStorage.getItem('gk-seen') || '{}')); s = await st(p);
     ok('v224 이야기를 끝 장까지 넘기면 다 본 것으로(중간까지는 아님), 과학은 그대로 남음', !!f && mid && !mid.story && sn.story === 1 && !sn.sci && /과학을 다 보면/.test(s.gate) && !/이야기/.test(s.gate), [mid, sn, s.gate]); }
   await p.context().close();
@@ -978,7 +987,7 @@ async function gameTests(b) {
     const work = async () => { while (qi < EPN.length) { const ep = EPN[qi++], pg = await b.newPage({ viewport: { width: 1600, height: 820 } }), er = []; pg.on('pageerror', e => er.push(e.message.slice(0, 80))); let stuck = 0, ended = false;
       try { await pg.goto(`http://localhost:${PORT}/pieces/p2.html?ep=${ep}&v=2`); await pg.waitForTimeout(400);
         const idle = () => pg.waitForFunction(() => typeof BUSY !== 'undefined' && BUSY === 0, null, { timeout: 12000, polling: 50 }).catch(() => stuck++);
-        await idle(); for (let i = 0; i < 60; i++) { if (await pg.evaluate(() => ORDER[cur] === 'end' && /다 봤어/.test(document.getElementById('next').textContent))) { ended = true; break; } await pg.click('#next', { timeout: 3000 }); await pg.waitForTimeout(100); await idle(); }
+        await idle(); for (let i = 0; i < 60; i++) { if (await pg.evaluate(() => ORDER[cur] === 'end' && /다 봤어/.test(document.getElementById('next').textContent))) { ended = true; break; } await pg.evaluate(() => { if (ORDER[cur] === 'quiz') { const b = document.querySelector('#qzO button[data-ix="0"]'); if (b) b.click(); } }); await pg.click('#next', { timeout: 3000 }); await pg.waitForTimeout(100); await idle(); }
       } catch (e) { er.push('X ' + e.message.slice(0, 60)); }
       if (er.length || stuck || !ended) bad.push([ep, er[0] || (stuck ? '멈춤' : '끝 못 감')]); await pg.close(); } };
     await Promise.all([...Array(5)].map(work)); ok(`조각 장 ${EPN.length}편 모두 끝까지 눌러도 오류·멈춤 없음`, EPN.length > 50 && bad.length === 0, bad.slice(0, 5)); }
@@ -1002,7 +1011,7 @@ async function gameTests(b) {
       try { await pg.goto(`http://localhost:${PORT}/pieces/p2.html?ep=${ep}&v=2`); await pg.waitForTimeout(500);
         const idle = () => pg.waitForFunction(() => typeof BUSY !== 'undefined' && BUSY === 0, null, { timeout: 15000, polling: 50 }).catch(() => {});
         await idle(); for (let i = 0; i < 40; i++) { await pg.waitForTimeout(700); const o = await pg.evaluate(probe); if (o.length) bad.push([ep, i, o[0]]);
-          if (await pg.evaluate(() => ORDER[cur] === 'end' && /다 봤어/.test(document.getElementById('next').textContent))) break; await pg.click('#next', { timeout: 3000 }); await idle(); }
+          if (await pg.evaluate(() => ORDER[cur] === 'end' && /다 봤어/.test(document.getElementById('next').textContent))) break; await pg.evaluate(() => { if (ORDER[cur] === 'quiz') { const b = document.querySelector('#qzO button[data-ix="0"]'); if (b) b.click(); } }); await pg.click('#next', { timeout: 3000 }); await idle(); }
       } catch (e) { er.push('X ' + e.message.slice(0, 60)); }
       if (er.length) bad.push([ep, 'err', er[0]]); await c.close(); } };
     await Promise.all([...Array(5)].map(work)); ok(`v204 조각 장 ${EPN.length}편 세로 전화: 모든 쪽 글·그림·단추 겹침·화면 밖 없음`, EPN.length > 50 && bad.length === 0, bad.slice(0, 6)); }
