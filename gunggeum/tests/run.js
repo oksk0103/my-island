@@ -211,7 +211,14 @@ async function gameTests(b) {
     ok('v224 오늘 신문이 안 온 날에는 신문을 조건에서 뺌', s.gate === null, s); await p.context().close(); }
   p = await open(b, { time: T, settings: { gameMin: 5 }, pre: seen(`localStorage.setItem('gk-game', JSON.stringify({ day: '${newsDate}', sec: 300 }))`) }); await p.saver(); s = await st(p); ok('v224 부모 설정 gameMin(분)으로 하루 시간을 바꿀 수 있음', /다 썼어/.test(s.gate), s); await p.context().close();
   p = await open(b, { time: T, pre: seen() }); await p.say('게임칸 열어 줘', 3000); s = await st(p); ok('v224 "게임칸 열어 줘"라고 말해도 열리고 질문으로 세지 않음', s.frame && p.api === 0, [s, p.api]); await p.context().close();
-  p = await open(b, { time: T, w: 412, h: 880, pre: seen() }); await p.saver(); ok('v224 전화 홈에는 게임칸 칸을 두지 않음(말로 연다)', await p.evaluate(() => getComputedStyle(document.getElementById('fcGame')).display === 'none')); await p.context().close();
+  p = await open(b, { time: T, w: 412, h: 880, pre: seen() }); await p.saver();
+  { const r = await p.evaluate(() => ['study', 'game'].map(k => { const e = document.querySelector(`#saver .fc-app[data-tile="${k}"]`), q = e.getBoundingClientRect(), l = e.querySelector('.fc-lab').getBoundingClientRect(); return { k, x: Math.round(q.left), w: Math.round(q.width), y: Math.round(q.top), b: Math.round(q.bottom), h: Math.round(q.height), in: l.left >= q.left && l.right <= q.right }; }));
+    ok('v225 전화 홈: 게임칸이 공부칸 아래 같은 폭의 줄로', r[1].h >= 56 && r[1].w === r[0].w && r[1].x === r[0].x && r[1].y >= r[0].b + 6 && r[1].in, r);
+    { const q = await open(b, { time: T, w: 768, h: 1024, pre: seen() }); await q.saver(); const r2 = await q.evaluate(() => ['study', 'game'].map(k => { const e = document.querySelector(`#saver .fc-app[data-tile="${k}"]`), x = e.getBoundingClientRect(), l = e.querySelector('.fc-lab').getBoundingClientRect(); return { y: Math.round(x.top), b: Math.round(x.bottom), h: Math.round(x.height), r: Math.round(x.right), in: l.left >= x.left && l.right <= x.right, vis: getComputedStyle(e).display !== 'none' }; }));
+      ok('v225 세로 태블릿(768×1024) 홈: 게임칸이 공부칸 아래 줄로 보임', r2[1].vis && r2[1].h >= 56 && r2[1].y >= r2[0].b + 6 && r2[1].r <= 768 && r2[1].in, r2); await q.context().close(); }
+    await p.evaluate(() => document.getElementById('fcGame').scrollIntoView({ block: 'center' })); await p.adv(800); await tapGame(p); await p.adv(2500); s = await st(p); const f2 = gf(p);
+    ok('v225 전화에서 게임칸을 누르면 열리고 판이 화면 폭 안', s.frame && !!f2 && await f2.waitForSelector('.cell').then(() => f2.evaluate(() => { const q = document.getElementById('board').getBoundingClientRect(); return q.left >= 0 && q.right <= innerWidth && q.width >= 280 && document.documentElement.scrollWidth <= innerWidth; })), s); }
+  await p.context().close();
 }
 
 (async () => {
