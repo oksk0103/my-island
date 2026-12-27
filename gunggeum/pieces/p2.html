@@ -1250,7 +1250,7 @@ const ARW='<svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>';
 const nextStep=k=>{const r=runners[k];return r?r.steps[stepsDone[k]||0]||null:null;};
 function refresh(){const k=ORDER[cur],s=nextStep(k);ORDER.forEach(q=>{const r=runners[q],e=$(q);if(e)e.classList.toggle('did',!r||!(r.steps&&r.steps.length)||(stepsDone[q]||0)>0);});$('next').innerHTML=(s||(k==='end'?'다 봤어':'다음'))+ARW;$('next').classList.toggle('doit',!!s);}
 function go(i){i=Math.max(0,Math.min(ORDER.length-1,i));cur=i;const k=ORDER[i];document.querySelectorAll('.scr').forEach(x=>x.classList.toggle('on',x.dataset.k===k));
-  [...dots.children].forEach((d,j)=>d.classList.toggle('on',j===i));$('back').style.visibility=k==='cover'?'hidden':'visible';if(k==='cover'&&coverPlay)coverPlay();refresh();}
+  [...dots.children].forEach((d,j)=>d.classList.toggle('on',j===i));if(k==='end')try{parent.postMessage({gk:'piece-end'},'*');}catch(e){}$('back').style.visibility=k==='cover'?'hidden':'visible';if(k==='cover'&&coverPlay)coverPlay();refresh();}
 function doStep(){const k=ORDER[cur],s=nextStep(k);if(!s)return false;const n=stepsDone[k]||0;stepsDone[k]=n+1;runners[k].run(n);refresh();return true;}
 function primary(){if(BUSY>0)return;if(doStep())return;if(ORDER[cur]==='end')return closeMe();go(cur+1);}
 $('logo').onclick=closeMe;$('next').onclick=primary;$('back').onclick=()=>go(cur-1);$('cvTile').onclick=()=>coverPlay&&coverPlay();

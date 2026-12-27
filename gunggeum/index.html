@@ -1386,6 +1386,7 @@ body{ word-break: keep-all; overflow-wrap: break-word; }
       <section class="fc-t fc-app" data-tile="ask"><div class="mic"><svg class="ds-ic" viewBox="0 0 28 28" aria-hidden="true"><rect x="10.2" y="3.2" width="7.6" height="12" rx="3.8"/><path d="M7 12.6a7 7 0 0 0 14 0"/><circle class="ds-dot" cx="14" cy="23.6" r="1.9"/></svg></div><div class="tx2"><div class="fc-lab">궁금한 걸 물어 봐</div><div class="fc-sub">눌러서 말해</div></div></section>
       <section class="fc-t fc-app" data-tile="study"><svg class="ds-ic" viewBox="0 0 28 28" aria-hidden="true"><path d="M14 8.4C11.6 6.6 8.5 5.8 4.6 6v14.2c3.9-.2 7 .6 9.4 2.4 2.4-1.8 5.5-2.6 9.4-2.4V6c-3.9-.2-7 .6-9.4 2.4z"/><path d="M14 8.4v14.2"/></svg><div class="fc-lab" id="fcStudyL">공부칸</div><div class="fc-sub">모은 말 다시 보기</div></section>
       <section class="fc-t fc-app fc-tmr" data-tile="tmr" id="fcTmr"></section>
+      <section class="fc-t fc-app fc-game" data-tile="game" id="fcGame"><svg class="ds-ic" viewBox="0 0 28 28" aria-hidden="true"><path d="M5 5.500l5 3.600c2.600-.9 5.400-.9 8 0l5-3.600v9.800c0 5-4 8.200-9 8.200s-9-3.200-9-8.200z"/><circle class="ds-dot" cx="10.6" cy="15.2" r="1.3"/><circle class="ds-dot" cx="17.4" cy="15.2" r="1.3"/></svg><div class="fc-lab">게임칸</div></section>
       <section class="fc-t fc-app" data-tile="word"><div class="big ko" id="fcWordN"></div><div class="fc-lab">오늘의 낱말</div><div class="fc-sub" id="fcWordS"></div></section>
       <section class="fc-t fc-app" data-tile="cal"><div class="big" id="fcCalN"></div><div class="fc-lab">달력</div><div class="fc-sub" id="fcCalS"></div></section>
     </div><div class="fc-msg" id="fcMsg" hidden></div></div>
@@ -1421,13 +1422,13 @@ body{ word-break: keep-all; overflow-wrap: break-word; }
       <div class="note" id="pinNote"></div>
     </form>
   </div>
-  <footer class="foot"><div class="inner"><i></i> 모르는 낱말은 눌러 보기 <b>·</b> 답은 소리로도 들려줘 <b>·</b> <span style="opacity:.6">v223</span></div></footer>
+  <footer class="foot"><div class="inner"><i></i> 모르는 낱말은 눌러 보기 <b>·</b> 답은 소리로도 들려줘 <b>·</b> <span style="opacity:.6">v224</span></div></footer>
 </div>
 
 <section class="log" id="log" hidden>
   <div class="log-in">
     <div class="log-head">
-      <h2>부모님 화면 <small style="font-size:.6em;opacity:.55;font-weight:400">v223</small></h2>
+      <h2>부모님 화면 <small style="font-size:.6em;opacity:.55;font-weight:400">v224</small></h2>
       <div class="row"><button class="chip" id="fsBtn" type="button">전체 화면으로</button><button class="chip" id="logClose" type="button">닫기</button></div>
     </div>
     <div class="card" id="installCard">
@@ -2444,19 +2445,55 @@ ${items.join('\n')}` }], { maxTokens: 2500 });
   function pieceWarm() { try { const k = dayKey(new Date()) + APP_V; if (pcWarmKey === k || navigator.onLine === false) return; pcWarmKey = k;
     [piece(), sciPiece()].forEach(pc => { if (!pc || !pc.page) return; const u = pc.page + (pc.page.includes('?') ? '&' : '?') + 'v=' + APP_V; fetch(u).catch(() => { pcWarmKey = ''; }); const m = /p2\.html\?ep=(\d+)&v=2/.exec(pc.page); if (m) fetch('pieces/ep/' + m[1] + '.js?').catch(() => {}); }); } catch (e) {} }
   function pieceOpen(pc) {
-    if (pcFrame) return; hush(); pcFrame = document.createElement('iframe'); pcFrame.id = 'pcFrame'; pcFrame.src = pc.page + (pc.page.includes('?') ? '&' : '?') + 'v=' + APP_V; pcFrame.title = pc.tag || '오늘의 이야기';
+    if (pcFrame) return; hush(); pcKind = pc.page === (sciPiece() || {}).page ? 'sci' : pc.page === (piece() || {}).page ? 'story' : ''; pcFrame = document.createElement('iframe'); pcFrame.id = 'pcFrame'; pcFrame.src = pc.page + (pc.page.includes('?') ? '&' : '?') + 'v=' + APP_V; pcFrame.title = pc.tag || '오늘의 이야기';
     pcFrame.setAttribute('style', 'position:fixed;inset:0;width:100vw;height:100vh;border:0;z-index:2147483000;background:linear-gradient(#1A2C55,#0C1630)');
     document.body.append(pcFrame); pcTouch = Date.now(); clearInterval(pcTimer); pcTimer = setInterval(() => { if (Date.now() - pcTouch > 10 * 60e3) pieceClose(); }, 15e3);
     pcFrame.addEventListener('load', () => { try { pcFrame.contentWindow.focus(); } catch (e) {} });
     diag('saver', '조각 장 열림: ' + pc.page);
     pcOk = false; if (/p2\.html/.test(pc.page)) { const fr = pcFrame; setTimeout(() => { if (pcFrame === fr && !pcOk) diag('saver', '조각 장: 새 화면 신호가 없음(옛 파일이 대신 열렸을 수 있음)'); }, 8000); } // v181
   }
-  addEventListener('message', e => { if (!pcFrame || e.source !== pcFrame.contentWindow || !e.data) return; if (e.data.gk === 'piece-close') pieceClose(); else if (e.data.gk === 'piece-ok') pcOk = true; else if (e.data.gk === 'piece-diag' && typeof e.data.t === 'string') diag('saver', '조각 장: ' + e.data.t.slice(0, 160)); else if (e.data.gk === 'piece-touch') pcTouch = Date.now();
+  addEventListener('message', e => { if (!pcFrame || e.source !== pcFrame.contentWindow || !e.data) return; if (e.data.gk === 'piece-close') pieceClose(); else if (e.data.gk === 'piece-ok') pcOk = true; else if (e.data.gk === 'piece-diag' && typeof e.data.t === 'string') diag('saver', '조각 장: ' + e.data.t.slice(0, 160)); else if (e.data.gk === 'piece-touch') pcTouch = Date.now(); else if (e.data.gk === 'piece-end') seenMark(pcKind); // v224: 끝 장까지 넘기면 '다 봄'(게임칸 조건)
     else if (e.data.gk === 'piece-say' && typeof e.data.t === 'string' && e.data.t.length <= 20) { pcTouch = Date.now(); speak(e.data.t, true); } // v173: 한자 글자를 누르면 훈음
     else if (e.data.gk === 'piece-words' && Array.isArray(e.data.items) && e.data.items.length <= 2) { // v173: 오늘의 단어를 '나란히 보면' 장까지 보면 공부칸에 짝으로 모은다
       e.data.items.forEach(x => { if (!x || !['en', 'hz'].includes(x.kind) || typeof x.w !== 'string' || x.w.length > 24 || !/^(en|hz):/.test(x.k || '')) return;
         try { wordAdd({ k: x.k, w: x.w, kind: x.kind, syl: String(x.syl || '').slice(0, 40), mean: String(x.mean || '').slice(0, 30), hz: Array.isArray(x.hz) ? x.hz.slice(0, 4).map(h => [String(h[0]).slice(0, 2), String(h[1]).slice(0, 12)]) : null, pair: String(x.pair || '').slice(0, 30), from: 'pair', src: '오늘의 단어' }); } catch (er) { diag('err', '단어 모으기 실패: ' + (er.message || er)); } }); } });
   window.__gkPieceClose = pieceClose;
+  // ---------- v224: 게임칸 — 고양이 자리 찾기(game/index.html)를 조각 장처럼 큰 화면으로 연다 ----------
+  // 여는 조건(부모가 정함): 쉬는 시간이 아니고, 오늘 신문·이야기·과학을 다 봤고, 오늘 쓴 시간이 20분(settings.gameMin) 아래일 때
+  const GAME_KEY = 'gk-game', SEEN_KEY = 'gk-seen';
+  const objOf = x => isObj(x) ? x : null;
+  let gmFrame = null, gmTimer = null, gmTouch = 0, gmOver = 0, pcKind = '';
+  const gameMax = () => Math.max(1, Math.min(120, +settings.gameMin || 20)) * 60;
+  const gameUsed = () => { const d = objOf(LS.get(GAME_KEY, null)), t = dayKey(new Date()); return d && d.day === t ? (+d.sec || 0) : 0; };
+  const seenToday = () => { const d = objOf(LS.get(SEEN_KEY, null)), t = dayKey(new Date()); return d && d.day === t ? d : { day: t }; };
+  function seenMark(k) { if (!['story', 'sci'].includes(k)) return; const d = seenToday(); if (!d[k]) { d[k] = 1; LS.set(SEEN_KEY, d); diag('game', '끝까지 봄: ' + k); if (!saverEl.hidden) renderSaver(); } }
+  function gameNeeds() { const t = dayKey(new Date()), s = seenToday(), n = [];
+    if (news && news.date === t && !newsRead()) n.push('신문'); // 오늘 호가 안 온 날에는 신문을 조건에서 뺀다
+    const pc = piece(); if (pc && pc.page && !s.story) n.push('이야기');
+    const sc = sciPiece(); if (sc && sc.page && !s.sci) n.push('과학');
+    return n; }
+  function gameGate() {
+    if (restNow()) return `지금은 쉬는 시간이야. ${restNext()}에 게임칸이 다시 열려.`;
+    const n = gameNeeds(); if (n.length) return `오늘 ${n.join(', ')}${n[n.length - 1] === '이야기' ? '를' : '을'} 다 보면 게임칸이 열려.`;
+    if (gameUsed() >= gameMax()) return '오늘 게임 시간은 다 썼어. 내일 또 하자.';
+    return null; }
+  function gameClose(why) { if (!gmFrame) return; gmFrame.remove(); gmFrame = null; clearInterval(gmTimer); gmOver = 0; window.__gkSaverAt = Date.now(); if (saverEl.hidden) enterSaver(); else renderSaver(); diag('game', '닫음' + (why ? ': ' + why : '') + ` · 오늘 ${Math.round(gameUsed() / 60)}분`); }
+  function gameTick() { if (!gmFrame) return; const now = Date.now();
+    if (restNow()) return gameClose('쉬는 시간');
+    if (now - gmTouch > 5 * 60e3) return gameClose('오래 안 만짐');
+    if (!document.hidden && now - gmTouch < 60e3 && gameUsed() < gameMax()) { const t = dayKey(new Date()); let d = objOf(LS.get(GAME_KEY, null)); if (!d || d.day !== t) d = { day: t, sec: 0 }; d.sec = (+d.sec || 0) + 1; LS.set(GAME_KEY, d); } // 만진 지 1분이 넘으면 시간을 세지 않는다
+    const left = Math.max(0, gameMax() - gameUsed());
+    try { gmFrame.contentWindow.postMessage({ gk: left ? 'game-left' : 'game-timeup', s: left }, '*'); } catch (e) {}
+    if (!left) { if (!gmOver) { gmOver = now; diag('game', '오늘 시간 끝'); } else if (now - gmOver > 30e3) gameClose('시간 끝'); } }
+  function gameOpen() {
+    if (gmFrame || pcFrame) return false; const g = gameGate(); if (g) { svSay(g); diag('game', '막힘: ' + g); return false; }
+    hush(); gmFrame = document.createElement('iframe'); gmFrame.id = 'gmFrame'; gmFrame.src = 'game/index.html?v=' + APP_V; gmFrame.title = '게임칸';
+    gmFrame.setAttribute('style', 'position:fixed;inset:0;width:100vw;height:100vh;border:0;z-index:2147483000;background:#f4ecf7');
+    document.body.append(gmFrame); gmTouch = Date.now(); gmOver = 0; clearInterval(gmTimer); gmTimer = setInterval(gameTick, 1000);
+    gmFrame.addEventListener('load', () => { try { gmFrame.contentWindow.focus(); } catch (e) {} });
+    diag('game', '열림'); return true; }
+  addEventListener('message', e => { if (!gmFrame || e.source !== gmFrame.contentWindow || !e.data) return; if (e.data.gk === 'game-close') gameClose(); else if (e.data.gk === 'game-touch') gmTouch = Date.now(); });
+  window.__gkGame = { gate: gameGate, open: gameOpen, close: gameClose, used: gameUsed };
   saverEl.addEventListener('pointerup', e => {
     clearTimeout(svHold); const d = svDown; svDown = null; if (d) svUpAt = Date.now(); if (!d || saverEl.hidden || !logEl.hidden) return;
     const dx = e.clientX - d.x, dy = e.clientY - d.y;
@@ -2481,6 +2518,7 @@ ${items.join('\n')}` }], { maxTokens: 2500 });
       if (d.cv !== cur) { svTaps = []; coverPick(d.cv); renderSaver(); return; }
       d.tile = ft.dataset.tile; d.cv = ''; diag('saver', '켜진 탭을 한 번 더 → 그 장 열기'); } // v126: 이미 켜진 탭(예: '신문')을 누르면 그 장의 내용으로 간다
     if (d.tile === 'tmr') { svTaps = []; tmOpen(); diag('saver', '타이머 칸 → 타이머'); return; } // v218
+    if (d.tile === 'game') { svTaps = []; gameOpen(); return; } // v224
     if (d.tile === 'study' || d.tile === 'studyw') { svTaps = []; // v138: 공부칸 앱을 크게 연다(예전 '공부 모드' 켜고 끄기는 없앰). 표지의 '오늘의 낱말'에서 오면 그 낱말을 펴서
       if (d.tile === 'studyw') { const W = faceWord(); if (W) wordNews(W); } else { const top = wordLoad().items[0]; stSel = top ? top.k : ''; }
       stView = 'hero'; stPage = 0; window.__gkForce = { s: 'study', at: Date.now() }; window.__gkSaverAt = Date.now(); delete window.__gkCover; renderSaver(); diag('saver', '공부칸 열림'); return; }
@@ -2725,7 +2763,7 @@ ${items.join('\n')}` }], { maxTokens: 2500 });
     const sciK = moonDay ? 'moon' : 'sci';
     let auto = on && !read && !newsAgo() ? 'news' : hr >= 18 ? sciK : 'line'; // v219: 오늘 신문이 안 온 날에는 지난 호를 표지에 저절로 걸지 않는다(신문 탭으로는 볼 수 있다) // v147: 아침 신문 → 낮 이야기 → 저녁 과학 · v174: 오늘의 단어는 다시 설계할 때까지 내림(루아: 재미없음)
     if (faceAutoLast && auto !== faceAutoLast && auto !== 'news' && faceAutoLast !== 'news' && Date.now() - svTouchAt < 180e3) auto = faceAutoLast; else faceAutoLast = auto; // v173: 만진 지 3분 안에는 표지가 저절로 바뀌지 않는다
-    const st = window.__gkStudyOn && window.__gkStudyOn(); saverEl.classList.toggle('study', !!st); if ($('fcStudyL')) $('fcStudyL').textContent = '공부칸';
+    const st = window.__gkStudyOn && window.__gkStudyOn(); saverEl.classList.toggle('study', !!st); if ($('fcStudyL')) $('fcStudyL').textContent = '공부칸'; if ($('fcGame')) $('fcGame').classList.toggle('lock', !!gameGate());
     const ft = $('fcFeat'), kind = st ? 'study' : cvf === 'news' && on ? 'news' : cvf === 'word' && W ? 'word' : cvf === 'sci' ? 'sci' : cvf === 'moon' && sk ? 'moon' : cvf === 'piece' ? 'line' : auto; // v174: 저장된 'pair'(단어) 고름은 무시하고 자동으로
     if (kind === 'study') {
       if (fcFeatKey !== 'study') { fcFeatKey = 'study'; ft.className = 'fc-t fc-feat study'; ft.dataset.tile = 'clock'; ft.innerHTML = `<div class="cc"><div class="cc-top"><div class="cc-lab">공부 모드</div></div><div class="cc-mid"><div class="cc-l"><div class="cc-big">공부 중</div><div class="cc-s2">다 하면 공부 끝을 눌러.</div></div></div></div>`; }
@@ -3522,6 +3560,7 @@ ${items.join('\n')}` }], { maxTokens: 2500 });
     if (/^(이번달|이달)?(달력|일정)(을|좀)?(보여줘|열어줘|볼래|보자|보여)$/.test(t)) { previewSaver('cal'); return true; }
     if (/^(오늘)?(할일|숙제|할일목록)(을|좀)?(보여줘|열어줘|볼래|보자|보여)$/.test(t)) { previewSaver('todo'); return true; }
     if (/^(공부칸|낱말장|단어장|모은말)(을|좀)?(보여줘|열어줘|볼래|보자|보여)$/.test(t)) { const top = wordLoad().items[0]; stSel = top ? top.k : ''; stView = 'hero'; previewSaver('study'); return true; }
+    if (/^(게임칸|게임|고양이게임)(을|좀)?(열어줘|열어|켜줘|할래|하자|하고싶어|시켜줘)$/.test(t)) { if (saverEl.hidden) enterSaver(); gameOpen(); return true; } // v224: 기기 규칙, 질문 수에 세지 않음
     if (tmSaid(t)) return true; // v218: "10분 타이머" — 기기 규칙, 질문 수에 세지 않음
     if (/^(오늘)?(밤하늘|달)(을|좀)?(보여줘|열어줘|볼래|보자|보여)$/.test(t)) { if (window.GKSky && innerWidth >= 900) previewSaver('nsky'); else todoShow(s, '밤하늘은 지금 못 보여 줘.', []); return true; }
     return false;
@@ -4059,7 +4098,7 @@ ${lines.slice(-120).join('\n')}` }], { maxTokens: 600 });
   new MutationObserver(() => { const st = document.querySelector('.app').dataset.state; $('loCap').textContent = st === 'listen' ? '듣고 있어' : st === 'think' ? '생각하는 중…' : ''; }).observe(document.querySelector('.app'), { attributes: true, attributeFilter: ['data-state'] });
   // ---------- 진단 기록 (v67) ----------
   // 배터리·화면켜짐·대기화면·오류·서버 응답을 시간순으로 이 기기에 저장 (최근 400개)
-  const DIAG_KEY = 'gk-diag', BAT_KEY = 'gk-bat', APP_V = 'v223';
+  const DIAG_KEY = 'gk-diag', BAT_KEY = 'gk-bat', APP_V = 'v224';
   const pad2 = n => String(n).padStart(2, '0');
   const stamp = (t = new Date()) => `${t.getMonth() + 1}/${t.getDate()} ${pad2(t.getHours())}:${pad2(t.getMinutes())}:${pad2(t.getSeconds())}`;
   function diag(kind, msg) {
@@ -6906,6 +6945,21 @@ body[data-scr=wx] .tm-badge,body[data-theme=night] .tm-badge{background:rgb(255 
   #saver.saver.face .fc-app[data-tile="tmr"] .tt-ring .k{stroke:rgba(255,255,255,.22)}
   #saver.saver.face .fc-app[data-tile="tmr"] .tt-ring .a{stroke:#fff;stroke-linecap:round}
   #saver.saver.face .fc-app[data-tile="tmr"] .tt-n{font-size:40px;font-weight:700;color:var(--t1);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+}
+/* v224: 홈 아래 줄에 게임칸 — 묻기 | 공부칸 | 게임칸 | 타이머 (넓은 화면만. 전화에서는 말로 연다) */
+#saver .fc-app[data-tile="game"]{display:none !important}
+@media (min-width:900px){
+  #saver.saver.face .fc-app[data-tile="ask"]{width:152px !important;padding-left:18px !important;padding-right:12px !important}
+  #saver.saver.face .fc-app[data-tile="ask"] .fc-lab{font-size:24px !important;line-height:29px !important}
+  #saver.saver.face .fc-app[data-tile="study"]{width:100px !important;margin-left:164px !important;padding-left:14px !important;padding-right:8px !important}
+  #saver.saver.face .fc-app[data-tile="tmr"]{width:100px !important;padding-left:14px !important;padding-right:8px !important}
+  #saver.saver.face .fc-app[data-tile="game"]{display:flex !important;grid-row:3 !important;grid-column:2 !important;position:relative;z-index:1;width:100px !important;justify-self:end !important;margin-right:112px !important;box-sizing:border-box;padding:22px 8px 22px 14px !important;border-radius:44px;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:0;
+    background:linear-gradient(180deg, rgb(var(--p1) / .80), rgb(var(--p2) / .84));box-shadow:inset 0 0 0 1px rgba(255,255,255,.16), 0 18px 32px -18px rgb(var(--sh) / .4)}
+  #saver.saver.face .fc-app[data-tile="game"] .fc-lab{margin:auto 0 0;font-weight:500;line-height:36px;color:var(--t2);white-space:nowrap}
+  #saver.saver.face .fc-app:is([data-tile="study"],[data-tile="tmr"],[data-tile="game"]) .fc-lab{font-size:23px !important}
+  #saver.saver.face .fc-app[data-tile="game"] svg.ds-ic{width:40px !important;height:40px !important;margin-left:-3px;opacity:.9}
+  #saver.saver.face .fc-app[data-tile="game"].lock svg.ds-ic,#saver.saver.face .fc-app[data-tile="game"].lock .fc-lab{opacity:.42}
+  #saver.saver.face .fc-app[data-tile="tmr"] .tt-n{font-size:30px !important}
 }
 @media (min-width:900px){ /* v222: 그림이 납작해지는 화면 — 그림은 1.6:1 그대로 두고 낱말은 본문 아래 한 줄 */
 .rn-art.wbot .rn-aside{display:contents}

@@ -164,9 +164,60 @@ async function newsTests(b) {
     await p.context().close(); }
 }
 
+// ---------- v224: 게임칸 — 여는 조건(쉬는 시간 · 신문·이야기·과학 · 하루 20분)과 열고 닫는 길 ----------
+async function gameTests(b) {
+  console.log('v224. 게임칸');
+  const T = newsDate + 'T16:20', seen = (extra = '') => async p => p.addInitScript(([d, extra]) => { if (!sessionStorage.getItem('gm-init')) { sessionStorage.setItem('gm-init', '1'); localStorage.setItem('gk-seen', JSON.stringify({ day: d, story: 1, sci: 1 })); localStorage.setItem('gk-news-read2', JSON.stringify(d)); if (extra) eval(extra); } }, [newsDate, extra]);
+  const st = p => p.evaluate(() => ({ frame: !!document.getElementById('gmFrame'), gate: window.__gkGame.gate(), used: window.__gkGame.used(), msg: document.getElementById('fcMsg').hidden ? '' : document.getElementById('fcMsg').textContent, lock: document.getElementById('fcGame').classList.contains('lock') }));
+  const tapGame = async p => { const bx = await p.locator('#fcGame').boundingBox(); await p.mouse.click(bx.x + bx.width / 2, bx.y + bx.height / 2); await p.adv(1500); };
+  const gf = p => p.frames().find(f => /game\/index\.html/.test(f.url()));
+  // 1. 홈 아래 줄 네 칸
+  let p = await open(b, { time: T }); await p.saver(); let s = await st(p);
+  { const r = await p.evaluate(() => ['ask', 'study', 'game', 'tmr'].map(k => { const e = document.querySelector(`#saver .fc-app[data-tile="${k}"]`), q = e.getBoundingClientRect(), l = e.querySelector('.fc-lab'), lr = l.getBoundingClientRect(); return { k, x: Math.round(q.left), r: Math.round(q.right), y: Math.round(q.top), w: Math.round(q.width), in: lr.left >= q.left && lr.right <= q.right + .5 }; }));
+    ok('v224 홈 아래 줄: 묻기·공부칸·게임칸·타이머가 겹치지 않고 글자가 칸 안', r.every((a, i) => a.w >= 96 && a.in && (i === 0 || a.x >= r[i - 1].r + 6) && a.y === r[0].y) && r[3].r <= 1600 - 28, r); }
+  ok('v224 신문·이야기·과학을 안 본 날: 게임칸은 흐리게 잠김', s.lock && /신문, 이야기, 과학을 다 보면 게임칸이 열려/.test(s.gate), s);
+  await tapGame(p); s = await st(p); ok('v224 잠긴 게임칸을 누르면 까닭을 한 줄로 알려 주고 열리지 않음', !s.frame && /다 보면 게임칸이 열려/.test(s.msg), s);
+  // 2. 이야기를 끝 장까지 넘기면 '다 봄'
+  await p.click('#fcFeat [data-cv="piece"]'); await p.adv(1500); { const bx = await p.locator('#fcFeat').boundingBox(); await p.mouse.click(bx.x + 200, bx.y + bx.height / 2); await p.adv(3000); }
+  { const f = p.frames().find(f => /p2\.html/.test(f.url())); let mid = null;
+    if (f) { await f.waitForFunction(() => document.body.classList.contains('on'), null, { timeout: 8000 }).catch(() => {}); for (let i = 0; i < 3; i++) { await f.evaluate(() => document.getElementById('next').click()); await p.adv(1500); } mid = await p.evaluate(() => JSON.parse(localStorage.getItem('gk-seen') || '{}'));
+      for (let i = 0; i < 40; i++) { const end = await f.evaluate(() => { const on = document.querySelector('.scr.on'); if (on && on.dataset.k === 'end') return true; document.getElementById('next').click(); return false; }).catch(() => true); await p.adv(1300); if (end) break; } }
+    const sn = await p.evaluate(() => JSON.parse(localStorage.getItem('gk-seen') || '{}')); s = await st(p);
+    ok('v224 이야기를 끝 장까지 넘기면 다 본 것으로(중간까지는 아님), 과학은 그대로 남음', !!f && mid && !mid.story && sn.story === 1 && !sn.sci && /과학을 다 보면/.test(s.gate) && !/이야기/.test(s.gate), [mid, sn, s.gate]); }
+  await p.context().close();
+  // 3. 다 본 날: 열리고, 만지는 동안만 시간이 가고, 홈 단추로 닫힘
+  p = await open(b, { time: T, pre: seen() }); await p.saver(); s = await st(p); ok('v224 다 본 날: 잠김이 풀림', !s.lock && s.gate === null, s);
+  await tapGame(p); await p.adv(2500); s = await st(p); let f = gf(p);
+  ok('v224 게임칸을 누르면 큰 화면으로 열림', s.frame && !!f, s);
+  if (f) { await f.waitForSelector('.cell'); await p.mouse.click(1200, 400); await p.adv(4000); const a = await st(p), left = await f.evaluate(() => document.getElementById('leftN').textContent);
+    ok('v224 여는 동안 쓴 시간이 쌓이고 남은 시간이 보임', a.used >= 3 && a.used <= 12 && /^19:\d\d$/.test(left), [a.used, left]);
+    const cells = await f.evaluate(() => ({ n: document.querySelectorAll('.cell').length, x: document.querySelectorAll('.cell.x').length })); ok('v224 판이 그려지고 누른 칸에 X', cells.n === 25 && cells.x === 1, cells);
+    await p.jump(90e3); const c = await st(p); await p.jump(60e3); const d = await st(p); ok('v224 만진 지 1분이 넘으면 시간을 세지 않음', d.used === c.used && c.used < 80, [a.used, c.used, d.used]);
+    await f.evaluate(() => document.getElementById('btnHome').click()); await p.adv(1500); s = await st(p); ok('v224 루아 단추로 닫으면 홈으로', !s.frame && await p.evaluate(() => !document.getElementById('saver').hidden && document.getElementById('saver').classList.contains('face')), s); }
+  await p.context().close();
+  // 4. 20분을 다 쓰면
+  p = await open(b, { time: T, pre: seen(`localStorage.setItem('gk-game', JSON.stringify({ day: '${newsDate}', sec: 1197 }))`) }); await p.saver(); await tapGame(p); await p.adv(1500); f = gf(p);
+  if (f) { await f.waitForSelector('.cell'); await p.mouse.click(1200, 400); } await p.adv(6000); s = await st(p);
+  ok('v224 20분이 되면 판 위에 "오늘은 여기까지" 안내', s.frame && s.used === 1200 && !!f && await f.evaluate(() => document.getElementById('sheetUp').classList.contains('open')), s);
+  await p.adv(34000); s = await st(p); ok('v224 안내 뒤 30초면 저절로 닫히고 그날은 다시 안 열림', !s.frame && /오늘 게임 시간은 다 썼어/.test(s.gate) && s.lock, s);
+  await tapGame(p); s = await st(p); ok('v224 다 쓴 날 누르면 열리지 않음', !s.frame, s); await p.context().close();
+  p = await open(b, { time: T, pre: seen(`localStorage.setItem('gk-game', JSON.stringify({ day: '2026-01-01', sec: 1200 }))`) }); await p.saver(); s = await st(p); ok('v224 어제 쓴 시간은 오늘로 넘어오지 않음', s.used === 0 && s.gate === null, s); await p.context().close();
+  // 5. 쉬는 시간 · 신문이 안 온 날 · 부모 설정 · 말로 열기 · 전화
+  p = await open(b, { time: newsDate + 'T21:10', settings: { hFrom: 7, hTo: 21 }, pre: seen() }); await p.saver(); s = await st(p); await p.evaluate(() => window.__gkGame.open()); await p.adv(1500); const s3 = await st(p);
+  ok('v224 쉬는 시간에는 게임칸도 막힘', /쉬는 시간/.test(s.gate) && !s3.frame, [s.gate, s3.frame]); await p.context().close();
+  p = await open(b, { time: newsDate + 'T20:58', settings: { hFrom: 7, hTo: 21 }, pre: seen() }); await p.saver(); await p.evaluate(() => window.__gkGame.open()); await p.adv(1500); s = await st(p); await p.jump(150e3); const s4 = await st(p);
+  ok('v224 하는 중에 쉬는 시간이 되면 닫힘', s.frame && !s4.frame, [s.frame, s4.frame]); await p.context().close();
+  { const next = plus(newsDate, 1); p = await open(b, { time: next + 'T16:20', pre: async p => p.addInitScript(d => localStorage.setItem('gk-seen', JSON.stringify({ day: d, story: 1, sci: 1 })), next) }); await p.saver(); s = await st(p);
+    ok('v224 오늘 신문이 안 온 날에는 신문을 조건에서 뺌', s.gate === null, s); await p.context().close(); }
+  p = await open(b, { time: T, settings: { gameMin: 5 }, pre: seen(`localStorage.setItem('gk-game', JSON.stringify({ day: '${newsDate}', sec: 300 }))`) }); await p.saver(); s = await st(p); ok('v224 부모 설정 gameMin(분)으로 하루 시간을 바꿀 수 있음', /다 썼어/.test(s.gate), s); await p.context().close();
+  p = await open(b, { time: T, pre: seen() }); await p.say('게임칸 열어 줘', 3000); s = await st(p); ok('v224 "게임칸 열어 줘"라고 말해도 열리고 질문으로 세지 않음', s.frame && p.api === 0, [s, p.api]); await p.context().close();
+  p = await open(b, { time: T, w: 412, h: 880, pre: seen() }); await p.saver(); ok('v224 전화 홈에는 게임칸 칸을 두지 않음(말로 연다)', await p.evaluate(() => getComputedStyle(document.getElementById('fcGame')).display === 'none')); await p.context().close();
+}
+
 (async () => {
   await new Promise(r => server.listen(PORT, r));
   const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome' }); let p, s;
+  if (process.env.ONLY === 'game') { await gameTests(b); ok('페이지 오류 없음', errs.length === 0, errs.slice(0, 3)); await b.close(); server.close(); console.log(`\n통과 ${passes} · 실패 ${fails}`); process.exit(fails ? 1 : 0); }
   if (process.env.ONLY === 'news') { await newsTests(b); ok('페이지 오류 없음', errs.length === 0, errs.slice(0, 3)); await b.close(); server.close(); console.log(`\n통과 ${passes} · 실패 ${fails}`); process.exit(fails ? 1 : 0); }
 
   console.log('1. 버전 네 군데');
@@ -1043,6 +1094,7 @@ async function newsTests(b) {
       p = await open(b, { time: '2026-12-25T23:58', settings: { season: 'auto' } }); await p.saver(); await p.jump(4 * 60e3); await p.adv(3000); s = await cov(p); ok('v221 12월 26일은 크리스마스도 새해도 아닌 평소 화면', s.season === '' && s.flakes === 0, s); await p.context().close(); }
     p = await open(b, { time: '2026-12-18T07:20', settings: { season: 'auto' }, pre: async p => p.addInitScript(() => localStorage.setItem('gk-todo', JSON.stringify({ items: [1, 2, 3, 4].map(i => ({ id: 't' + i, text: '할 일 ' + i, due: '2026-12-18', done: false, at: 1 })) }))) }); await p.saver(); s = await cov(p); ok('v219 할 일이 길어 자리가 없으면 트리를 그리지 않음(철 바탕은 그대로)', s.season === 'xmas' && !s.pc, s); await p.context().close();
   }
+  await gameTests(b);
   await newsTests(b);
   ok('페이지 오류 없음', errs.length === 0, errs.slice(0, 3));
   await b.close(); server.close();
