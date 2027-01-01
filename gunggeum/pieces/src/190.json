@@ -1,0 +1,110 @@
+{
+ "ep": 190,
+ "date": "2027-01-27",
+ "topic": "석빙고",
+ "field": "국어",
+ "cat": "우리 문화",
+ "home": {
+  "f": "석빙고는 얼음을 어떻게 지켰을까?",
+  "q": "여름에 얼음은 누가 받았을까?",
+  "tag": "우리 문화 · 석빙고"
+ },
+ "cover": {
+  "h": "석빙고는<br>얼음을 어떻게<br>지켰을까?",
+  "label": "잔디 덮은 석빙고"
+ },
+ "scenes": [
+  {
+   "k": "겨울 얼음",
+   "h": "겨울 강에서<br>얼음을 떠 온다",
+   "b": "냉장고가 없던 옛날, 한겨울 꽁꽁 언 강에서 얼음을 떴어. 그걸 <em>빙고</em>라는 창고에 넣어 뒀지.",
+   "step": "얼음 뜨기",
+   "cap": "꽁꽁 언 강과 네모난 얼음"
+  },
+  {
+   "k": "돌 창고",
+   "h": "땅속 돌방을<br>잔디로 덮는다",
+   "b": "<em>석빙고</em>는 땅을 파고 돌로 지은 얼음 창고야. 흙을 덮고 잔디를 심어 뜨거운 햇볕을 막았어.",
+   "step": "창고 보기",
+   "cap": "잔디 언덕 같은 석빙고"
+  },
+  {
+   "k": "얼음 이불",
+   "h": "더운 공기는<br>위로 빠져나간다",
+   "b": "더운 공기는 천장 <em>구멍</em>으로 나가. 얼음 사이엔 왕겨와 짚을 이불처럼 넣어 덜 녹게 했지.",
+   "step": "속 보기",
+   "cap": "짚을 덮은 얼음과 천장 구멍"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "겨울 강에서 뜬 얼음을<br>빙고에 넣어 뒀다.",
+   "돌방을 흙과 잔디로<br>덮어 햇볕을 막았다.",
+   "더운 공기는 내보내고<br>얼음엔 짚을 넣었다."
+  ],
+  "words": [
+   [
+    "빙고",
+    "얼음을 넣어 두는 창고"
+   ],
+   [
+    "석빙고",
+    "돌로 지은 얼음 창고"
+   ],
+   [
+    "왕겨",
+    "벼의 겉껍질"
+   ]
+  ]
+ },
+ "end": {
+  "q": "여름에 얼음은 누가 받았을까?",
+  "a": "임금님이 신하들에게 나눠 주곤 했어. 아픈 사람에게 줄 얼음도 있었대.",
+  "h": "얼음 하나를<br>수건에 싸고<br>살펴봐.",
+  "btn": "답 보기"
+ },
+ "quiz": {
+  "q": "얼음 사이에 이불처럼 넣은 것은?",
+  "o": [
+   "왕겨와 짚",
+   "모래와 자갈",
+   "솜과 비단"
+  ],
+  "at": 2,
+  "k": "왕겨와 짚"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single old Korean stone ice house (seokbinggo): a long low rounded mound covered with fresh green grass, a small square dark stone-framed doorway at the front end, small stone vent chimneys with flat stone caps along the grassy ridge, a few clear blue ice blocks beside the doorway, centered, large, filling most of the picture, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no faces, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A wide frozen river on a winter morning between snowy hills and pine trees; in the center a neat rectangular opening cut in the thick ice, and several big clear blue square ice blocks stacked on a wooden sled with straw rope. Icy blue and pale gold palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Summer day: a long low grass-covered mound like a small green hill (old Korean seokbinggo ice house), a small stone-framed doorway at the front, exactly three small stone vents on its ridge, bright sunlight on the grass, wildflowers and pine trees beside it. Fresh green and sunny yellow palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Inside an old Korean stone ice store: curved stone arches forming the ceiling with one square vent hole letting in a beam of daylight, big pale-blue ice blocks piled on the sloping stone floor with golden straw and rice husks packed thickly between and over them, a narrow drain channel in the floor. Cool blue, stone grey and straw gold. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A summer palace veranda of old Korea with a tiled roof edge and green trees: on a low wooden table a wide brass bowl full of sparkling clear ice cubes, beside it a slice of watermelon and a folding fan with a plain blank surface. Warm wood, green and ice-blue palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "겨울에 언 강의 얼음을 떠서 빙고에 넣었다",
+   "url": "https://encykorea.aks.ac.kr/Article/E0036201",
+   "note": "겨울철에 강이나 호수의 얼음을 떠서 빙고에 저장했다고 함. 서울시 글(mediahub.seoul.go.kr/archives/2011785)도 '겨울철 한강물이 얼어 얼음덩어리가 되면 그것을 캐다가'"
+  },
+  {
+   "claim": "석빙고는 땅을 파고 돌로 지었고 흙을 덮고 잔디를 입혔다",
+   "url": "https://encykorea.aks.ac.kr/Article/E0028434",
+   "note": "'보통 지하에 깊게 굴을 파고 안쪽벽을 석재로 쌓아올리고', 바깥은 흙을 덮고 잔디를 입힘. '겨울에 얼음을 채취, 저장하였다가 여름에 사용'"
+  },
+  {
+   "claim": "잔디가 햇볕을 막고, 더운 공기는 천장 환기구로 나가고, 왕겨와 짚을 얼음 사이에 넣었다",
+   "url": "https://sgsg.hankyung.com/article/202206178886m",
+   "note": "'얼음 사이에는 열을 차단하는 효과가 있는 왕겨와 짚을 넣어 얼음이 녹지 않도록 했다.' 환기구 세 개, 잔디로 햇볕을 막음"
+  },
+  {
+   "claim": "임금이 신하들에게 얼음을 나눠 주었다",
+   "url": "https://mediahub.seoul.go.kr/archives/2011785",
+   "note": "'임금이 신하들에게 은혜를 베풀고자 할 때 얼음을 나눠 주었다는 기록을 쉽게 발견할 수 있다'"
+  },
+  {
+   "claim": "아픈 사람에게 줄 얼음도 두었다",
+   "url": "https://encykorea.aks.ac.kr/Article/E0027792",
+   "note": "'서빙고는 궁중, 문무백관 및 환자나 죄수들에게 나누어줄 얼음까지 저장하였다.'"
+  }
+ ]
+}

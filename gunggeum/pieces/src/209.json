@@ -1,0 +1,120 @@
+{
+ "ep": 209,
+ "date": "2027-02-15",
+ "topic": "카레",
+ "field": "국어",
+ "cat": "세계 이야기",
+ "home": {
+  "f": "카레는 어느 나라 음식일까?",
+  "q": "카레는 왜 노란색일까?",
+  "tag": "세계 이야기 · 카레"
+ },
+ "cover": {
+  "h": "카레는<br>어느 나라<br>음식일까?",
+  "label": "노란 카레 한 그릇"
+ },
+ "scenes": [
+  {
+   "k": "인도",
+   "h": "인도 요리는<br>이름이 저마다다",
+   "b": "카레의 고향은 인도야. 그런데 인도에선 요리마다 <em>향신료</em>도 이름도 달라.",
+   "step": "향 맡아 보기",
+   "cap": "색색의 인도 향신료"
+  },
+  {
+   "k": "영국",
+   "h": "영국에서<br>카레가루를 팔았다",
+   "b": "영국 사람들은 인도 맛을 쉽게 내려고 향신료를 미리 섞었어. 그게 <em>카레가루</em>야.",
+   "step": "섞어 보기",
+   "cap": "미리 섞어 병에 담은 카레가루"
+  },
+  {
+   "k": "일본",
+   "h": "일본에서는<br>밥에 얹어 먹었다",
+   "b": "영국식 카레는 일본에서 <em>카레라이스</em>가 됐어. 인도, 영국, 일본을 거쳐 우리나라에 온 거야.",
+   "step": "밥에 얹기",
+   "cap": "밥에 얹은 걸쭉한 카레"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "인도에는 이름이 다른<br>향신료 요리가 많다.",
+   "영국에서 향신료를 섞은<br>카레가루를 팔았다.",
+   "카레는 세 나라를 거쳐<br>우리나라에 왔다."
+  ],
+  "words": [
+   [
+    "향신료",
+    "음식에 향과 맛을<br>내는 재료"
+   ],
+   [
+    "카레가루",
+    "여러 향신료를<br>미리 섞은 가루"
+   ],
+   [
+    "카레라이스",
+    "밥에 카레를 얹은 음식"
+   ]
+  ]
+ },
+ "end": {
+  "q": "카레는 왜 노란색일까?",
+  "a": "강황이라는 향신료가 노랗거든. 강황은 땅속에서 자라는 줄기로 만들어.",
+  "h": "카레를 먹을 때<br>어떤 향이 나는지<br>말해 봐.",
+  "btn": "답 보기"
+ },
+ "quiz": {
+  "q": "카레는 어느 나라들을 거쳐 왔을까?",
+  "o": [
+   "인도, 영국, 일본",
+   "미국, 호주, 브라질",
+   "몽골, 이집트, 태국"
+  ],
+  "at": 2,
+  "k": "인도, 영국, 일본"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single round cream ceramic bowl plate seen from slightly above, half filled with fluffy white rice and half with thick golden-yellow curry with orange carrot and pale potato chunks, centered, large, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A low wooden table in a warm Indian kitchen: seven small brass bowls in a loose ring, each heaped with a different whole or ground spice (bright yellow turmeric, red chili powder, brown cumin seeds, green cardamom pods, black peppercorns, cinnamon sticks, orange coriander), a stone mortar and pestle in the middle. Saffron yellow, brick red and brass palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. An old English kitchen shelf by a rainy window: one large clear glass jar with a cork lid, filled with golden-yellow curry powder, big in the center, a wooden spoon with a little heap of the same golden powder, a few cinnamon sticks and cardamom pods, a blue-and-white teapot beside it. The jar is completely plain with no label. Slate blue, gold and cream palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A cozy Japanese wooden table with a paper lantern glow: a round cream ceramic plate, large in the center, half fluffy white rice and half thick golden-yellow curry with orange carrot and pale potato chunks, gentle thin steam, a metal spoon resting beside it, a small dish of red pickles, a pine branch outside the window. Warm amber, leaf green and cream palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A turmeric plant shown with its soil cut away: broad fresh green leaves above the ground, and below in dark brown earth a chubby knobbly rhizome with finger-like branches, one piece sliced open showing bright orange-yellow inside; a small wooden bowl of bright yellow powder on the grass beside it. Leaf green, earth brown and vivid yellow palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "카레의 뿌리는 인도 요리이고 인도에서는 요리를 저마다의 이름으로 부른다",
+   "url": "https://scroll.in/global/975067/how-indian-curry-became-japans-favourite-dish",
+   "note": "여러 지방의 요리가 'curry' 한 낱말로 묶임. 인도에서는 재료 이름 등으로 부름"
+  },
+  {
+   "claim": "요리마다 향신료를 다르게 쓴다",
+   "url": "https://atlasobscura.com/articles/what-is-curry-powder",
+   "note": "요리마다 향신료를 새로 갈아 썼다고 함. 마두르 재프리: 인도 사람은 카레가루를 쓰지 않는다"
+  },
+  {
+   "claim": "영국에서 향신료를 섞은 카레가루를 만들어 팔았다",
+   "url": "https://atlasobscura.com/articles/what-is-curry-powder",
+   "note": "'the British commercialized and sold spice blends under that broad rubric since at least 1784'. tastingtable.com: 인도 맛을 흉내 내려 만든 'a British invention'"
+  },
+  {
+   "claim": "영국식 카레가 일본으로 갔다",
+   "url": "https://japan-food.jetro.go.jp/en/feature/detail/731.html",
+   "note": "1870년대 영국 해군이 영국식 카레를 일본 해군에 전했다고 함. 길: 'from India to the UK, then to Japan'"
+  },
+  {
+   "claim": "일본에서 밥에 얹은 카레라이스가 됨",
+   "url": "https://publichistory.humanities.uva.nl/?p=6081",
+   "note": "'The Japanese did however choose to serve the curry with rice instead of bread like the British.'"
+  },
+  {
+   "claim": "우리나라 카레는 인도, 영국, 일본을 거쳐 왔다",
+   "url": "https://m.seoul.co.kr/news/2020/10/22/20201022029017",
+   "note": "'우리나라의 카레는 적어도 세 나라를 거쳐 들어와 변형된 음식이다.'"
+  },
+  {
+   "claim": "카레가 노란 것은 강황 때문, 강황은 땅속줄기",
+   "url": "https://fieldreport.caes.uga.edu/publications/C1371/",
+   "note": "노란색은 커큐민에서 나옴, 쓰는 부분은 땅속에서 자라는 줄기(rhizome). scroll.in: 카레가루는 'turmeric-heavy blend'"
+  }
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "ep": 146,
+ "date": "2027-02-12",
+ "topic": "밀물과 썰물",
+ "field": "과학",
+ "cat": "바다",
+ "home": {
+  "f": "바닷물은 왜 들어왔다 나갔다 할까?",
+  "q": "동해도 서해만큼 물이 빠질까?",
+  "tag": "바다 · 밀물과 썰물"
+ },
+ "cover": {
+  "h": "바닷물은<br>왜 들어왔다<br>나갔다 할까?",
+  "label": "바닷가 게"
+ },
+ "scenes": [
+  {
+   "k": "달의 힘",
+   "h": "달이 바닷물을<br>끌어당긴다",
+   "b": "멀리 있는 <em>달</em>이 지구를 끌어당겨. 바닷물은 출렁출렁 움직일 수 있어서 그 힘에 쏠려.",
+   "step": "달 띄우기",
+   "cap": "바다 위에 뜬 둥근 달"
+  },
+  {
+   "k": "부푼 바다",
+   "h": "바다가 두 군데서<br>볼록해진다",
+   "b": "달을 보는 쪽 바다가 <em>볼록</em>해져. 놀랍게도 달 반대쪽 바다도 함께 볼록해져!",
+   "step": "지구 보기",
+   "cap": "크게 나타낸 볼록한 바다"
+  },
+  {
+   "k": "도는 지구",
+   "h": "지구가 돌아서<br>물이 들고 난다",
+   "b": "지구가 돌며 볼록한 곳을 지나면 <em>밀물</em>, 벗어나면 <em>썰물</em>이야. 대개 하루 두 번씩 와.",
+   "step": "물 빼 보기",
+   "cap": "썰물에 드러난 갯벌"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "달이 바닷물을<br>끌어당긴다.",
+   "달 쪽과 반대쪽 바다가<br>함께 볼록해진다.",
+   "지구가 돌아서 밀물과<br>썰물이 번갈아 온다."
+  ],
+  "words": [
+   [
+    "밀물",
+    "바닷물이 들어와<br>높아지는 것"
+   ],
+   [
+    "썰물",
+    "바닷물이 빠져나가<br>낮아지는 것"
+   ],
+   [
+    "갯벌",
+    "썰물 때 드러나는<br>넓은 진흙 땅"
+   ]
+  ]
+ },
+ "end": {
+  "q": "동해도 서해만큼 물이 빠질까?",
+  "a": "동해는 한 뼘 남짓, 20~30센티미터만 오르내려. 서해 인천은 많을 때 8미터쯤이나 돼!",
+  "h": "바닷가에 가면<br>젖은 모래 금을<br>찾아 봐.",
+  "btn": "답 보기"
+ },
+ "quiz": {
+  "q": "밀물은 대개 하루에 몇 번 올까?",
+  "o": [
+   "두 번",
+   "다섯 번",
+   "열 번"
+  ],
+  "at": 2,
+  "k": "두 번"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single orange-brown shore crab seen from the front and slightly above, a broad shell, two claws and eight walking legs, standing on a small wet sand-coloured stone, centered, large, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A huge glowing full moon low over a calm wide sea, its silver path of light on the water, and the water gently swelling up in one smooth rounded hill beneath the moon. Silver, indigo and teal palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Seen from space: a round Earth covered in a clear blue layer of ocean that is stretched into a smooth oval, bulging equally on the left and on the right, with a small pale moon far to the right on the same line. Blue, green and ivory palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Wide shining mudflat at low tide at golden sunset: curving wet channels, small orange crabs, shells, and two little wooden boats resting on the mud, the sea far away in the distance. Amber, mauve and brown palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A rocky pine-topped seaside with clear deep blue-green water and a small red lighthouse, gentle waves touching the rocks, with a thin dark wet band on the rocks just above the water. Blue-green, pine and coral palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "달의 끌어당기는 힘이 주로 밀물·썰물을 일으킨다",
+   "url": "https://encykorea.aks.ac.kr/Article/E0051889",
+   "note": "한국민족문화대백과: '주로 달의 인력에 의해 조석, 즉 밀물과 썰물이 나타나게 된다.' 해의 영향은 달의 45% 정도(원고에서는 뺌)"
+  },
+  {
+   "claim": "달 쪽과 반대쪽 바다가 함께 볼록해진다",
+   "url": "https://science.nasa.gov/moon/tides",
+   "note": "NASA: 'causes the oceans to bulge out on both the side closest to the Moon and the side farthest from the Moon.'"
+  },
+  {
+   "claim": "지구가 돌며 볼록한 두 곳을 지나고, 대개 하루 두 번 밀물·썰물이 온다",
+   "url": "https://www.nesdis.noaa.gov/about/k-12-education/oceans-coasts/what-causes-tides",
+   "note": "'As the Earth rotates, your region of Earth passes through both of these bulges each day.' 'two high tides and two low tides occurs most days on most of the coastlines'. 정확히는 24시간 50분에 두 번(oceanservice.noaa.gov/facts/tidefrequency.html)"
+  },
+  {
+   "claim": "동해는 0.2~0.3m, 인천은 많을 때(대조차) 8.1m",
+   "url": "https://encykorea.aks.ac.kr/Article/E0051889",
+   "note": "'동해안의 조차는 0.2∼0.3m에 불과하다.' '북쪽으로 인천 8.1m' (평균 대조차). '한 뼘 남짓'은 아이 말로 견준 것"
+  }
+ ]
+}

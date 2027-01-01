@@ -1,0 +1,110 @@
+{
+ "ep": 189,
+ "date": "2027-01-26",
+ "topic": "고래 싸움에 새우 등 터진다",
+ "field": "국어",
+ "cat": "속담",
+ "home": {
+  "f": "고래 싸움에 왜 새우 등이 터질까?",
+  "q": "새우 등은 정말 갈라질 때가 있을까?",
+  "tag": "속담 · 고래와 새우"
+ },
+ "cover": {
+  "h": "고래 싸움에<br>왜 새우 등이<br>터질까?",
+  "label": "등 굽은 새우"
+ },
+ "scenes": [
+  {
+   "k": "고래와 새우",
+   "h": "고래는 크고<br>새우는 작다",
+   "b": "가장 큰 <em>대왕고래</em>는 33미터쯤까지 자라. 그 옆에 있으면 새우는 콩알만 해 보일 거야.",
+   "step": "크기 보기",
+   "cap": "커다란 고래와 작은 새우"
+  },
+  {
+   "k": "속담",
+   "h": "고래 틈에<br>새우가 끼인다",
+   "b": "속담에선 커다란 고래 둘이 힘을 겨뤄. 그 <em>틈</em>에 낀 새우만 괜히 혼쭐이 나지.",
+   "step": "틈 보기",
+   "cap": "두 고래 사이에 낀 새우"
+  },
+  {
+   "k": "속뜻",
+   "h": "큰 쪽이 다투면<br>작은 쪽이 애먹는다",
+   "b": "힘센 쪽끼리 다툴 때 사이에 낀 약한 쪽이 <em>애꿎게</em> 힘들어진다는 뜻이야. 잘못도 없는데 말이야.",
+   "step": "뜻 보기",
+   "cap": "물결에 흔들리는 작은 새우"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "고래는 아주 크고<br>새우는 아주 작다.",
+   "속담 속 새우는<br>고래 틈에 끼였다.",
+   "큰 쪽이 다투면<br>사이에 낀 쪽이 힘들다."
+  ],
+  "words": [
+   [
+    "속담",
+    "옛날부터 전해 온<br>짧고 재미난 말"
+   ],
+   [
+    "틈",
+    "둘 사이의 좁은 자리"
+   ],
+   [
+    "애꿎다",
+    "잘못 없이<br>억울한 일을 겪다"
+   ]
+  ]
+ },
+ "end": {
+  "q": "새우 등은 정말 갈라질 때가 있을까?",
+  "a": "응, 자랄 때야! 머리 뒤쪽 껍질이 갈라지면 새우가 쏙 빠져나와.",
+  "h": "고래와 새우를<br>한 종이에<br>그려 봐.",
+  "btn": "답 보기"
+ },
+ "quiz": {
+  "q": "고래 틈에 낀 새우는 누구를 뜻할까?",
+  "o": [
+   "사이에 낀 약한 쪽",
+   "싸움을 건 힘센 쪽",
+   "싸움을 말린 쪽"
+  ],
+  "at": 2,
+  "k": "약한 쪽"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single plump coral-pink shrimp, side view facing left, curved back of neat overlapping shell segments, long thin curling antennae, small round black eye, thin legs underneath, fan-shaped tail, natural anatomy, no claws like hands, no mouth, centered, large, filling most of the picture, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no faces, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Underwater: one enormous blue-grey blue whale seen from the side, whole body, stretching across the middle, two flippers and a wide tail fluke; just below its chin one tiny coral-pink shrimp glowing in a sunbeam. Teal and blue palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Underwater, seen from above: two large blue-grey whales swimming toward each other from left and right, not touching, raising big round swirls of turquoise water, calm and not scary; exactly one small coral-pink shrimp in the gap between them, tail curled. Turquoise and gold light. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. One coral-pink shrimp drawn large in the center, curled up and tumbling in a big spiral ripple of emerald-green water with bubbles; far behind, two faint whale tails swimming away. Emerald and coral palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Sea floor at night with pink coral and sand: a coral-pink shrimp with fresh shiny shell beside its empty, see-through old shell, which has a neat open split just behind the head; both the same shape. Violet, pink and sand palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "대왕고래는 33미터쯤까지 자란다",
+   "url": "https://www.fisheries.noaa.gov/species/blue-whale",
+   "note": "NOAA: 'Up to 110 feet'(약 33.5미터), 남극 쪽 기준"
+  },
+  {
+   "claim": "고래 싸움에 새우 등 터진다는 힘센 쪽 싸움에 낀 약한 쪽이 애꿎은 피해를 입는다는 뜻",
+   "url": "https://hangyo.com/mobile/article.html?no=74608",
+   "note": "'힘이 센 놈들끼리 싸우는데 뜻하지 않게 사이에 끼여 애꿎은 피해를 입는 경우를 뜻한다' (국어 연재 글, 사전 원문은 아님)"
+  },
+  {
+   "claim": "옛 책에도 있는 속담이다(큰 쪽 싸움에 작은 쪽이 화를 입음)",
+   "url": "https://sgsg.hankyung.com/article/2006010413641",
+   "note": "순오지·동언고략 인용: '큰 놈들 싸움에 작은 놈이 화를 입는다는 말이다'"
+  },
+  {
+   "claim": "새우는 자랄 때 머리 뒤쪽 껍질이 갈라지고 그 틈으로 빠져나온다",
+   "url": "https://www.shrimpscience.com/articles/molting-and-common-problems/",
+   "note": "'supposed to split at the top just behind its head', 'bend its head and body through the gap and quickly jump out, leaving its old shell behind' (새우 기르기 전문 사이트)"
+  },
+  {
+   "claim": "절지동물은 묵은 껍질을 가르고 나온다",
+   "url": "https://evolution.berkeley.edu/the-basics-of-molting",
+   "note": "UC버클리: 'puffing itself up and splitting the exoskeleton'"
+  }
+ ]
+}

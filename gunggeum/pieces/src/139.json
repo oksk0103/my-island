@@ -1,0 +1,110 @@
+{
+ "ep": 139,
+ "date": "2027-02-05",
+ "topic": "심장",
+ "field": "과학",
+ "cat": "우리 몸",
+ "home": {
+  "f": "심장은 하루에 몇 번이나 뛸까?",
+  "q": "뛰어놀면 심장은 왜 빨리 뛸까?",
+  "tag": "우리 몸 · 심장"
+ },
+ "cover": {
+  "h": "심장은<br>하루에 몇 번<br>뛸까?",
+  "label": "두근두근 심장"
+ },
+ "scenes": [
+  {
+   "k": "피 펌프",
+   "h": "심장은<br>주먹만 한 펌프다",
+   "b": "심장은 쉬지 않고 움직이는 <em>근육</em>이야. 쿵 뛸 때마다 온몸으로 피를 보내.",
+   "step": "쿵쿵 뛰기",
+   "cap": "물길마다 물을 보내는 펌프"
+  },
+  {
+   "k": "동물 심장",
+   "h": "작은 생쥐 심장은<br>훨씬 빨리 뛴다",
+   "b": "생쥐 심장은 1분에 <em>700번</em>까지도 뛰어. 커다란 코끼리 심장은 1분에 30번쯤만 쿵, 쿵.",
+   "step": "견줘 보기",
+   "cap": "작은 생쥐와 커다란 코끼리"
+  },
+  {
+   "k": "하루 종일",
+   "h": "사람 심장은 하루에<br>10만 번쯤 뛴다",
+   "b": "사람 심장은 쉴 때 1분에 70번쯤 뛰어. 밤낮으로 쿵쿵, 하루를 모으면 <em>10만</em> 번쯤이야!",
+   "step": "모아 보기",
+   "cap": "하루치 쿵쿵을 구슬로 모으면"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "심장은 온몸으로<br>피를 보낸다.",
+   "생쥐 심장은 빠르고<br>코끼리 심장은 느리다.",
+   "사람 심장은 하루에<br>10만 번쯤 뛴다."
+  ],
+  "words": [
+   [
+    "펌프",
+    "물 같은 것을<br>밀어 보내는 기계"
+   ],
+   [
+    "근육",
+    "오므렸다 폈다 하며<br>힘을 내는 살"
+   ],
+   [
+    "맥박",
+    "손목에서 느껴지는<br>심장의 쿵쿵"
+   ]
+  ]
+ },
+ "end": {
+  "q": "뛰어놀면 심장은 왜 빨리 뛸까?",
+  "a": "근육에 산소가 더 많이 필요하거든. 그래서 피를 더 빨리 보내.",
+  "h": "손목에 두 손가락을<br>가만히 대고<br>쿵쿵을 느껴 봐.",
+  "btn": "답 보기"
+ },
+ "quiz": {
+  "q": "코끼리 심장은 1분에 몇 번쯤 뛸까?",
+  "o": [
+   "30번쯤",
+   "700번쯤",
+   "2000번쯤"
+  ],
+  "at": 1,
+  "k": "30번쯤"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single plump simple heart-shaped cushion toy in warm coral red velvet with soft highlights and neat stitching, centered, large, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A friendly old-fashioned coral-red garden water pump large in the center, sending clear sparkling water into several little winding channels that branch out through a moonlit garden to many small flowers and plants. Coral red, aqua and leaf green palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A tiny brown mouse (four legs, long tail) and a huge gentle grey elephant (four legs, one trunk, two tusks) standing facing each other on a warm savanna meadow, showing the great difference in size. Natural animal expressions. Honey, dusty grey and sage palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A very large round glass jar in the center filled to the brim with thousands of tiny shiny red beads, a few beads spilled around it, on a wooden windowsill; through the window the left half of the sky shows a golden sun and the right half a crescent moon with stars. Ruby red, gold and blue palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A happy-go-lucky brown and white puppy running fast across a grassy hill, side view, four legs clearly separated in mid-stride, ears flying, chasing a red ball, mouth closed. Spring green, sky blue and warm brown palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "심장은 근육이고 주먹만 하며 펌프처럼 피를 보낸다",
+   "url": "https://akronchildrens.org/kidshealth/en/kids/heart.html",
+   "note": "'Your heart is really a muscle.' 'about the size of your fist' 'sort of like a pump'"
+  },
+  {
+   "claim": "생쥐 심장은 1분에 700번까지, 코끼리 심장은 30번쯤 뛴다",
+   "url": "https://www.ucl.ac.uk/culture-online/creating-aspirations-grant-museum-takeover/visit-museum/7-elephant-heart",
+   "note": "코끼리 '30 times a minute', 생쥐는 1분에 700번까지. NWF 블로그도 아시아코끼리 쉴 때 약 30번"
+  },
+  {
+   "claim": "사람 심장은 쉴 때 1분에 70번쯤, 하루 10만 번쯤 뛴다",
+   "url": "https://blog.nwf.org/2011/02/valentines-day-some-animals-really-have-heart/",
+   "note": "'beats around 72 times a minute when at rest', 'that's 100,000 times a day'. 72×60×24=103,680. 아이는 조금 더 빠를 수 있음(프런티어스 키즈: children often have slightly higher rates)"
+  },
+  {
+   "claim": "움직이면 근육에 산소가 더 필요해 심장이 빨리 뛴다",
+   "url": "https://www.scientificamerican.com/article/jumping-heartbeat-exercise-your-pulse-bring-science-home/",
+   "note": "'your muscles need extra oxygen', 'your heart starts pumping faster'"
+  },
+  {
+   "claim": "손목에 두 손가락을 대면 맥박을 느낀다",
+   "url": "https://www.scientificamerican.com/article/jumping-heartbeat-exercise-your-pulse-bring-science-home/",
+   "note": "'two fingers (not your thumb…) on the underside of your wrist'"
+  }
+ ]
+}

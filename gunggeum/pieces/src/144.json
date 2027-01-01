@@ -1,0 +1,105 @@
+{
+ "ep": 144,
+ "date": "2027-02-10",
+ "topic": "적도",
+ "field": "과학",
+ "cat": "땅",
+ "home": {
+  "f": "적도 나라는 왜 늘 여름일까?",
+  "q": "적도 가까이에도 눈 쌓인 산이 있을까?",
+  "tag": "땅 · 적도"
+ },
+ "cover": {
+  "h": "적도 나라는<br>왜 늘<br>여름일까?",
+  "label": "햇살 속 야자나무"
+ },
+ "scenes": [
+  {
+   "k": "둥근 지구",
+   "h": "지구가 둥글어서<br>햇빛이 달리 닿는다",
+   "b": "지구 한가운데를 빙 두른 줄을 <em>적도</em>라고 해. 둥근 지구는 곳마다 햇빛 각도가 달라.",
+   "step": "지구 보기",
+   "cap": "햇빛을 받는 둥근 지구"
+  },
+  {
+   "k": "곧은 햇빛",
+   "h": "적도에는 햇빛이<br>곧게 내리쬔다",
+   "b": "햇빛이 <em>곧게</em> 내리면 좁은 땅에 모여 뜨거워. 북극과 남극에는 비스듬히 스쳐서 약해.",
+   "step": "햇빛 비추기",
+   "cap": "머리 위에서 쏟아지는 햇빛"
+  },
+  {
+   "k": "비의 계절",
+   "h": "일 년 내내<br>비슷하게 덥다",
+   "b": "적도 둘레는 일 년 내내 <em>기온</em>이 비슷해. 계절은 덥고 추운 것 대신 비가 많고 적은 걸로 나눠.",
+   "step": "비 내리기",
+   "cap": "비 내리는 더운 숲"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "둥근 지구는 곳마다<br>햇빛 각도가 다르다.",
+   "적도에는 햇빛이<br>곧게 내리쬔다.",
+   "그래서 적도 둘레는<br>일 년 내내 덥다."
+  ],
+  "words": [
+   [
+    "적도",
+    "지구 한가운데를<br>빙 두른 상상의 줄"
+   ],
+   [
+    "비스듬히",
+    "한쪽으로 기울어지게"
+   ],
+   [
+    "기온",
+    "공기의 따뜻한 정도"
+   ]
+  ]
+ },
+ "end": {
+  "q": "적도 가까이에도 눈 쌓인 산이 있을까?",
+  "a": "있어! 아프리카 킬리만자로는 높이가 5895미터야. 높은 곳은 추워서 꼭대기에 눈과 얼음이 있어.",
+  "h": "손전등을 벽에<br>곧게, 비스듬히<br>비춰 봐.",
+  "btn": "답 보기"
+ },
+ "quiz": {
+  "q": "적도 둘레는 무엇으로 계절을 나눌까?",
+  "o": [
+   "비가 많고 적음",
+   "눈이 많고 적음",
+   "낙엽이 지는 때"
+  ],
+  "at": 2,
+  "k": "비가 많고 적은"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single tall coconut palm tree with lush green fronds and a few coconuts, leaning slightly, glowing in warm sunlight, centered, large, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. The whole round Earth floating in space lit from the left by warm golden sunlight, the middle belt of the globe brightest and lush green, the top and bottom white with ice and dimmer. Gold, green and icy blue palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A tropical beach at noon: a bright small sun straight overhead, strong golden beams falling straight down onto palm trees, turquoise sea and warm sand, with very short shadows right under the trees. Turquoise and gold palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A lush tropical rainforest in warm rain: giant glossy green leaves, a red hibiscus flower, fat silver raindrops, a toucan with a big orange beak resting on a branch. Emerald, red and silver palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Wide golden African savanna with flat-topped acacia trees and two giraffes, and behind them a huge broad mountain with a snow-white flat top under a soft morning sky. Gold, violet and white palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "지구가 공처럼 둥글어 적도가 극보다 훨씬 센 햇빛을 받는다",
+   "url": "https://sealevel.jpl.nasa.gov/ocean-observation/understanding-climate/the-earth/",
+   "note": "NASA JPL: 'the surface gets much more intense sunlight (heat) at the equator than at the poles.'"
+  },
+  {
+   "claim": "적도에는 햇빛이 곧게, 극에는 비스듬히 스친다",
+   "url": "https://sealevel.jpl.nasa.gov/ocean-observation/understanding-climate/the-earth/",
+   "note": "춘분·추분 기준: 'the Sun passes directly overhead at noon on the equator', 극에서는 'its rays skim mostly horizontally over the surface'. 북위 60도에서는 같은 땅이 적도의 절반 세기만 받음. 적도도 날마다 꼭 머리 위는 아님"
+  },
+  {
+   "claim": "열대는 일 년 내내 기온이 비슷하고 계절은 비와 구름으로 나뉜다",
+   "url": "https://www.noaa.gov/jetstream/tropical",
+   "note": "NOAA: 'the high temperature is maintained with little variation throughout the year.' 'the seasons are not distinguished by warm and cold periods but by variation of rainfall and cloudiness.'"
+  },
+  {
+   "claim": "킬리만자로는 적도 가까이 있고 5895미터이며 꼭대기에 눈과 얼음이 있다",
+   "url": "https://science.nasa.gov/earth/earth-observatory/the-zones-of-kilimanjaro-89605/",
+   "note": "NASA: 'a tropical latitude close to the equator', 5895 meters, 'capped with snow and ice'. 위로 갈수록 'The climate is colder'"
+  }
+ ]
+}

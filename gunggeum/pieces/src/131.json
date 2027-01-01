@@ -1,0 +1,115 @@
+{
+ "ep": 131,
+ "date": "2027-01-28",
+ "topic": "개미 냄새길",
+ "field": "과학",
+ "cat": "곤충",
+ "home": {
+  "f": "개미는 왜 한 줄로 걸어갈까?",
+  "q": "먹이가 떨어지면 냄새길은 어떻게 될까?",
+  "tag": "곤충 · 개미 냄새길"
+ },
+ "cover": {
+  "h": "개미는 왜<br>한 줄로<br>걸어갈까?",
+  "label": "길 나선 개미"
+ },
+ "scenes": [
+  {
+   "k": "냄새길",
+   "h": "먹이를 찾은 개미가<br>냄새를 남긴다",
+   "b": "먹이를 찾은 개미는 집에 가며 땅에 냄새를 묻혀. 이 냄새가 <em>페로몬</em>이야.",
+   "step": "길 남기기",
+   "cap": "냄새길을 남기며 가는 개미"
+  },
+  {
+   "k": "더듬이",
+   "h": "더듬이로 냄새를<br>맡아 따라간다",
+   "b": "개미는 코 대신 <em>더듬이</em>로 냄새를 맡아. 친구가 남긴 냄새만 졸졸 따라가지.",
+   "step": "맡아 보기",
+   "cap": "더듬이로 냄새 맡는 개미"
+  },
+  {
+   "k": "진한 길",
+   "h": "많이 다닐수록<br>냄새가 진해진다",
+   "b": "뒤따른 개미도 돌아오며 냄새를 <em>보태</em>. 길이 점점 진해져 긴 줄이 되는 거야.",
+   "step": "줄 서 보기",
+   "cap": "먹이를 나르는 개미 줄"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "먹이를 찾은 개미가<br>냄새길을 남긴다.",
+   "다른 개미가 더듬이로<br>냄새를 맡고 따라간다.",
+   "여럿이 냄새를 보태서<br>긴 줄이 된다."
+  ],
+  "words": [
+   [
+    "페로몬",
+    "동물이 서로 알리려고<br>내는 냄새 물질"
+   ],
+   [
+    "더듬이",
+    "개미 머리에 달린<br>가느다란 한 쌍"
+   ],
+   [
+    "먹이",
+    "동물이 먹는 것"
+   ]
+  ]
+ },
+ "end": {
+  "q": "먹이가 떨어지면 냄새길은 어떻게 될까?",
+  "a": "개미들이 더는 냄새를 묻히지 않아. 그래서 냄새길이 차츰 사라져.",
+  "h": "개미 줄을<br>만나면 눈으로<br>따라가 봐.",
+  "btn": "답 보기"
+ },
+ "quiz": {
+  "q": "개미는 무엇으로 냄새를 맡을까?",
+  "o": [
+   "더듬이",
+   "뒷다리",
+   "배 끝"
+  ],
+  "at": 1,
+  "k": "더듬이"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single glossy reddish-brown ant with exactly six legs, two elbowed antennae, and a body of three clear parts, friendly and clean, side view facing left, walking, natural insect head with no human expression, centered, large, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no outline around the picture, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. The same glossy reddish-brown ant with exactly six legs, two elbowed antennae, and a body of three clear parts as the reference, large, walking home over mossy ground carrying one golden cookie crumb in its jaws, leaving behind it a softly glowing thin honey-gold trail on the ground that leads back to a big cookie crumb pile. Moss green, honey gold and brown palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos. (표지 그림을 referenceImages로 줌)",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no outline around the picture, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Close-up of the head and front of the same glossy reddish-brown ant with exactly six legs, two elbowed antennae, and a body of three clear parts as the reference, very large, its two elbowed antennae bent down and touching a softly glowing honey-gold trail on a pebble, tiny gold sparkles rising toward the antennae. Violet dusk, gold and reddish-brown palette. Natural insect head with no human expression. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos. (표지 그림을 referenceImages로 줌)",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no outline around the picture, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Seen from slightly above, one long gently curving single-file line of reddish-brown ants, each with six legs and two antennae, following a bright honey-gold glowing trail between clover leaves from a cut strawberry to a small round nest hole in the earth, some carrying tiny red strawberry bits. Strawberry red, clover green and gold palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no outline around the picture, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A quiet forest floor under moonlight: a faint, nearly vanished honey-gold trail breaking up into tiny fading sparkles over moss, one reddish-brown ant with six legs standing at its end beside an empty clean strawberry leaf cap. Silver blue, moss and faint gold palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "먹이를 찾은 개미는 집으로 돌아오며 길 페로몬을 묻힌다",
+   "url": "https://www.uky.edu/Ag/Entomology/ythfacts/allyr/ants.htm",
+   "note": "'they secrete an invisible chemical called \"trail pheromone\" as they return'"
+  },
+  {
+   "claim": "다른 개미가 그 길을 따라 먹이로 간다",
+   "url": "https://www.uky.edu/Ag/Entomology/ythfacts/allyr/ants.htm",
+   "note": "'Other worker ants then follow the trail right to the food.'"
+  },
+  {
+   "claim": "개미는 더듬이(끝)로 냄새를 알아차린다",
+   "url": "https://www.sciencefocus.com/nature/why-do-ants-walk-in-a-line",
+   "note": "'The tips of their antennae translate the chemical ‘words’', 'they're literally just following their noses.'"
+  },
+  {
+   "claim": "뒤따른 개미도 돌아오며 냄새를 보탠다",
+   "url": "https://www.uky.edu/Ag/Entomology/ythfacts/allyr/ants.htm",
+   "note": "'Each worker then reinforces the trail on the way back.'"
+  },
+  {
+   "claim": "많이 다닐수록 길의 냄새가 진해진다",
+   "url": "https://www.smithsonianmag.com/science-nature/sugar-cube-sized-robotic-ants-mimic-real-foraging-behavior-11201586/",
+   "note": "'as more ants follow the path to food, pheromones become more concentrated along the path'"
+  },
+  {
+   "claim": "먹이가 떨어지면 냄새를 더 묻히지 않아 길이 차츰 사라진다",
+   "url": "https://www.uky.edu/Ag/Entomology/ythfacts/allyr/ants.htm",
+   "note": "'When all the food is gone, the workers no longer secrete trail pheromone and eventually the trail fades away.'"
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "ep": 148,
+ "date": "2027-02-14",
+ "topic": "먹먹한 귀",
+ "field": "과학",
+ "cat": "우리 몸",
+ "home": {
+  "f": "비행기를 타면 왜 귀가 먹먹할까?",
+  "q": "내릴 때 자면 왜 더 먹먹할까?",
+  "tag": "우리 몸 · 먹먹한 귀"
+ },
+ "cover": {
+  "h": "비행기 타면<br>왜 귀가<br>먹먹할까?",
+  "label": "귀가 먹먹한 토끼"
+ },
+ "scenes": [
+  {
+   "k": "기압",
+   "h": "높이 오르면<br>공기가 덜 누른다",
+   "b": "공기가 누르는 힘을 <em>기압</em>이라고 해. 높이 오르면 약해져서 과자 봉지가 빵빵해져!",
+   "step": "올라가 보기",
+   "cap": "하늘에서 빵빵해진 과자 봉지"
+  },
+  {
+   "k": "고막",
+   "h": "귀 안과 밖의<br>힘이 달라진다",
+   "b": "귓속에는 얇은 막인 <em>고막</em>이 있어. 안과 밖에서 미는 힘이 다르면 고막이 잘 못 움직여 먹먹해.",
+   "step": "귓속 보기",
+   "cap": "한쪽으로 밀려 팽팽해진 북"
+  },
+  {
+   "k": "작은 길",
+   "h": "꿀꺽 삼키면<br>작은 길이 열린다",
+   "b": "귀와 목 뒤는 <em>이관</em>이라는 작은 길로 이어져. 침을 삼키거나 하품하면 열려서 힘이 같아져.",
+   "step": "하품하기",
+   "cap": "크게 하품하는 토끼"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "높이 오르면 공기가<br>누르는 힘이 약해진다.",
+   "귀 안팎의 힘이 달라<br>고막이 먹먹해진다.",
+   "삼키거나 하품하면<br>작은 길이 열린다."
+  ],
+  "words": [
+   [
+    "기압",
+    "공기가 누르는 힘"
+   ],
+   [
+    "고막",
+    "귓속에 있는<br>얇고 둥근 막"
+   ],
+   [
+    "이관",
+    "귀와 목 뒤를<br>잇는 작은 길"
+   ]
+  ]
+ },
+ "end": {
+  "q": "내릴 때 자면 왜 더 먹먹할까?",
+  "a": "잠들면 침을 덜 삼켜서 작은 길이 덜 열려. 그래서 깨어 있는 게 좋아.",
+  "h": "침을 꿀꺽 삼켜<br>귀에서 나는<br>소리를 들어 봐.",
+  "btn": "답 보기"
+ },
+ "quiz": {
+  "q": "귀로 가는 작은 길은 언제 열릴까?",
+  "o": [
+   "침을 삼킬 때",
+   "눈을 감을 때",
+   "손뼉을 칠 때"
+  ],
+  "at": 2,
+  "k": "삼키"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single fluffy cream-white rabbit centered, large, sitting, one long ear standing up and the other flopped down, head slightly tilted with a puzzled look, natural animal face, big dark eyes, pink nose, closed mouth, small sky-blue scarf, soft paws with no fingers, no question marks, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. On a small wooden tray by a round airplane window, one plain shiny coral-orange snack bag with no printing, puffed up tight and round like a pillow, drawn large; a few plain round potato chips beside it; outside the window a bright blue sky above a sea of sunlit small white clouds. Coral, sky-blue and cream palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. One small round wooden drum seen from the side and slightly in front, drawn large, its thin cream skin bulging outward to one side like a stretched dome, soft glowing golden specks of air packed inside the see-through drum body and only a few specks outside. Gold, teal and warm wood palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. a fluffy cream-white rabbit with long ears, big dark eyes, pink nose and a small sky-blue scarf, natural animal mouth, soft paws with no fingers, drawn large, sitting on a soft plum-coloured seat cushion beside a round airplane window with a twilight sky, yawning widely with eyes squeezed shut, both long ears lifting up lightly, tiny golden specks drifting near the ears. Plum, lavender and gold palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. a fluffy cream-white rabbit with long ears, big dark eyes, pink nose and a small sky-blue scarf, natural animal mouth, soft paws with no fingers, drawn large, wide awake and looking out of a big round airplane window at tiny warm lights of a town far below at night, beside it a small plain blue cup of water with a straw. Deep teal, amber and cream palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "공기가 누르는 힘은 높이 오를수록 약해지고 그래서 과자 봉지가 부푼다",
+   "url": "https://www.science-sparks.com/why-do-crisp-packets-puff-up-at-high-altitude-the-science-explained/",
+   "note": "오르면 바깥 기압이 떨어지고 봉지 안 공기는 그대로라 밖으로 밀어 부푼다는 설명(도구 요약). 보스턴 과학관(mos.org/video/why-do-chip-bags-puff-planes)도 비행기 안 봉지를 같은 까닭으로 설명"
+  },
+  {
+   "claim": "고막은 귓속의 얇고 둥근 막이다",
+   "url": "https://my.clevelandclinic.org/health/body/24642-tympanic-membrane-eardrum",
+   "note": "클리블랜드 클리닉: 'thin, circular layer of tissue that separates your outer ear from your middle ear.'"
+  },
+  {
+   "claim": "귀 안팎의 기압이 다르면 고막이 평소처럼 움직이지 못해 먹먹하다",
+   "url": "https://www.mayoclinic.org/diseases-conditions/airplane-ear/symptoms-causes/syc-20351701",
+   "note": "메이요 클리닉: 'The mismatch keeps the eardrum … from moving as usual.' 증상에 귀가 꽉 찬 느낌과 먹먹하게 들림"
+  },
+  {
+   "claim": "귀와 목 뒤는 작은 길로 이어진다",
+   "url": "https://kidshealth.org/NAPNAP/en/parents/flying-ears.html",
+   "note": "'a passageway that leads from the middle ear to the back of the throat behind the nose.' 서울아산병원(amc.seoul.kr/asan/healthinfo/body/bodyDetail.do?bodyId=226): '중이와 코인두를 연결하는 부분을 이관이라 합니다', 유스타키오관이라고도 함. '하품을 하거나 침을 삼킬 때 열리면서'"
+  },
+  {
+   "claim": "삼키거나 하품하면 그 길이 열려 안팎의 힘이 같아진다",
+   "url": "https://www.mayoclinic.org/diseases-conditions/airplane-ear/symptoms-causes/syc-20351701",
+   "note": "'Swallowing or yawning opens the eustachian tube.' 'This equals out the air pressure.'"
+  },
+  {
+   "claim": "잠들면 침을 덜 삼켜 힘을 맞추기 어렵다, 뜨고 내릴 때 깨어 있기",
+   "url": "https://kidshealth.org/NAPNAP/en/parents/flying-ears.html",
+   "note": "'Stay awake for takeoff and landing.' 'During sleep, we don't swallow as often'"
+  }
+ ]
+}

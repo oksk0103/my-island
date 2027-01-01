@@ -1,0 +1,115 @@
+{
+ "ep": 123,
+ "date": "2027-01-20",
+ "topic": "얼음 밑 물고기",
+ "field": "과학",
+ "cat": "날씨",
+ "home": {
+  "f": "얼음 밑 물고기는 어떻게 살까?",
+  "q": "물고기는 눈을 감고 잘까?",
+  "tag": "날씨 · 얼음 밑 물고기"
+ },
+ "cover": {
+  "h": "얼음 밑<br>물고기는<br>어떻게 살까?",
+  "label": "겨울 잉어"
+ },
+ "scenes": [
+  {
+   "k": "무거운 물",
+   "h": "4도쯤인 물이<br>가장 무겁다",
+   "b": "물은 <em>4도</em>쯤일 때 가장 무거워. 그래서 이 물이 연못 바닥으로 가라앉아 모여.",
+   "step": "바닥 보기",
+   "cap": "바닥은 얼지 않은 겨울 연못"
+  },
+  {
+   "k": "얼음 이불",
+   "h": "얼음은 물 위에<br>떠서 덮어 준다",
+   "b": "얼음은 물보다 가벼워서 위에 떠. <em>이불</em>처럼 덮여서 밑의 물이 천천히 식어.",
+   "step": "얼음 덮기",
+   "cap": "연못 위를 덮은 얼음"
+  },
+  {
+   "k": "겨울 쉼",
+   "h": "물고기는 바닥에서<br>겨울을 쉰다",
+   "b": "물고기는 깊은 곳에 모여 거의 안 움직여. <em>심장</em>도 천천히 뛰고 먹이도 조금만 있으면 돼.",
+   "step": "들여다보기",
+   "cap": "바닥에 모여 쉬는 잉어들"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "4도쯤인 물이 무거워<br>바닥에 모인다.",
+   "얼음이 물 위에 떠서<br>이불처럼 덮는다.",
+   "물고기는 바닥에서<br>천천히 겨울을 쉰다."
+  ],
+  "words": [
+   [
+    "4도",
+    "물이 가장 무거워지는<br>차가운 온도"
+   ],
+   [
+    "가라앉다",
+    "물 아래로 내려가다"
+   ],
+   [
+    "심장",
+    "온몸에 피를 보내는 곳"
+   ]
+  ]
+ },
+ "end": {
+  "q": "물고기는 눈을 감고 잘까?",
+  "a": "물고기는 거의 다 눈꺼풀이 없어. 그래서 눈을 뜬 채로 쉬어.",
+  "h": "얼음 한 조각을<br>물에 띄워<br>살펴봐.",
+  "btn": "답 보기"
+ },
+ "quiz": {
+  "q": "겨울에 물고기 심장은 어떻게 될까?",
+  "o": [
+   "천천히 뛴다",
+   "훨씬 빨리 뛴다",
+   "얼음처럼 언다"
+  ],
+  "at": 2,
+  "k": "천천히 뛰고"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single plump golden-olive carp with warm cream belly and soft amber fins centered, large, filling most of the picture, whole body seen from the side facing left, small closed natural fish mouth with two tiny barbels, round dark eye, neat shiny scales, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Cutaway side view of a quiet winter pond: thin pale ice and snowy banks on top, clear teal water below, and the deepest water at the pebbly bottom glowing gently warmer amber-teal, with green water plants and smooth stones. One golden-olive carp with amber fins swims low near the bottom. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Close view at the surface of a winter pond: a thick clear sheet of pale turquoise ice with soft snow on top floats across the water like a quilt, pretty frost patterns and trapped round air bubbles in the ice, dark teal calm water beneath, snowy reeds and bare branches beside it in moonlight. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Underwater at the bottom of a winter pond: four golden-olive carp with amber fins and cream bellies, drawn large, rest close together almost still just above smooth pebbles and soft green water plants, facing the same way, small closed natural fish mouths, a faint pale ice ceiling far above. Warm amber and deep green palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Night in a pond in moonlight: one golden-olive carp with amber fins, drawn large, side view, hovers still among tall water plants near a rounded stone, its round dark eye clearly open with no eyelid, soft silver moonbeams in the water. Silver, violet-blue and gold palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "물은 4도쯤에서 가장 무겁다(밀도가 가장 크다)",
+   "url": "https://rmets.org/metmatters/frozen-ponds",
+   "note": "영국왕립기상학회: 'The maximum density of liquid water occurs at 4⁰C'"
+  },
+  {
+   "claim": "그 물이 연못 바닥으로 가라앉고 바닥은 4도쯤으로 남는다",
+   "url": "https://rmets.org/metmatters/frozen-ponds",
+   "note": "'this water then sinks to the bottom of the pond' / 'the bottom of the pond remains at around 4⁰C'"
+  },
+  {
+   "claim": "얼음은 물보다 가벼워 위에 뜬다",
+   "url": "https://www.gi.alaska.edu/alaska-science-forum/surprises-ice",
+   "note": "알래스카대: 'ice is less dense than water of any temperature'"
+  },
+  {
+   "claim": "얼음이 덮여 밑의 물이 천천히 식는다",
+   "url": "https://oceanservice.noaa.gov/facts/fish-freeze.html",
+   "note": "NOAA: 얼음층이 'provides some insulation'이라 물이 열을 지킨다고 함. 알래스카대는 얼음이 아주 좋은 단열재는 아니지만 열이 빠지는 것을 늦춘다고 함"
+  },
+  {
+   "claim": "물고기는 깊은 바닥에 모여 거의 안 움직이고, 심장이 느려지고 먹이가 덜 필요하다",
+   "url": "https://oceanservice.noaa.gov/facts/fish-freeze.html",
+   "note": "'most fish simply school in the deepest pools' / 심장이 느려지고 먹이와 산소가 덜 필요하며 거의 움직이지 않는다고 함"
+  },
+  {
+   "claim": "물고기는 거의 다 눈꺼풀이 없고, 대부분 쉰다",
+   "url": "https://oceanservice.noaa.gov/facts/fish-sleep.html",
+   "note": "페이지 소개 글에 'except for sharks, most fish don't have eyelids', 본문에 'most fish do rest'. 눈을 뜬 채라는 말은 눈꺼풀이 없다는 데서 이은 것"
+  }
+ ]
+}

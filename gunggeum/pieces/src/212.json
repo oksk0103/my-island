@@ -1,0 +1,110 @@
+{
+ "ep": 212,
+ "date": "2027-02-18",
+ "topic": "피사의 탑",
+ "field": "국어",
+ "cat": "세계 이야기",
+ "home": {
+  "f": "피사의 탑은 왜 기울었을까?",
+  "q": "지금도 탑은 점점 더 기울까?",
+  "tag": "세계 이야기 · 피사의 탑"
+ },
+ "cover": {
+  "h": "피사의 탑은<br>왜 옆으로<br>기울었을까?",
+  "label": "기울어진 피사의 탑"
+ },
+ "scenes": [
+  {
+   "k": "삐딱",
+   "h": "짓는 도중에<br>벌써 기울었다",
+   "b": "이탈리아의 피사의 탑은 여덟 층짜리야. 그런데 겨우 <em>3층</em>쯤 쌓았을 때부터 기울었대.",
+   "step": "쌓아 보기",
+   "cap": "3층까지 쌓은 탑"
+  },
+  {
+   "k": "바나나",
+   "h": "바로잡으려다<br>탑이 휘었다",
+   "b": "위층은 기울기를 바로잡는 쪽으로 비스듬히 쌓았어. 그래서 탑이 <em>바나나</em>처럼 살짝 휘었지.",
+   "step": "층 올리기",
+   "cap": "살짝 휜 여덟 층 탑"
+  },
+  {
+   "k": "땅속",
+   "h": "탑 밑의 땅이<br>너무 물렀다",
+   "b": "탑 밑은 강이 쌓아 놓은 <em>무른</em> 흙이야. 남쪽 땅이 더 잘 눌려서 그쪽으로 기운 거야.",
+   "step": "땅속 보기",
+   "cap": "한쪽이 더 눌린 탑 밑의 흙"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "탑은 3층쯤 쌓았을 때<br>벌써 기울었다.",
+   "바로잡으며 쌓다가<br>탑이 살짝 휘었다.",
+   "무른 땅이 한쪽만 더<br>눌려서 탑이 기울었다."
+  ],
+  "words": [
+   [
+    "피사",
+    "탑이 있는 이탈리아 도시"
+   ],
+   [
+    "무르다",
+    "단단하지 않고 물렁하다"
+   ],
+   [
+    "비스듬히",
+    "한쪽으로 조금 기운 모양"
+   ]
+  ]
+ },
+ "end": {
+  "q": "지금도 탑은 점점 더 기울까?",
+  "a": "지금은 괜찮아. 북쪽 땅 밑 흙을 조금 빼냈더니 탑이 살짝 바로 섰거든.",
+  "h": "젖은 모래 위에<br>블록 탑을<br>쌓아 봐.",
+  "btn": "답 보기"
+ },
+ "quiz": {
+  "q": "피사의 탑은 무엇처럼 휘었을까?",
+  "o": [
+   "바나나",
+   "우산 손잡이",
+   "달팽이집"
+  ],
+  "at": 1,
+  "k": "바나나"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single Leaning Tower of Pisa: a round white marble tower of exactly eight levels, a taller ground level with closed arches, six levels of open arched galleries with slim columns, and a narrower bell chamber on top, leaning clearly to the right, centered, large, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A half-built round white marble tower in a green meadow at sunrise, only exactly three levels high: a taller ground level with closed arches and two levels of open arched galleries, flat unfinished top with wooden scaffolding and a simple wooden crane, leaning slightly to the right; neat stacks of white marble blocks on the grass. Fresh green, peach and white palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. The round white marble Leaning Tower of Pisa with exactly eight levels, a taller ground level with closed arches, six levels of open arched galleries, a narrower bell chamber on top, leaning to the right, its whole body very gently curved like a banana so the upper levels bend back toward upright; cypress trees beside it, big golden evening sun. Gold, olive green and ivory palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Cutaway view: the lower part of the round white marble leaning tower standing on green grass and leaning to the right, and below it a large cross-section of the ground with soft wavy layers of tan sand, blue-grey clay and small seashells; under the right side of the tower's base the layers are pressed down deeper, under the left side less. Sandy tan, clay blue and ivory palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. The round white marble Leaning Tower of Pisa with exactly eight levels, leaning gently to the right, under a starry night with a crescent moon, standing safely on a wide green lawn, small warm lamps around its base, a small neat pile of brown soil with a plain spade on the left side. Midnight blue, ivory and warm gold palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "3층쯤에서 기울기 시작, 모두 여덟 층",
+   "url": "https://www.history.com/articles/why-does-the-leaning-tower-of-pisa-lean",
+   "note": "여덟 층 가운데 셋째 층 무렵 기울기가 보임, 착공(1173) 5년쯤 뒤. Discover 잡지는 둘째 층이 끝난 1178년이라 해서 '3층쯤'으로 씀"
+  },
+  {
+   "claim": "바로잡으려고 비스듬히 쌓아 바나나처럼 휨",
+   "url": "https://www.livescience.com/33379-leaning-tower-pisa-fall-over.html",
+   "note": "층을 비스듬히 지어 바로잡으려다 살짝 'banana shape'가 됨. 펜실베이니아주립대 자료도 'slightly shaped like a banana'"
+  },
+  {
+   "claim": "무른 땅, 남쪽이 더 잘 눌림",
+   "url": "https://www.engr.psu.edu/ae/thesis/failures/MKP/failures/failures.wikispaces.com/Tower_of_Pisa.html",
+   "note": "'the soil under the south side of the monument is more compressible than on the north side.' 옛 강어귀라 모래와 개흙 층이 무름"
+  },
+  {
+   "claim": "강이 쌓은 흙",
+   "url": "https://www.discovermagazine.com/planet-earth/the-leaning-tower-of-pisa-wasnt-supposed-to-lean",
+   "note": "아르노강과 세르키오강에서 온 진흙, 고운 모래, 조개껍데기"
+  },
+  {
+   "claim": "북쪽 땅 밑 흙을 빼내 조금 바로 섬",
+   "url": "https://www.history.com/articles/why-does-the-leaning-tower-of-pisa-lean",
+   "note": "북쪽 흙을 빼내 5.5도에서 4.0도로 줄었고 2008년 무렵 움직임이 멈춤. livescience 는 지금 안정되어 있으나 먼 훗날 다시 기울 수 있다고 함"
+  }
+ ]
+}

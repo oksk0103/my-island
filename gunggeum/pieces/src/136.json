@@ -1,0 +1,110 @@
+{
+ "ep": 136,
+ "date": "2027-02-02",
+ "topic": "파란 바다",
+ "field": "과학",
+ "cat": "바다",
+ "home": {
+  "f": "바닷물은 왜 파랗게 보일까?",
+  "q": "깊은 바다에서 빨간색은 어떻게 보일까?",
+  "tag": "바다 · 파란 바다"
+ },
+ "cover": {
+  "h": "바닷물은<br>왜 파랗게<br>보일까?",
+  "label": "파란 바다 물결"
+ },
+ "scenes": [
+  {
+   "k": "컵과 바다",
+   "h": "컵에 담은 물은<br>투명해 보인다",
+   "b": "물을 조금 담으면 색이 없어 보여. 그런데 많은 물을 길게 들여다보면 <em>파란빛</em>이 살짝 돌아.",
+   "step": "담아 보기",
+   "cap": "투명한 컵과 파란 바다"
+  },
+  {
+   "k": "빨간빛",
+   "h": "물은 빨간빛을<br>먼저 삼킨다",
+   "b": "햇빛에는 여러 색이 섞여 있어. 바닷물은 그중 빨간빛부터 꿀꺽 <em>흡수</em>해.",
+   "step": "비춰 보기",
+   "cap": "물속에서 먼저 사라지는 빨간빛"
+  },
+  {
+   "k": "파란빛",
+   "h": "남은 파란빛이<br>우리 눈에 온다",
+   "b": "파란빛은 잘 안 삼켜져서 깊이까지 가. <em>남은</em> 파란빛 덕분에 바다가 파래 보여.",
+   "step": "내려가기",
+   "cap": "파란빛이 남은 깊은 바다"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "컵에 담은 물은<br>색이 없어 보인다.",
+   "바닷물은 빨간빛을<br>먼저 삼킨다.",
+   "남은 파란빛 때문에<br>바다가 파래 보인다."
+  ],
+  "words": [
+   [
+    "흡수",
+    "빨아들이는 것"
+   ],
+   [
+    "투명",
+    "속이 환히<br>비쳐 보이는 것"
+   ],
+   [
+    "햇빛",
+    "여러 색이 섞인 해의 빛"
+   ]
+  ]
+ },
+ "end": {
+  "q": "깊은 바다에서 빨간색은 어떻게 보일까?",
+  "a": "빨간 물고기도 까맣게 보여. 깊은 곳엔 빨간빛이 닿지 않거든.",
+  "h": "바다 사진에서<br>여러 파란색을<br>찾아봐.",
+  "btn": "답 보기"
+ },
+ "quiz": {
+  "q": "바닷물이 먼저 삼키는 빛은 무엇일까?",
+  "o": [
+   "빨간빛",
+   "파란빛",
+   "보랏빛"
+  ],
+  "at": 1,
+  "k": "빨간빛"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single curling ocean wave, bright turquoise and light sky blue with creamy white foam and droplets, centered, large, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A plain clear drinking glass full of perfectly colourless transparent water, large in the center, standing on a pale sandy rock, with a wide deep-blue sea stretching behind it under soft morning light. Cream, clear glass and blue palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Cross-section view of the sea: warm sunlight enters the water as soft parallel bands of red, orange, yellow, green and blue light; the red band fades out first near the surface, then orange, then yellow, while the blue band reaches deepest. Calm water surface at the top. Jewel rainbow over teal palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Deep blue underwater world seen from inside the water: soft blue light beams fading downward, a school of small silver-blue fish and a sea turtle with four flippers gliding through, everything bathed in blue. Sapphire and cyan palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Deep dark-blue sea: one large fish whose body looks almost black in dim blue light, clearly outlined by a soft blue glow, swimming in side view at the center above shadowy deep-sea rocks with small pale corals. Midnight blue and teal palette, calm, not scary. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "조금 담은 물은 색이 없어 보이고, 많은 물을 길게 보면 파란빛이 돈다",
+   "url": "https://www.usgs.gov/water-science-school/science/water-color",
+   "note": "유리컵 물은 'will look colorless to you', 파란 기운은 'best seen when looking through a long column of water'"
+  },
+  {
+   "claim": "햇빛에는 여러 색이 섞여 있다",
+   "url": "https://solar-center.stanford.edu/SID/activities/GreenSun",
+   "note": "스탠퍼드 태양센터: 해의 빛은 'essentially all colors mixed together, which appear to our eyes as white.'"
+  },
+  {
+   "claim": "바닷물은 빨간빛부터 흡수한다",
+   "url": "https://oceancolor.gsfc.nasa.gov/outreach/ocsciencefocus/BlueBluerBluestOcean.pdf",
+   "note": "NASA: 물은 'preferentially absorbs red light, and to a lesser extent, yellow and green light'"
+  },
+  {
+   "claim": "파란빛이 가장 깊이 가고, 남은 파란빛 때문에 바다가 파래 보인다",
+   "url": "https://oceanexplorer.noaa.gov/facts/animal-color.html",
+   "note": "NOAA: 'Blue light penetrates best'. NOAA oceanblue.html: 붉은 쪽 빛을 흡수하고 파란빛을 남겨 우리 눈에 보인다고 설명"
+  },
+  {
+   "claim": "빨간 물고기는 깊은 바다에서 까맣게 보인다",
+   "url": "https://oceanexplorer.noaa.gov/facts/red-color.html",
+   "note": "수심 100m에는 'red light does not penetrate', 빨간 동물은 'appears black'"
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "ep": 192,
+ "date": "2027-01-29",
+ "topic": "네덜란드 풍차",
+ "field": "국어",
+ "cat": "세계 이야기",
+ "home": {
+  "f": "네덜란드에는 왜 풍차가 많을까?",
+  "q": "멈춘 풍차도 말을 할 수 있을까?",
+  "tag": "세계 이야기 · 네덜란드 풍차"
+ },
+ "cover": {
+  "h": "네덜란드엔<br>왜 풍차가<br>많을까?",
+  "label": "네덜란드 풍차"
+ },
+ "scenes": [
+  {
+   "k": "낮은 땅",
+   "h": "바다보다 낮은<br>땅이 있다",
+   "b": "네덜란드는 땅의 4분의 1쯤이 바다보다 낮아. 그래서 <em>둑</em>을 쌓아 물을 막고 살아.",
+   "step": "둑 보기",
+   "cap": "둑 옆에 펼쳐진 낮은 들판"
+  },
+  {
+   "k": "물 푸기",
+   "h": "바람이 풍차로<br>물을 퍼 올린다",
+   "b": "바람이 <em>풍차</em> 날개를 돌리면 물 푸는 바퀴도 따라 돌아. 낮은 땅의 물을 위로 퍼 올리는 거야.",
+   "step": "날개 돌리기",
+   "cap": "물 푸는 바퀴가 달린 풍차"
+  },
+  {
+   "k": "풍차 나라",
+   "h": "퍼낸 물은<br>강으로 나간다",
+   "b": "퍼낸 물은 강으로 보내. 물을 빼 만든 땅이 <em>폴더</em>야. 1600년대엔 풍차가 9천 채쯤이나 있었대!",
+   "step": "강으로 보내기",
+   "cap": "물길 따라 늘어선 풍차"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "네덜란드에는 바다보다<br>낮은 땅이 있다.",
+   "풍차는 바람의 힘으로<br>물을 퍼 올렸다.",
+   "물을 강으로 보내<br>폴더 땅을 만들었다."
+  ],
+  "words": [
+   [
+    "둑",
+    "물이 넘치지 않게<br>높이 쌓은 벽"
+   ],
+   [
+    "풍차",
+    "바람으로 날개를<br>돌려 일하는 집"
+   ],
+   [
+    "폴더",
+    "둑으로 막고<br>물을 빼서 만든 땅"
+   ]
+  ]
+ },
+ "end": {
+  "q": "멈춘 풍차도 말을 할 수 있을까?",
+  "a": "날개를 멈춘 모양으로 소식을 알렸어. 아기가 태어난 기쁜 날도 알렸지.",
+  "h": "바람개비를<br>접어서<br>후 불어 봐.",
+  "btn": "답 보기"
+ },
+ "quiz": {
+  "q": "물을 빼서 만든 땅을 뭐라고 할까?",
+  "o": [
+   "폴더",
+   "사막",
+   "화산섬"
+  ],
+  "at": 2,
+  "k": "폴더"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single traditional Dutch windmill: round warm brick tower tapering upward, thatched dark brown cap, exactly four long lattice sails in an X shape with cream canvas, small green door, two small white-framed windows, a tiny strip of grass with red and yellow tulips at its foot, centered, large, filling most of the picture, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no faces, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Cutaway-like landscape: on the left a blue sea with small waves held back by a high grassy dike; on the right, clearly lower than the sea level, a wide green meadow with red and yellow tulip rows, two sheep and a small farmhouse. Green, blue and tulip-red palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Close view of a round warm brick Dutch windmill with thatched brown cap and exactly four long lattice sails with cream canvas; at its foot a big wooden scoop wheel turning in a narrow channel, lifting water from a low ditch up into a higher canal, water sparkling. Golden afternoon light, brick and teal palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A wide canal in a flat green land at sunrise, a row of five round brick windmills, each with exactly four lattice sails, along the bank getting smaller into the distance, the canal flowing into a broad shining river. Peach, green and silver-blue palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Blue evening: one round warm brick Dutch windmill standing still, its exactly four sails decorated with small plain colored flags and flower garlands for a celebration, little lanterns glowing by the door, tulips below. Lilac, warm gold and brick palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "네덜란드 땅의 4분의 1쯤이 바다보다 낮다",
+   "url": "https://ebsco.com/research-starters/geography-and-cartography/netherlands",
+   "note": "'land that is below sea level (around 26 percent of the total land area)'"
+  },
+  {
+   "claim": "둑을 쌓아 물을 막고 풍차로 폴더의 물을 퍼내 강으로 보냈다",
+   "url": "https://www.nationalgeographic.com/travel/article/holland-kinderdijk-windmills-unesco-world-heritage-site",
+   "note": "'pump water from the polders (the low tracts of land protected by dykes) and drain it to the river nearby.' 'built dykes to keep the water out'"
+  },
+  {
+   "claim": "풍차가 바람으로 물 푸는 바퀴를 돌려 물을 올린다",
+   "url": "https://kinderdijk.com/about-kinderdijk/story/windmills-pumps",
+   "note": "'use wind power to move water from the polders to the basins', 나무 풍차는 scoop wheel로 아래 물길에서 위 물길로 올림"
+  },
+  {
+   "claim": "1600년대에 풍차가 9천 채쯤 있었다",
+   "url": "https://www.dutchnews.nl/2018/05/10-things-you-should-know-about-dutch-windmills",
+   "note": "'some nine thousand dotted the landscape in the 17th century.' 물 푸는 풍차만이 아니라 방앗간 풍차까지 더한 수"
+  },
+  {
+   "claim": "날개를 멈춘 모양으로 결혼·아기 탄생 같은 소식을 알렸다",
+   "url": "https://www.molenadriaan.nl/wp-content/uploads/2017/06/Summary-what-you-can-see-in-De-Adriaan-ENG-2017.pdf",
+   "note": "하를럼 드 아드리안 풍차 박물관: Vreugde(기쁨) — 가장 높은 곳 바로 앞에서 멈춤, 결혼이나 출생 같은 집안 잔치를 알림"
+  }
+ ]
+}

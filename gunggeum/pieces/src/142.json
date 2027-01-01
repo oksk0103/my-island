@@ -1,0 +1,115 @@
+{
+ "ep": 142,
+ "date": "2027-02-08",
+ "topic": "별똥별",
+ "field": "과학",
+ "cat": "우주",
+ "home": {
+  "f": "별똥별은 정말 별일까?",
+  "q": "별똥별은 하루에 몇 개나 떨어질까?",
+  "tag": "우주 · 별똥별"
+ },
+ "cover": {
+  "h": "별똥별은<br>정말<br>별일까?",
+  "label": "반짝 별똥별"
+ },
+ "scenes": [
+  {
+   "k": "우주 티끌",
+   "h": "별이 아니라<br>작은 티끌이다",
+   "b": "별똥별은 우주를 떠돌던 <em>티끌</em>이야. 대개 완두콩보다 크지 않아.",
+   "step": "티끌 보기",
+   "cap": "우주를 떠도는 작은 티끌"
+  },
+  {
+   "k": "공기 속으로",
+   "h": "지구 둘레 공기로<br>쏜살같이 들어온다",
+   "b": "티끌이 지구에 끌려 <em>공기</em> 속으로 뛰어들어. 땅에서 100킬로미터쯤 위야.",
+   "step": "따라가 보기",
+   "cap": "지구로 뛰어드는 티끌"
+  },
+  {
+   "k": "뜨거운 빛",
+   "h": "뜨거워진 공기가<br>환하게 빛난다",
+   "b": "아주 빨리 부딪히면 둘레 <em>공기</em>가 뜨거워져 빛나. 이 빛줄기가 우리 눈에 별처럼 보여.",
+   "step": "빛 보기",
+   "cap": "호수 위를 긋는 빛줄기"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "별똥별은 별이 아니라<br>우주의 작은 티끌이다.",
+   "티끌이 지구 둘레 공기로<br>쏜살같이 들어온다.",
+   "뜨거워진 공기가 빛나서<br>별처럼 보인다."
+  ],
+  "words": [
+   [
+    "별똥별",
+    "우주 티끌이 공기 속에서<br>빛나는 것"
+   ],
+   [
+    "티끌",
+    "아주 작은 부스러기"
+   ],
+   [
+    "빛줄기",
+    "길게 뻗은 빛"
+   ]
+  ]
+ },
+ "end": {
+  "q": "별똥별은 하루에 몇 개나 떨어질까?",
+  "a": "눈에 보일 만큼 밝은 것만 온 지구에 2500만 개쯤이래. 네가 잠든 사이에도 떨어져!",
+  "h": "맑은 밤<br>어른과 함께<br>하늘을 봐.",
+  "btn": "답 보기"
+ },
+ "quiz": {
+  "q": "별똥별은 원래 무엇일까?",
+  "o": [
+   "우주의 작은 티끌",
+   "멀리 있는 큰 별",
+   "달의 한 조각"
+  ],
+  "at": 0,
+  "k": "티끌"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single shooting star: a tiny glowing golden-white pebble head at the lower left with a long brilliant tapering streak of warm gold and pale green light sweeping up to the upper right, centered, large, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Quiet outer space: a handful of tiny rough brown and grey pebbles and dust grains drifting, the largest one in the centre painted big as in a magnifying view with little craggy surfaces lit warm gold from one side, a few far small stars behind. Umber, gold and violet palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Seen from space, the big curved blue-green Earth fills the lower right with a thin glowing pale-blue layer of air along its edge; one small brown pebble speeds from the upper left just touching that layer and starting to glow gold at its front. Turquoise, blue and gold palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Night lake with dark pine trees and low hills, one bright golden-white shooting star streak with a faint green tint crossing the starry sky diagonally, mirrored softly in the still water. Indigo, gold and deep green palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. The whole round Earth floating in the centre, half in sunny daylight and half in night, with many tiny short golden streaks sparkling all around its thin blue edge of air. Blue, teal and gold palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "별똥별은 혜성·소행성에서 나온 티끌이나 우주 먼지가 지구 대기로 들어와 빛나는 것",
+   "url": "https://astro.kasi.re.kr/learning/pageView/5175",
+   "note": "한국천문연구원: '혜성, 소행성에서 떨어져 나온 티끌, 또는 태양계를 떠돌던 먼지 등이 지구 중력에 이끌려 대기 안으로 들어오면서 대기와의 마찰로 불타는 현상'"
+  },
+  {
+   "claim": "별똥별은 별이 아니다",
+   "url": "https://www.nps.gov/articles/000/idkt_shootingstars.htm",
+   "note": "'Shooting stars are not actual stars!'"
+  },
+  {
+   "claim": "대개 완두콩보다 크지 않다",
+   "url": "https://courses.lumenlearning.com/suny-astronomy/chapter/meteors/",
+   "note": "'The typical meteor is produced by a particle with a mass of less than 1 gram—no larger than a pea.'"
+  },
+  {
+   "claim": "땅에서 100킬로미터쯤 위에서 빛나기 시작한다",
+   "url": "https://astro.kasi.re.kr/learning/pageView/5175",
+   "note": "'유성체는 보통 약 100km 상공(지구 상층대기)에서 빛을 내기 시작하며, 그 속도는 11km/s에서 72km/s'"
+  },
+  {
+   "claim": "빨리 부딪혀 눌린 공기가 뜨거워져 빛난다",
+   "url": "https://www.scientificamerican.com/article/the-science-of-shooting-stars/",
+   "note": "'The compressed air starts to glow'. Lumen: 'The light you see comes from the much larger region of heated, glowing gas'. 천문연은 마찰로 불탄다고 풀이함"
+  },
+  {
+   "claim": "온 지구에서 눈에 보일 만큼 밝은 별똥별이 하루 2500만 개쯤",
+   "url": "https://courses.lumenlearning.com/suny-astronomy/chapter/meteors/",
+   "note": "'Over the entire Earth, the total number of meteors bright enough to be visible totals about 25 million per day.'"
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "ep": 133,
+ "date": "2027-01-30",
+ "topic": "치즈 구멍",
+ "field": "과학",
+ "cat": "먹을거리",
+ "home": {
+  "f": "치즈에는 왜 구멍이 있을까?",
+  "q": "요즘 치즈는 왜 구멍이 줄었을까?",
+  "tag": "먹을거리 · 치즈 구멍"
+ },
+ "cover": {
+  "h": "치즈에는<br>왜 구멍이<br>있을까?",
+  "label": "구멍 난 치즈"
+ },
+ "scenes": [
+  {
+   "k": "우유와 세균",
+   "h": "우유에 세균을 넣어<br>치즈를 만든다",
+   "b": "치즈는 우유로 만들어. 이때 치즈를 만들어 주는 고마운 <em>세균</em>을 함께 넣어.",
+   "step": "넣어 보기",
+   "cap": "치즈가 될 우유"
+  },
+  {
+   "k": "기체 방울",
+   "h": "세균이 치즈 속에서<br>기체를 내보낸다",
+   "b": "에멘탈 치즈 속 세균은 <em>기체</em>를 내. 치즈가 말랑해서 기체가 둥근 방을 만들어.",
+   "step": "속 보기",
+   "cap": "말랑한 치즈 속 둥근 방울"
+  },
+  {
+   "k": "마른풀 가루",
+   "h": "작은 마른풀 가루가<br>구멍 자리가 된다",
+   "b": "우유에 들어간 아주 작은 <em>마른풀</em> 가루 둘레에 기체가 모여. 그 자리가 구멍이래!",
+   "step": "잘라 보기",
+   "cap": "마른풀과 구멍 난 치즈"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "우유에 세균을 넣어<br>치즈를 만든다.",
+   "세균이 낸 기체가<br>둥근 방을 만든다.",
+   "마른풀 가루 자리에<br>구멍이 생긴다."
+  ],
+  "words": [
+   [
+    "에멘탈",
+    "구멍이 숭숭 난<br>스위스 치즈"
+   ],
+   [
+    "치즈 눈",
+    "치즈 구멍을 부르는<br>다른 이름"
+   ],
+   [
+    "기체",
+    "공기처럼 모양 없이<br>퍼지는 것"
+   ]
+  ]
+ },
+ "end": {
+  "q": "요즘 치즈는 왜 구멍이 줄었을까?",
+  "a": "요즘은 우유를 기계로 깨끗하게 짜. 마른풀 가루가 덜 들어가 구멍도 줄었대.",
+  "h": "냉장고 치즈에<br>구멍이 있는지<br>살펴봐.",
+  "btn": "답 보기"
+ },
+ "quiz": {
+  "q": "치즈 속에서 기체를 내는 것은?",
+  "o": [
+   "세균",
+   "소금",
+   "우유 거품"
+  ],
+  "at": 1,
+  "k": "세균"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single big wedge of pale golden-yellow Swiss Emmental cheese with a few smooth round holes, cherry to walnut sized, soft golden rind, centered, large, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no outline around the picture, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A big shiny copper cheese kettle full of creamy white milk on a wooden farmhouse table, a small plain pitcher pouring a thin stream of milk into it by itself, a few milk drops splashing, a wheel of cheese and daisies beside it. Copper, cream and sky blue palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no outline around the picture, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A wondrous magnified view inside soft golden cheese: a warm buttery yellow cave-like inside where smooth round shiny bubbles of different sizes are swelling, with small clusters of tiny simple bean-shaped mint and lavender bacteria, without eyes or mouths, around them. The cheese melts softly into the navy on all sides with no outline. Butter yellow, mint and lavender palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no outline around the picture, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A large wheel of pale golden-yellow Swiss Emmental cheese with a few smooth round holes, cherry to walnut sized, cut open with one wedge pulled out so the round holes show clearly, resting on a wooden board beside a small loose bundle of dry golden hay with a few tiny hay specks drifting in warm barn light. Straw gold, cheese yellow and barn red palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no outline around the picture, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Two cheese wedges side by side on a wooden board: the left pale golden-yellow Swiss Emmental cheese with a few smooth round holes, cherry to walnut sized, the right one the same pale golden cheese but smooth with only two tiny holes; a clear glass bottle of clean white milk behind them by a window with Swiss mountains far away. Cheese yellow, alpine blue and white palette. Plain bottle without label. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "치즈는 우유로 만들고 세균을 넣는다",
+   "url": "https://theconversation.com/why-does-swiss-cheese-have-holes-130451",
+   "note": "'Since cheese is made from milk' 'To make cheese, you need to add bacteria to the milk.'"
+  },
+  {
+   "claim": "스위스 치즈 속 세균이 기체를 낸다",
+   "url": "https://theconversation.com/why-does-swiss-cheese-have-holes-130451",
+   "note": "'the P. shermanii produce a gas: carbon dioxide.'"
+  },
+  {
+   "claim": "치즈가 말랑해서 기체가 둥근 구멍을 만든다",
+   "url": "https://theconversation.com/why-does-swiss-cheese-have-holes-130451",
+   "note": "'the cheese is soft and malleable.' 'the gases they emit end up creating round openings.'"
+  },
+  {
+   "claim": "우유에 들어간 아주 작은 마른풀 가루가 구멍이 생기는 자리가 된다",
+   "url": "https://www.scientificamerican.com/article/number-and-size-of-swiss-cheese-holes-can-be-programmed/",
+   "note": "마른풀 가루가 'could act as highly effective eye nuclei.' 넣은 양에 따라 구멍 수가 달라짐. CBS: 'tiny pieces of hay dust are responsible for the famous holes in cheeses like Emmentaler or Appenzeller'"
+  },
+  {
+   "claim": "치즈 구멍을 '눈'이라고도 부른다",
+   "url": "https://theconversation.com/why-does-swiss-cheese-have-holes-130451",
+   "note": "'Also called “eyes,”'"
+  },
+  {
+   "claim": "기계로 우유를 짜면서 마른풀 가루가 덜 들어가 구멍이 줄었다",
+   "url": "https://www.swissinfo.ch/eng/sci-tech/mystery-solved_hay-particles-responsible-for-holes-in-swiss-cheese/41457054",
+   "note": "'there have been fewer holes in Swiss cheeses such as Emmentaler.' CBS: 'The milk's too clean.' 헛간에서 짜던 방법이 기계로 바뀐 때문이라 함"
+  }
+ ]
+}

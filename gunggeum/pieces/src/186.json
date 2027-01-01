@@ -1,0 +1,105 @@
+{
+ "ep": 186,
+ "date": "2027-01-23",
+ "topic": "토끼와 거북",
+ "field": "국어",
+ "cat": "세계 이야기",
+ "home": {
+  "f": "느린 거북이 어떻게 이겼을까?",
+  "q": "진짜 토끼는 얼마나 빠를까?",
+  "tag": "세계 이야기 · 토끼와 거북"
+ },
+ "cover": {
+  "h": "느린 거북이<br>어떻게<br>이겼을까?",
+  "label": "거북과 토끼"
+ },
+ "scenes": [
+  {
+   "k": "출발",
+   "h": "토끼가 저만치<br>앞서 달린다",
+   "b": "이솝 이야기에서 둘이 <em>달리기</em>를 했어. 토끼는 눈 깜짝할 새 안 보일 만큼 멀리 갔지.",
+   "step": "출발하기",
+   "cap": "쌩하고 앞서가는 토끼"
+  },
+  {
+   "k": "낮잠",
+   "h": "토끼가 길에서<br>낮잠을 잔다",
+   "b": "토끼는 시간이 아주 많다고 여겼어. 그래서 벌렁 누워 <em>낮잠</em>을 잤지 뭐야!",
+   "step": "토끼 보기",
+   "cap": "나무 그늘에서 자는 토끼"
+  },
+  {
+   "k": "끝까지",
+   "h": "거북은 한 번도<br>멈추지 않는다",
+   "b": "거북은 느려도 <em>쉬지</em> 않고 걸었어. 토끼가 깼을 땐 거북이 벌써 끝에 다 와 있었대.",
+   "step": "걸어가 보기",
+   "cap": "끝까지 걸어온 거북"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "토끼는 금세 멀리<br>앞서 달려갔다.",
+   "마음을 놓은 토끼는<br>길에서 낮잠을 잤다.",
+   "거북은 쉬지 않고 걸어<br>먼저 도착했다."
+  ],
+  "words": [
+   [
+    "이솝 이야기",
+    "동물이 많이 나오는<br>옛이야기"
+   ],
+   [
+    "낮잠",
+    "낮에 자는 잠"
+   ],
+   [
+    "느리다",
+    "움직임이 빠르지 않다"
+   ]
+  ]
+ },
+ "end": {
+  "q": "진짜 토끼는 얼마나 빠를까?",
+  "a": "들판의 산토끼는 한 시간에 72킬로미터 빠르기로 달린 적도 있대.",
+  "h": "거북 걸음으로<br>방 끝까지<br>가 봐.",
+  "btn": "답 보기"
+ },
+ "quiz": {
+  "q": "토끼는 길에서 무엇을 했을까?",
+  "o": [
+   "낮잠을 잤다",
+   "풀을 뜯었다",
+   "길을 잃었다"
+  ],
+  "at": 1,
+  "k": "낮잠"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single group centered, large: a green-and-brown land tortoise with a high domed patterned shell and sturdy stumpy legs walking steadily to the right in front, and close behind it a long-legged light-brown hare with long black-tipped ears sitting and looking at the tortoise in surprise. Natural closed mouths, real animal paws, no clothes. On a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A long-legged light-brown hare with long black-tipped ears sprints to the right far ahead on a winding meadow path, large in front, and a small green-and-brown land tortoise with a high domed patterned shell and four stumpy legs walks far behind. Spring green and butter yellow palette. Natural animal mouths closed, real animal paws. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A long-legged light-brown hare with long black-tipped ears lies curled asleep, large, in the shade of a round tree beside the path, eyes shut, dappled light. Olive, amber and soft blue palette. Natural animal mouths closed, real animal paws. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A green-and-brown land tortoise with a high domed patterned shell and four stumpy legs, large, walks toward a simple finish ribbon strung between two flowering bushes on a hilltop at sunset; tiny in the distance a long-legged light-brown hare with long black-tipped ears sits up under a tree. Coral, gold and plum palette. Natural animal mouths closed, real animal paws. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A long-legged light-brown hare with long black-tipped ears in full stretched leap over tall golden grass, large, all four legs off the ground, wind-bent grass. Gold, teal and brown palette. Natural animal mouths closed, real animal paws. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "토끼가 앞서 가 보이지 않았다",
+   "url": "https://etc.usf.edu/lit2go/35/aesops-fables/612/the-hare-and-the-tortoise/",
+   "note": "USF Lit2Go: 토끼가 내달려 곧 멀리 사라짐"
+  },
+  {
+   "claim": "토끼는 시간이 많다고 여겨 낮잠을 잤다",
+   "url": "https://etc.usf.edu/lit2go/35/aesops-fables/612/the-hare-and-the-tortoise/",
+   "note": "거북을 얕보고 멈춰 낮잠. read.gov/aesop/025.html(미국 의회도서관)도 토끼가 도중에 낮잠"
+  },
+  {
+   "claim": "거북은 쉬지 않고 걸었고, 토끼가 깼을 때 끝 가까이에 있었다",
+   "url": "https://etc.usf.edu/lit2go/35/aesops-fables/612/the-hare-and-the-tortoise/",
+   "note": "느리고 꾸준히 계속 걸음. 토끼가 깼을 때 거북은 결승선 가까이였고 따라잡지 못함"
+  },
+  {
+   "claim": "산토끼는 시속 72킬로미터로 달린 기록이 있다",
+   "url": "https://www.countryfile.com/mammals/hare-guide",
+   "note": "'some have been recorded running at up to 72kph (45mph) to escape danger.' 이솝의 hare(산토끼)."
+  }
+ ]
+}

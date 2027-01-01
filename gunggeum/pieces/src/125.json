@@ -1,0 +1,115 @@
+{
+ "ep": 125,
+ "date": "2027-01-22",
+ "topic": "커 보이는 달",
+ "field": "과학",
+ "cat": "하늘",
+ "home": {
+  "f": "낮게 뜬 달은 왜 커 보일까?",
+  "q": "낮은 달은 왜 노르스름할까?",
+  "tag": "하늘 · 커 보이는 달"
+ },
+ "cover": {
+  "h": "달은 왜<br>낮게 뜨면<br>커 보일까?",
+  "label": "낮게 뜬 달"
+ },
+ "scenes": [
+  {
+   "k": "낮은 달",
+   "h": "낮게 뜬 달은<br>아주 커 보인다",
+   "b": "나무나 지붕 가까이 뜬 달은 아주 커 보여. 그런데 하늘 <em>높이</em> 오르면 작아 보이지.",
+   "step": "달 보기",
+   "cap": "나무 위로 막 떠오른 달"
+  },
+  {
+   "k": "재 보기",
+   "h": "사진으로 재면<br>크기가 똑같다",
+   "b": "낮은 달과 높은 달을 같은 <em>카메라</em>로 찍어 봐. 사진 속 달은 크기가 똑같아.",
+   "step": "사진 찍기",
+   "cap": "카메라로 견주는 두 달"
+  },
+  {
+   "k": "착각",
+   "h": "커 보이는 건<br>우리 착각이다",
+   "b": "달이 커진 게 아니라 그렇게 <em>느끼는</em> 거야. 왜 그런지는 과학자도 아직 딱 잘라 말 못 해.",
+   "step": "또 보기",
+   "cap": "낮은 달을 바라보는 여우"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "낮게 뜬 달은<br>아주 커 보인다.",
+   "사진으로 재 보면<br>달 크기는 똑같다.",
+   "달이 커진 게 아니라<br>그렇게 느끼는 것이다."
+  ],
+  "words": [
+   [
+    "착각",
+    "실제와 다르게<br>느끼는 것"
+   ],
+   [
+    "견주다",
+    "둘을 나란히 대어 보다"
+   ],
+   [
+    "과학자",
+    "세상의 까닭을<br>알아내는 사람"
+   ]
+  ]
+ },
+ "end": {
+  "q": "낮은 달은 왜 노르스름할까?",
+  "a": "낮은 달의 빛은 공기를 더 길게 지나와. 그래서 노랗거나 주황빛을 띠어.",
+  "h": "팔을 쭉 뻗어<br>손톱과 달을<br>견줘 봐.",
+  "btn": "답 보기"
+ },
+ "quiz": {
+  "q": "낮은 달과 높은 달을 사진으로 재면?",
+  "o": [
+   "크기가 똑같다",
+   "낮은 달이 더 크다",
+   "높은 달이 더 크다"
+  ],
+  "at": 1,
+  "k": "크기가 똑같"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single huge full moon, warm golden-cream with soft realistic seas and craters and no face, centered, large, with a small row of dark-green pine treetops and one tiny red-roofed cottage overlapping its lower edge, crisp outlines, no halo glow, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A gigantic golden full moon with realistic grey-ochre seas rising just behind dark pine treetops and small red-roofed cottages with lit windows on a gentle hill. Gold, pine green and brick red palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A vintage camera on a wooden tripod on a grassy hill at night pointing at the sky, and beside it two blank-bordered photo prints clipped on a string, each showing one full moon of exactly the same size: the left moon is golden above treetops, the right moon is silvery in an empty night sky. Teal, silver and gold palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A small orange fox, seen from behind, sits on a country path that narrows into the distance between two rows of trees, gazing at a large pale-gold full moon low at the far end of the path. Violet, orange and gold palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A deep amber-orange full moon with realistic seas low over a calm lake, its warm light making a shimmering orange path on the water, reeds on the shore. Amber, copper and indigo palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "낮게 뜬 달이 훨씬 커 보인다",
+   "url": "https://www.scientificamerican.com/article/why-does-the-moon-look-bigger-near-the-horizon/",
+   "note": "지평선 달이 'looks enormous there, far larger than it does when it's overhead'"
+  },
+  {
+   "claim": "같은 카메라로 찍으면 두 달의 폭이 같다",
+   "url": "https://science.nasa.gov/solar-system/moon/the-moon-illusion-why-does-the-moon-look-so-big-sometimes/",
+   "note": "NASA: 카메라 확대를 같게 두면 달이 'the same width, side to side, in both photos'"
+  },
+  {
+   "claim": "달이 커진 게 아니라 착각이다",
+   "url": "https://science.nasa.gov/solar-system/moon/the-moon-illusion-why-does-the-moon-look-so-big-sometimes/",
+   "note": "'Photographs prove that the Moon is the same width near the horizon as when it's high in the sky.'"
+  },
+  {
+   "claim": "까닭은 아직 확실히 밝혀지지 않았다",
+   "url": "https://science.nasa.gov/solar-system/moon/the-moon-illusion-why-does-the-moon-look-so-big-sometimes/",
+   "note": "'we still don't have a rock-solid scientific explanation for it'. 하늘을 납작한 그릇처럼 느껴서라는 설 등이 있음"
+  },
+  {
+   "claim": "낮은 달이 노르스름한 것은 달빛이 공기를 더 길게 지나기 때문",
+   "url": "https://science.nasa.gov/solar-system/moon/the-moon-illusion-why-does-the-moon-look-so-big-sometimes/",
+   "note": "'the Moon's light travels a longer distance through the atmosphere'"
+  },
+  {
+   "claim": "팔을 뻗으면 손톱과 달이 비슷한 크기다",
+   "url": "https://science.nasa.gov/solar-system/moon/the-moon-illusion-why-does-the-moon-look-so-big-sometimes/",
+   "note": "'your fingernail and the Moon are about the same size'"
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "ep": 184,
+ "date": "2027-01-21",
+ "topic": "호랑이와 곶감",
+ "field": "국어",
+ "cat": "옛이야기",
+ "home": {
+  "f": "호랑이는 왜 곶감을 무서워할까?",
+  "q": "곶감에 묻은 하얀 가루는 뭘까?",
+  "tag": "옛이야기 · 호랑이와 곶감"
+ },
+ "cover": {
+  "h": "호랑이는 왜<br>곶감을<br>무서워할까?",
+  "label": "곶감에 놀란 호랑이"
+ },
+ "scenes": [
+  {
+   "k": "밤손님",
+   "h": "호랑이가<br>몰래 엿듣는다",
+   "b": "밤에 <em>호랑이</em>가 마을에 내려왔어. 엄마가 “호랑이 왔다” 해도 아이는 울음을 안 그쳤대.",
+   "step": "엿들어 보기",
+   "cap": "창밖에서 귀 기울인 호랑이"
+  },
+  {
+   "k": "뚝!",
+   "h": "곶감 한마디에<br>울음이 그친다",
+   "b": "엄마가 “곶감 봐라” 하자 아이가 뚝 그쳤어. 호랑이는 <em>곶감</em>이 저보다 무서운 줄 알았지.",
+   "step": "곶감 보기",
+   "cap": "처마 밑에 매달린 곶감"
+  },
+  {
+   "k": "줄행랑",
+   "h": "곶감인 줄 알고<br>마구 달아난다",
+   "b": "그때 누가 호랑이를 소로 잘못 알고 등에 탔어. 호랑이는 <em>곶감</em>이 붙은 줄 알고 내달렸대.",
+   "step": "달아나 보기",
+   "cap": "깜짝 놀라 달리는 호랑이"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "호랑이가 왔다고 해도<br>아이는 울었다.",
+   "곶감이라는 말에<br>아이가 뚝 그쳤다.",
+   "호랑이는 곶감이 저보다<br>무서운 줄 알았다."
+  ],
+  "words": [
+   [
+    "곶감",
+    "껍질을 벗겨 말린 감"
+   ],
+   [
+    "엿듣다",
+    "남의 말을 몰래 듣다"
+   ],
+   [
+    "줄행랑",
+    "급히 달아나는 일"
+   ]
+  ]
+ },
+ "end": {
+  "q": "곶감에 묻은 하얀 가루는 뭘까?",
+  "a": "감에서 나온 단 가루야. 감이 마를 때 포도당 같은 당이 겉에 생긴 거래.",
+  "h": "곶감을 보면<br>하얀 가루를<br>찾아봐.",
+  "btn": "답 보기"
+ },
+ "quiz": {
+  "q": "아이는 무슨 말에 울음을 그쳤을까?",
+  "o": [
+   "곶감 봐라",
+   "호랑이 왔다",
+   "밖에 소 있다"
+  ],
+  "at": 1,
+  "k": "곶감 봐라"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single big fluffy Korean tiger centered, large, whole body, orange fur with black stripes and cream belly, crouching low with ears flattened and eyes wide in comical surprise, staring at one small flat orange-brown dried persimmon dusted with white powder in front of its paws. Natural closed mouth, exactly four legs, one tail. On a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Night in an old Korean village: a big fluffy Korean tiger with orange fur, black stripes and cream belly, exactly four legs and one tail crouches large outside a thatched clay house, one ear turned toward a softly glowing paper lattice window with nothing visible behind it. Indigo, amber and straw palette. Natural animal mouths closed, real animal paws. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Large close view under thatched eaves: strings of peeled orange persimmons drying in neat rows, some flat and dusted with white powder, warm lantern light, moon behind. No animals. Deep orange, cream and teal palette. Natural animal mouths closed, real animal paws. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A big fluffy Korean tiger with orange fur, black stripes and cream belly, exactly four legs and one tail gallops at full speed to the right over a moonlit hill path, ears back, eyes wide, nothing on its back, leaves swirling behind. Silver green and orange palette. Natural animal mouths closed, real animal paws. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Three flat dried persimmons with fine white sugar powder on a small dark wooden plate, large, beside a fresh orange persimmon with its green calyx. Warm honey and rust palette. Natural animal mouths closed, real animal paws. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "호랑이 왔다 해도 아이가 안 그치고 곶감 봐라 하자 그쳤다",
+   "url": "https://encykorea.aks.ac.kr/Article/E0063735",
+   "note": "민백: 어머니가 '호랑이가 왔다. 울지 말아라.' 해도 그치지 않다가 '곶감 봐라. 울지 말아라.' 하자 그침"
+  },
+  {
+   "claim": "호랑이는 곶감이 저보다 무섭다고 여겼다",
+   "url": "https://encykorea.aks.ac.kr/Article/E0063735",
+   "note": "민백 줄거리: 곶감을 자기보다 무서운 존재로 여김"
+  },
+  {
+   "claim": "누가 호랑이를 소로 알고 등에 타자 곶감인 줄 알고 달아났다",
+   "url": "https://encykorea.aks.ac.kr/Article/E0063735",
+   "note": "소도둑이 호랑이를 소로 착각하고 올라타자 곶감으로 믿고 달아남. 글에서는 도둑을 '누가'로만 씀"
+  },
+  {
+   "claim": "곶감은 떫은 감의 껍질을 벗겨 말린 것",
+   "url": "https://www.nongsaro.go.kr/portal/ps/psr/psrb/monthFdmtDtl.ps?cntntsNo=209377",
+   "note": "농사로: '떫은 감의 껍질을 얇게 벗겨 … 통풍이 잘되는 곳에 매달아 건조한다.'"
+  },
+  {
+   "claim": "하얀 가루는 포도당 같은 당이다",
+   "url": "https://center.forest.go.kr/kfs/images/data/down/imsan/imsan_01_02.pdf",
+   "note": "산림청 자료: '건조말기에 표면에 백분이 발생하는데 이것은 대개 포도당과 과당이 6:1의 비율로 구성'. 만니트라고 쓴 신문 글(세계일보)도 있어 산림청 자료를 따름"
+  }
+ ]
+}

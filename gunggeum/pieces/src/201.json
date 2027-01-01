@@ -1,0 +1,115 @@
+{
+ "ep": 201,
+ "date": "2027-02-07",
+ "topic": "세배",
+ "field": "국어",
+ "cat": "우리 문화",
+ "home": {
+  "f": "설날에는 왜 세배를 할까?",
+  "q": "설날이 지나도 세배해도 될까?",
+  "tag": "우리 문화 · 세배"
+ },
+ "cover": {
+  "h": "설날에는<br>왜 세배를<br>할까?",
+  "label": "설날 복주머니"
+ },
+ "scenes": [
+  {
+   "k": "첫인사",
+   "h": "세배는 새해<br>첫인사다",
+   "b": "설날 아침에는 새 옷 <em>설빔</em>을 입고, 웃어른께 절해. 이렇게 드리는 새해 첫인사가 바로 세배야.",
+   "step": "설빔 보기",
+   "cap": "곱게 개어 둔 설빔과 꽃신"
+  },
+  {
+   "k": "세함",
+   "h": "빈집에는<br>이름을 남긴다",
+   "b": "세배하러 갔는데 주인이 없으면? 옛날에는 문밖에 둔 종이에 이름을 적고 왔대. 그 종이를 <em>세함</em>이라고 불렀어.",
+   "step": "문밖 보기",
+   "cap": "문밖에 놓아둔 종이와 붓"
+  },
+  {
+   "k": "덕담",
+   "h": "좋은 한 해를<br>서로 빌어 준다",
+   "b": "절하며 건강하시라고 인사하면, 어른은 소원을 이루라고 <em>덕담</em>을 해. 서로 좋은 한 해를 빌어 주는 거야.",
+   "step": "마주 보기",
+   "cap": "마주 고개 숙인 두루미 한 쌍"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "세배는 웃어른께 드리는<br>새해 첫인사다.",
+   "주인이 없으면 종이에<br>이름을 적고 왔다.",
+   "세배하며 서로<br>좋은 한 해를 빈다."
+  ],
+  "words": [
+   [
+    "설빔",
+    "설날에 입는 새 옷"
+   ],
+   [
+    "세함",
+    "세배 온 사람이<br>이름을 적던 종이"
+   ],
+   [
+    "덕담",
+    "잘되기를 빌어 주는 말"
+   ]
+  ]
+ },
+ "end": {
+  "q": "설날이 지나도 세배해도 될까?",
+  "a": "먼 곳 어른께는 정월 15일까지 가면 됐대. 30리, 40리를 걸어가기도 했어.",
+  "h": "식구에게 해 줄<br>덕담을 하나<br>지어 봐.",
+  "btn": "답 보기"
+ },
+ "quiz": {
+  "q": "주인 없는 집에 세배 가면 남긴 것은?",
+  "o": [
+   "종이에 적은 이름",
+   "문 앞에 둔 꽃신",
+   "마당에 쌓은 눈사람"
+  ],
+  "at": 1,
+  "k": "이름을 적고"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single plump traditional Korean silk lucky pouch (bokjumeoni), crimson red silk with a gathered pleated top, tied with a golden braided cord ending in two tassels, decorated only with a simple embroidered pink plum blossom, centered, large, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. New Year's morning in a traditional Korean room: a neatly folded child's hanbok jacket with rainbow-striped sleeves and a folded crimson skirt on a low polished wooden chest, a pair of small embroidered silk flower shoes in front, a paper lattice window glowing with sunrise. Crimson, rainbow pastel and honey gold palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Snowy quiet morning outside the closed wooden gate of a small traditional Korean tiled-roof house: a low wooden table with one large completely blank sheet of cream paper, one brush resting on a little stand and a dark inkstone, drawn large in front; fresh snow on the roof and stone wall, a red-berry branch. Cool white-blue and warm wood palette. The paper is totally empty and the gate has no writing. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Exactly two elegant red-crowned cranes, white with black necks and a small red crown, each standing on two thin legs on snowy ground, facing each other and bowing their heads low in greeting, a huge soft peach sunrise behind them and a small pine tree at one side. Peach, white and pine green palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no logos. Animals have natural closed mouths and natural paws or hooves, no human smile.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A winding snowy mountain path at blue dusk leading to a small Korean tiled-roof house with warmly glowing paper windows, a red silk lantern-like paper lamp hanging by the gate, snowy pines, a big full moon. Blue snow and amber light palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "세배는 정월 초하룻날 윗사람에게 절하는 새해 첫인사다",
+   "url": "https://encykorea.aks.ac.kr/Article/E0029802",
+   "note": "\"정월 초하룻날 윗사람에게 절을 하는 새해의 첫인사.\""
+  },
+  {
+   "claim": "설날 아침 새 옷(설빔)으로 갈아입고 세배한다",
+   "url": "https://encykorea.aks.ac.kr/Article/E0029802",
+   "note": "아침 일찍 남녀노소가 설빔으로 갈아입고 차례를 지낸 뒤 윗사람에게 차례로 절한다고 설명"
+  },
+  {
+   "claim": "주인이 없으면 문밖의 종이(세함)에 이름을 적고 갔다",
+   "url": "https://encykorea.aks.ac.kr/Article/E0029892",
+   "note": "세함: \"정초에 주인이 없을 때 찾아온 하례객이 방문한 사실을 알리기 위해 적어놓은 명부.\" 집을 비울 때 문밖에 지필묵을 놓아두었다고 함"
+  },
+  {
+   "claim": "절하는 사람은 건강을 빌고, 어른은 덕담을 한다",
+   "url": "https://encykorea.aks.ac.kr/Article/E0029802",
+   "note": "절할 때 건강과 장수를 비는 인사말을 하고 어른은 \"새해에는 소원성취하기 바라네.\" 같은 덕담을 한다고 함. 「서로 좋은 한 해를 빈다」는 이를 묶은 말"
+  },
+  {
+   "claim": "먼 곳 어른께는 정월 15일까지 가면 된다",
+   "url": "https://encykorea.aks.ac.kr/Article/E0029802",
+   "note": "\"정월 15일까지 찾아가서 세배하면 예절에 어긋나지 않는 것으로 되어 있다.\""
+  },
+  {
+   "claim": "30리, 40리를 걸어가기도 했다",
+   "url": "https://encykorea.aks.ac.kr/Article/E0029802",
+   "note": "\"옛날에는 30∼40리까지도 걸어가서 세배하는 경우가 많았다.\""
+  }
+ ]
+}

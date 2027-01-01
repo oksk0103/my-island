@@ -1,0 +1,110 @@
+{
+ "ep": 211,
+ "date": "2027-02-17",
+ "topic": "소금 나오는 맷돌",
+ "field": "국어",
+ "cat": "옛이야기",
+ "home": {
+  "f": "소금 나오는 맷돌은 어디로 갔을까?",
+  "q": "다른 나라에도 이런 이야기가 있을까?",
+  "tag": "옛이야기 · 소금 맷돌"
+ },
+ "cover": {
+  "h": "소금 나오는<br>맷돌은<br>어디 갔을까?",
+  "label": "신기한 맷돌"
+ },
+ "scenes": [
+  {
+   "k": "맷돌",
+   "h": "말만 하면<br>무엇이든 나온다",
+   "b": "옛날 임금님에게 신기한 <em>맷돌</em>이 있었대. 갖고 싶은 걸 말하면 무엇이든 술술 나왔어.",
+   "step": "돌려 보기",
+   "cap": "보물이 나오는 맷돌"
+  },
+  {
+   "k": "소금",
+   "h": "배 위에서<br>소금을 부탁했다",
+   "b": "누가 맷돌을 <em>몰래</em> 배에 싣고 바다로 갔어. “소금 나와라!” 하자 하얀 소금이 쏟아졌지.",
+   "step": "소금 부르기",
+   "cap": "배 가득 쌓이는 하얀 소금"
+  },
+  {
+   "k": "바닷속",
+   "h": "맷돌은 바닷속에서<br>지금도 돈다",
+   "b": "멈추는 법을 몰라 배가 <em>꼬르륵</em> 가라앉았어. 맷돌이 아직도 소금을 내서 바닷물이 짜대.",
+   "step": "들여다보기",
+   "cap": "바닷속에서 도는 맷돌"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "원하는 것을 말하면<br>다 나오는 맷돌이 있었다.",
+   "배 위에서 소금을<br>나오게 했다.",
+   "맷돌은 바닷속에서<br>아직도 소금을 낸다."
+  ],
+  "words": [
+   [
+    "맷돌",
+    "곡식을 가는 돌,<br>두 짝을 포개 돌린다"
+   ],
+   [
+    "몰래",
+    "아무도 모르게"
+   ],
+   [
+    "술술",
+    "막힘없이 잘 나오는 모양"
+   ]
+  ]
+ },
+ "end": {
+  "q": "다른 나라에도 이런 이야기가 있을까?",
+  "a": "노르웨이에도 있어. 거기서도 맷돌이 바다 밑에서 아직도 소금을 갈고 있대.",
+  "h": "나라면 맷돌에<br>무엇을 부탁할지<br>말해 봐.",
+  "btn": "답 보기"
+ },
+ "quiz": {
+  "q": "배 위에서 맷돌에 부탁한 것은?",
+  "o": [
+   "소금",
+   "설탕",
+   "밀가루"
+  ],
+  "at": 1,
+  "k": "소금"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single traditional Korean hand millstone made of two round flat grey granite stones stacked one on the other, a small round hole on the top stone and one upright wooden handle near its edge, a little white salt spilling out between the stones, centered, large, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A traditional Korean palace room with a wooden floor and warm candle lamps: a Korean hand millstone of two stacked round grey granite stones with one upright wooden handle, large in the center, with golden light, round rice cakes, silk rolls, jujubes and shiny plain gold beads flowing out between the two stones onto the floor. Warm gold, crimson and jade palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. An old wooden Korean sailing boat on a moonlit sea, seen from the side: on its deck the same Korean hand millstone of two stacked round grey granite stones with one upright wooden handle, large, with sparkling white salt pouring out between the stones and piling up into a big white hill that fills the boat, a little salt spilling over the side into teal waves. Nobody aboard. Teal, silver white and warm wood palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Deep under a turquoise sea: the same Korean hand millstone of two stacked round grey granite stones with one upright wooden handle, large in the center on the sandy sea floor, glowing softly, with a swirl of sparkling white salt grains rising from between its stones up through the water; seaweed, small orange and yellow fish swimming around, soft light rays from above. Turquoise, white and coral palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A Norwegian fjord at night seen half above and half below the water: steep dark-blue mountains with a little red wooden cabin and green northern lights above, and below the clear water a small round stone hand quern resting on the sea bottom with white salt grains swirling out. Green, deep blue and warm red palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "임금의 신기한 맷돌은 원하는 것을 무엇이든 내놓았다",
+   "url": "https://encykorea.aks.ac.kr/Article/E0020463",
+   "note": "한국민족문화대백과: 임금이 원하는 것을 내놓는 맷돌을 가지고 있었다는 줄거리. 형제 이야기로 바뀐 판본도 있음"
+  },
+  {
+   "claim": "누가 몰래 가져가 배에서 소금을 나오게 했다",
+   "url": "https://encykorea.aks.ac.kr/Article/E0020463",
+   "note": "원래 줄거리는 도둑이 훔쳐 바다로 달아나 소금을 내라고 함. 글에서는 '누가 몰래'로 부드럽게 씀"
+  },
+  {
+   "claim": "멈추는 법을 몰라 배가 가라앉고 맷돌은 지금도 소금을 내어 바닷물이 짜다는 이야기",
+   "url": "https://encykorea.aks.ac.kr/Article/E0020463",
+   "note": "멈추는 법을 몰라 가라앉았고 맷돌이 바닷속에서 계속 소금을 낸다는 결말. 옛이야기이며 진짜 까닭은 66편"
+  },
+  {
+   "claim": "맷돌은 두 짝을 포개 곡식을 가는 도구",
+   "url": "https://encykorea.aks.ac.kr/Article/E0018054",
+   "note": "'곡물을 갈아서 가루로 만드는 용구', 위짝과 아래짝, 위짝에 손잡이"
+  },
+  {
+   "claim": "노르웨이에도 비슷한 이야기가 있다",
+   "url": "https://sites.pitt.edu/~dash/type0565.html",
+   "note": "'There lies the quern at the bottom of the sea, and grinds away at this very day, and that is the reason why the sea is salt.'"
+  }
+ ]
+}

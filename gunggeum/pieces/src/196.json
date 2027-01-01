@@ -1,0 +1,115 @@
+{
+ "ep": 196,
+ "date": "2027-02-02",
+ "topic": "티끌 모아 태산",
+ "field": "국어",
+ "cat": "속담",
+ "home": {
+  "f": "티끌 모아 정말 태산이 될까?",
+  "q": "태산은 중국에서 가장 높은 산일까?",
+  "tag": "속담 · 티끌 모아 태산"
+ },
+ "cover": {
+  "h": "티끌 모아<br>정말 태산이<br>될까?",
+  "label": "우뚝한 태산"
+ },
+ "scenes": [
+  {
+   "k": "티끌",
+   "h": "티끌은 아주 작은<br>티와 먼지다",
+   "b": "햇살 속에 반짝이는 먼지를 본 적 있어? <em>티끌</em>은 그런 작은 티와 먼지를 함께 부르는 말이야.",
+   "step": "햇살 비추기",
+   "cap": "햇살 속에 떠다니는 먼지"
+  },
+  {
+   "k": "태산",
+   "h": "태산은 정말로<br>있는 산이다",
+   "b": "<em>태산</em>은 중국에 진짜 있는 산이야. 높이가 1500미터가 넘고, 꼭대기까지 돌계단이 6000개도 넘어.",
+   "step": "올라가 보기",
+   "cap": "돌계단이 이어진 태산"
+  },
+  {
+   "k": "모래 언덕",
+   "h": "모래알도 모이면<br>언덕이 된다",
+   "b": "충남 신두리엔 바람이 나른 모래가 쌓여 3.4킬로미터쯤 되는 <em>언덕</em>이 됐어. 작은 것도 모이면 커지는 거야.",
+   "step": "바람 불기",
+   "cap": "모래알이 쌓인 바닷가 언덕"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "티끌은 아주 작은<br>티와 먼지다.",
+   "태산은 중국에 정말<br>있는 높은 산이다.",
+   "작은 모래알도 모이면<br>큰 언덕이 된다."
+  ],
+  "words": [
+   [
+    "티끌",
+    "작은 티와 먼지"
+   ],
+   [
+    "태산",
+    "중국에 있는 높은 산.<br>크고 많은 것을 빗댄 말"
+   ],
+   [
+    "모래언덕",
+    "바람이 나른 모래가<br>쌓여 생긴 언덕"
+   ]
+  ]
+ },
+ "end": {
+  "q": "태산은 중국에서 가장 높은 산일까?",
+  "a": "아니야. 이름난 다섯 산 중에서도 셋째야. 넓은 들판에 우뚝 솟아 있어.",
+  "h": "콩을 하루에<br>한 알씩<br>병에 모아 봐.",
+  "btn": "답 보기"
+ },
+ "quiz": {
+  "q": "신두리 모래를 나른 것은 무엇일까?",
+  "o": [
+   "바람",
+   "커다란 트럭",
+   "개미 떼"
+  ],
+  "at": 2,
+  "k": "바람"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single tall majestic grey granite mountain peak with green pine trees on its ledges and a thin pale stone stairway winding up to the top, compact solid silhouette with crisp edges, centered, large, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A quiet room corner in the morning: a broad warm sunbeam slants in through a round wooden window, hundreds of tiny golden dust specks sparkling inside the beam, falling onto a wooden floor with a small cushion and a plain closed blue book. Honey gold, cream and soft blue palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A tall majestic grey granite mountain with green pine trees on its ledges, a long pale stone stairway climbing from the bottom centre all the way to the summit, a small empty tiled-roof stone gate partway up, pink and orange sunrise sky glow behind the peak. Grey, pine green and rose palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A large smooth golden sand dune beside a calm turquoise sea, wind ripples across its surface, fine sand grains blowing in a soft sparkling stream over the crest, tufts of green beach grass and a few pink beach morning-glory flowers in front. Golden sand, turquoise and green palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Wide view of a flat green plain of wheat fields with a small winding river, and one single grey granite mountain with pine trees standing up alone in the middle, big and proud, under a warm golden evening sky. Green, gold and grey-violet palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "티끌은 티와 먼지를 통틀어 이르는 말이다",
+   "url": "https://www.yugacrew.com/yugawiki/%ED%8B%B0%EB%81%8C",
+   "note": "'티끌은 국립국어원 우리말샘에서 티와 먼지를 통틀어 이르는 말로 풀이되는 명사예요.' 우리말샘 원문은 직접 열지 못하고 이 페이지가 옮긴 것을 봄"
+  },
+  {
+   "claim": "태산은 중국에 있고 꼭대기까지 돌계단이 6000개가 넘는다",
+   "url": "https://www.ksl.com/article/news/utah/religion/climbing-mount-tai-6000-steps-up-chinas-sacred-mountain/44179178",
+   "note": "산둥성 타이안, 정상 1,545m, 꼭대기까지 돌계단 6,000개 넘음"
+  },
+  {
+   "claim": "높이는 1500미터가 넘는다",
+   "url": "https://www.hangyo.com/news/article.html?no=88993",
+   "note": "'이 산의 높이는 1,532m'. 다른 글(KSL)은 1,545m라 해서 '1500미터가 넘고'로만 씀"
+  },
+  {
+   "claim": "신두리 모래언덕은 길이 약 3.4킬로미터이고 바람이 모래를 날라 쌓였다",
+   "url": "https://encykorea.aks.ac.kr/Article/E0067519",
+   "note": "'길이 약 3.4㎞, 폭 0.5∼1.3㎞의 모래언덕', '바람의 작용으로 운반·퇴적된 해안지형'. 먼저 물결과 밀물이 모래를 바닷가로 올린다고 함"
+  },
+  {
+   "claim": "작은 것도 모이고 모이면 커진다는 뜻의 속담이다",
+   "url": "https://www.yugacrew.com/yugawiki/%ED%8B%B0%EB%81%8C",
+   "note": "'아무리 작은 것이라도 모이고 모이면 나중에 큰 덩어리가 됨을 비유적으로 이르는 말'"
+  },
+  {
+   "claim": "태산은 이름난 다섯 산(오악) 가운데 셋째로 높고 넓은 평원 위에 솟아 있다",
+   "url": "https://www.hangyo.com/news/article.html?no=88993",
+   "note": "'오악 중에서도 화산, 항산 다음으로 세 번째', '광활한 평원 위에 우뚝 솟아 있다'"
+  }
+ ]
+}

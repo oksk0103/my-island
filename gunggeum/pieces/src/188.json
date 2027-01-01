@@ -1,0 +1,120 @@
+{
+ "ep": 188,
+ "date": "2027-01-25",
+ "topic": "몽골의 집 게르",
+ "field": "국어",
+ "cat": "세계 이야기",
+ "home": {
+  "f": "몽골의 집은 왜 접었다 폈다 할까?",
+  "q": "게르 지붕은 왜 뚫려 있을까?",
+  "tag": "세계 이야기 · 몽골의 집 게르"
+ },
+ "cover": {
+  "h": "몽골의 집은<br>왜 접었다<br>폈다 할까?",
+  "label": "몽골의 집 게르"
+ },
+ "scenes": [
+  {
+   "k": "새 풀밭",
+   "h": "풀을 찾아<br>집도 이사한다",
+   "b": "몽골에는 가축과 함께 사는 <em>유목민</em>이 있어. 가축이 먹을 새 풀과 물을 찾아 옮겨 다녀.",
+   "step": "풀밭 보기",
+   "cap": "풀밭에 선 둥근 게르"
+  },
+  {
+   "k": "접는 벽",
+   "h": "나무 벽이<br>착착 접힌다",
+   "b": "이 집이 <em>게르</em>야. 나무 살을 엮은 벽은 접히고, 그 위에 양털로 만든 천을 덮어.",
+   "step": "벽 접기",
+   "cap": "접었다 펴는 나무 벽"
+  },
+  {
+   "k": "이삿날",
+   "h": "집을 싣고<br>길을 떠난다",
+   "b": "세우거나 접는 데 30분에서 세 시간이면 돼. <em>낙타</em>나 말 등에 싣고 길을 떠나지.",
+   "step": "집 싣기",
+   "cap": "접은 집을 싣고 가는 낙타"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "유목민은 가축이 먹을<br>풀을 찾아 옮겨 다닌다.",
+   "게르의 나무 벽은<br>착착 접을 수 있다.",
+   "접은 집은 낙타나<br>말에 싣고 떠난다."
+  ],
+  "words": [
+   [
+    "게르",
+    "몽골의 둥근 천막집"
+   ],
+   [
+    "유목민",
+    "가축과 함께<br>옮겨 다니는 사람들"
+   ],
+   [
+    "펠트",
+    "양털을 뭉쳐 만든<br>두툼한 천"
+   ]
+  ]
+ },
+ "end": {
+  "q": "게르 지붕은 왜 뚫려 있을까?",
+  "a": "가운데 둥근 구멍으로 빛이 들어와. 난로 연기도 그리로 빠져나가지.",
+  "h": "이불과 의자로<br>작은 천막을<br>지어 봐.",
+  "btn": "답 보기"
+ },
+ "quiz": {
+  "q": "접은 게르는 어디에 싣고 갈까?",
+  "o": [
+   "낙타 등",
+   "거북 등",
+   "커다란 배"
+  ],
+  "at": 2,
+  "k": "낙타"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single Mongolian ger centered, large: a round low white felt tent with straight circular wall, gently sloping round roof with a round wooden crown opening at the top, two rope bands around the wall, and a bright orange-red wooden door with simple plain panels. On a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Wide green steppe under a golden morning sky: a round white felt Mongolian ger with low straight wall, gently sloping roof, two rope bands and an orange-red wooden door, large, with a small flock of white sheep and two brown horses grazing beside it. Grass green, gold and white palette. Natural animal mouths closed, real animal paws. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. The wooden skeleton of a Mongolian ger, large: a round wall of criss-crossed wooden lattice, straight roof poles rising to a round wooden crown, a folded bundle of lattice and a roll of white felt on the grass beside it. Honey wood and sage palette. No animals. Natural animal mouths closed, real animal paws. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. One brown two-humped Bactrian camel, four legs, walks to the right across the steppe carrying folded wooden lattice, a bundle of poles and rolls of white felt tied with rope, large, distant blue mountains. Sand, rust and sky blue palette. Natural animal mouths closed, real animal paws. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Inside a cozy round ger looking up: round wooden crown opening in the roof center with a sunbeam falling through, orange roof poles radiating evenly, a small iron stove with a thin pipe below. Amber, red and cream palette. No animals. Natural animal mouths closed, real animal paws. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "유목민은 가축의 새 풀과 물을 찾아 옮겨 다닌다",
+   "url": "https://www.pbs.org/wnet/nature/wild-horses-of-mongolia-with-julia-roberts-life-on-the-move/2889",
+   "note": "'Mongolian herders must follow their livestock to new feeding grounds and watering holes.'"
+  },
+  {
+   "claim": "게르의 벽은 접히는 나무 틀이다",
+   "url": "https://depts.washington.edu/silkroad/culture/dwellings/dwellings.html",
+   "note": "'foldable wooden frames which make up the wall of the yurt'"
+  },
+  {
+   "claim": "양털로 만든 펠트를 덮는다",
+   "url": "https://depts.washington.edu/silkroad/culture/dwellings/dwellings.html",
+   "note": "'felt made from sheep's and camel's wool'. 내셔널지오그래픽도 양 등의 털로 만든 펠트라고 함"
+  },
+  {
+   "claim": "짓거나 걷는 데 30분에서 세 시간",
+   "url": "https://education.nationalgeographic.org/resource/yurt/",
+   "note": "'Yurts take between 30 minutes and 3 hours to set up or take down.'"
+  },
+  {
+   "claim": "낙타나 말에 싣는다",
+   "url": "https://education.nationalgeographic.org/resource/yurt/",
+   "note": "'hauled on two or three pack animals, such as horses, camels, or yaks.'"
+  },
+  {
+   "claim": "게르는 접어서 나르고 다시 세울 수 있는 둥근 집이다",
+   "url": "https://ich.unesco.org/en/RL/traditional-craftsmanship-of-the-mongol-ger-and-its-associated-customs-00872",
+   "note": "'light enough for nomads to carry; flexible enough to fold and pack', 'The Ger is a round structure'"
+  },
+  {
+   "claim": "지붕 구멍으로 빛이 들고 연기가 나간다",
+   "url": "https://depts.washington.edu/silkroad/culture/dwellings/dwellings.html",
+   "note": "'a round opening which lets in the light', '… through which the smoke goes out'"
+  }
+ ]
+}

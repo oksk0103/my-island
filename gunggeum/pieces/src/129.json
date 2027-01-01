@@ -1,0 +1,115 @@
+{
+ "ep": 129,
+ "date": "2027-01-26",
+ "topic": "방귀",
+ "field": "과학",
+ "cat": "우리 몸",
+ "home": {
+  "f": "방귀는 왜 나올까?",
+  "q": "새도 방귀를 뀔까?",
+  "tag": "우리 몸 · 방귀"
+ },
+ "cover": {
+  "h": "방귀는<br>왜<br>나올까?",
+  "label": "깜짝 놀란 강아지"
+ },
+ "scenes": [
+  {
+   "k": "삼킨 공기",
+   "h": "먹고 마실 때<br>공기도 삼킨다",
+   "b": "먹고 마실 때 <em>공기</em>도 조금 따라 들어와. 트림으로 안 나온 공기는 장으로 가.",
+   "step": "꿀꺽하기",
+   "cap": "물과 함께 공기를 삼키는 강아지"
+  },
+  {
+   "k": "배 속 세균",
+   "h": "세균이 배 속에서<br>기체를 만든다",
+   "b": "<em>큰창자</em>에는 아주 작은 세균이 살아. 남은 음식을 잘게 나누면서 기체를 만들어.",
+   "step": "배 속 보기",
+   "cap": "상상해 그린 큰창자 속 세균"
+  },
+  {
+   "k": "뿡!",
+   "h": "모인 기체가<br>밖으로 나온다",
+   "b": "모인 기체가 엉덩이로 나오면 <em>방귀</em>야. 놀랍게도 방귀의 99퍼센트는 냄새가 없대!",
+   "step": "뿡 해 보기",
+   "cap": "뿡! 하고 나온 강아지 방귀"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "먹고 마실 때<br>공기도 조금 삼킨다.",
+   "큰창자 속 세균이<br>기체를 만든다.",
+   "모인 기체가 나오면<br>방귀가 된다."
+  ],
+  "words": [
+   [
+    "기체",
+    "공기처럼 모양 없이<br>퍼지는 것"
+   ],
+   [
+    "큰창자",
+    "배 속 음식 길의<br>끝쪽에 있는 굵은 관"
+   ],
+   [
+    "세균",
+    "눈에 안 보일 만큼<br>아주 작은 생물"
+   ]
+  ]
+ },
+ "end": {
+  "q": "새도 방귀를 뀔까?",
+  "a": "새는 보통 방귀를 안 뀐대. 먹은 것이 배 속을 아주 빨리 지나가거든.",
+  "h": "물 마신 뒤<br>배에서 나는<br>소리를 들어 봐.",
+  "btn": "답 보기"
+ },
+ "quiz": {
+  "q": "큰창자에서 기체를 만드는 것은?",
+  "o": [
+   "아주 작은 세균",
+   "아주 작은 뼈",
+   "아주 작은 이"
+  ],
+  "at": 1,
+  "k": "세균"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single chubby caramel-and-white corgi puppy with a small teal collar centered, large, standing in side view facing left, turning its head back to look at its own fluffy round bottom with wide surprised eyes, one small pale-cream round puff of air right behind its bottom, on a perfectly flat solid navy background #16234A. No text, no letters, no people, no hands, no logos.",
+  "s0": "[고정 앞머리] The same corgi puppy as the reference, lapping fresh water from a round sunny-yellow bowl on a warm wooden floor, with many small clear round air bubbles around its muzzle. Warm honey, teal and cream palette. [고정 끝] (표지를 referenceImages로 줌)",
+  "s1": "[고정 앞머리] Inside a cozy rosy-pink tunnel with rounded folds (large intestine), tiny capsule and bean shaped bacteria in mint, lemon and lavender, no eyes or mouths, around crumbs of sweet potato and green beans, many clear bubbles rising. [고정 끝] (첫 그림 그대로 씀 — 둘레 선 다듬기는 크레딧 부족으로 못 함)",
+  "s2": "[고정 앞머리] The same corgi puppy seen from behind at a three-quarter angle on a green meadow, looking back; a soft cream puff of air behind its bottom gently blows daisies and dandelion seeds. [고정 끝] (표지를 referenceImages로 줌. 첫 그림 그대로 씀 — 웃는 입 고치기는 크레딧 부족으로 못 함)",
+  "end": "[고정 앞머리] Three plump round little birds side by side on one blossoming branch: a blue tit, a robin and a yellow canary, the middle one turning to its tail, a big pale moon behind. [고정 끝]"
+ },
+ "src": [
+  {
+   "claim": "먹고 마실 때 공기를 조금 삼킨다",
+   "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/gas-digestive-tract/symptoms-causes",
+   "note": "'Everyone swallows a small amount of air when eating and drinking.'"
+  },
+  {
+   "claim": "트림으로 안 나온 공기는 장으로 내려가 엉덩이로 나올 수 있다",
+   "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/gas-digestive-tract/symptoms-causes",
+   "note": "'Swallowed air that doesn't leave your stomach when you belch may move into your intestines and pass through your anus.'"
+  },
+  {
+   "claim": "큰창자의 세균이 소화되지 않고 남은 음식(탄수화물)을 나누며 기체를 만든다",
+   "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/gas-digestive-tract/symptoms-causes",
+   "note": "'Undigested carbohydrates will pass to your large intestine, where bacteria break them down and create gas.'"
+  },
+  {
+   "claim": "방귀 기체의 99퍼센트는 냄새가 없다",
+   "url": "https://www.sciencenorway.no/bacteria-digestive-tract-food-and-nutrition/why-do-farts-stink/2366392",
+   "note": "'They found that 99 per cent of the gas is odourless.' 냄새는 황이 든 기체 때문"
+  },
+  {
+   "claim": "강아지도 방귀를 뀐다(그림)",
+   "url": "https://www.popsci.com/science/which-animals-can-and-cant-fart/",
+   "note": "'hyenas, manatees, dogs, and bobcats all do as well'"
+  },
+  {
+   "claim": "새는 보통 방귀를 안 뀌고, 먹은 것이 소화 기관을 아주 빨리 지나간다",
+   "url": "https://www.popsci.com/science/which-animals-can-and-cant-fart/",
+   "note": "'Birds in general don't fart.' 'the food they eat passes through their digestive systems very quickly.' Ask Dr. Universe도 'Birds have the equipment to fart but apparently don't.'"
+  }
+ ]
+}

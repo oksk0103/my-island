@@ -1,0 +1,105 @@
+{
+ "ep": 206,
+ "date": "2027-02-12",
+ "topic": "닭 울음소리",
+ "field": "국어",
+ "cat": "세계 이야기",
+ "home": {
+  "f": "나라마다 닭 우는 소리가 다르다고?",
+  "q": "돼지는 영어로 뭐라고 울까?",
+  "tag": "세계 이야기 · 닭 울음소리"
+ },
+ "cover": {
+  "h": "닭 울음이<br>나라마다<br>다르다고?",
+  "label": "목청 좋은 수탉"
+ },
+ "scenes": [
+  {
+   "k": "흉내 말",
+   "h": "나라마다 다르게<br>흉내 낸다",
+   "b": "우리는 <em>꼬끼오</em>, 프랑스는 ‘코코리코’, 독일은 ‘키케리키’라고 해. 영어로는 ‘코커두들두’야!",
+   "step": "울어 보기",
+   "cap": "울타리 위에서 우는 세 수탉"
+  },
+  {
+   "k": "말소리",
+   "h": "말마다 쓰는<br>소리가 다르다",
+   "b": "나라 말마다 쓰는 소리도, 소리를 잇는 방법도 달라. 그래서 저마다 제 나라 <em>말소리</em>로 닭을 흉내 내는 거야.",
+   "step": "소리 보기",
+   "cap": "저마다 다른 빛깔의 소리"
+  },
+  {
+   "k": "듣는 귀",
+   "h": "말에 따라<br>귀도 다르게 듣는다",
+   "b": "어떤 말을 쓰느냐에 따라 <em>귀</em>에 들리는 소리도 달라져. 그래서 닭이 울면 나라마다 다르게 듣고 적는 거래.",
+   "step": "귀 기울이기",
+   "cap": "닭 소리를 듣는 세 동물"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "닭 울음을 나라마다<br>다르게 흉내 낸다.",
+   "나라 말마다<br>쓰는 소리가 다르다.",
+   "쓰는 말에 따라<br>귀도 다르게 듣는다."
+  ],
+  "words": [
+   [
+    "꼬끼오",
+    "수탉이 우는 소리"
+   ],
+   [
+    "흉내 말",
+    "소리나 모양을 본떠 만든 말"
+   ],
+   [
+    "수탉",
+    "닭의 수컷"
+   ]
+  ]
+ },
+ "end": {
+  "q": "돼지는 영어로 뭐라고 울까?",
+  "a": "우리 돼지는 ‘꿀꿀’, 영어로는 ‘오잉크’야. 일본 말로는 ‘부’ 하고 길게 소리 내.",
+  "h": "동물 소리를<br>귀에 들린 대로<br>적어 봐.",
+  "btn": "답 보기"
+ },
+ "quiz": {
+  "q": "프랑스 말로 닭은 어떻게 울까?",
+  "o": [
+   "코코리코",
+   "키케리키",
+   "코커두들두"
+  ],
+  "at": 0,
+  "k": "코코리코"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single a proud rooster with a bright red comb and wattles, golden-orange neck, chestnut body, long arching teal-green tail feathers and two yellow legs, crowing with its beak wide open toward the upper left, whole body seen from the side, centered, large, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Exactly three roosters standing apart on a wooden farm fence at sunrise, all crowing with open beaks: one with chestnut and teal-green feathers, one pure white, one black with golden neck, each with a red comb and two yellow legs. Sunrise orange and pink palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no logos. Animals have natural closed mouths and natural paws or hooves, no human smile.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. a proud rooster with a bright red comb and wattles, golden-orange neck, chestnut body, long arching teal-green tail feathers and two yellow legs, drawn large on a low stone wall, crowing with open beak; from its beak flow three flowing silky ribbons of colored light, one coral, one turquoise, one golden, curling across the evening sky. No musical notes. Violet sky palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no logos. Animals have natural closed mouths and natural paws or hooves, no human smile.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. On a green hill at dawn a proud rooster with a bright red comb and wattles, golden-orange neck, chestnut body, long arching teal-green tail feathers and two yellow legs crows on a hay bale at the left; on the right exactly three animals sit in a row listening with ears turned toward it: a grey rabbit, an orange cat and a brown puppy, drawn large. Fresh mint and lemon dawn palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no logos. Animals have natural closed mouths and natural paws or hooves, no human smile.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. One plump pink pig with four legs, a curly tail and a round snout standing in a sunny straw-filled barnyard, drawn large, a few red apples beside it, natural pig face. Straw gold, pink and barn red palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no logos. Animals have natural closed mouths and natural paws or hooves, no human smile."
+ },
+ "src": [
+  {
+   "claim": "꼬끼오, 코코리코, 키케리키, 코커두들두",
+   "url": "https://www.omniglot.com/language/animalsounds/cockerel.htm",
+   "note": "한국어 꼬끼오, 프랑스어 cocorico, 독일어 kikeriki, 영어 cock-a-doodle-doo. 한글 표기는 소리에 맞춰 옮긴 것"
+  },
+  {
+   "claim": "말마다 쓰는 소리와 잇는 규칙이 달라 흉내 말이 다르다",
+   "url": "https://blog.duolingo.com/animal-sounds-in-different-languages",
+   "note": "\"Every language uses its own set of (human) sounds in its words,\" 말마다 소리를 잇는 규칙도 다르다고 함"
+  },
+  {
+   "claim": "쓰는 말에 따라 들리는 소리도 달라진다",
+   "url": "https://blog.duolingo.com/animal-sounds-in-different-languages",
+   "note": "\"The language you speak also shapes which sounds you hear, and how you imagine animals sounding when they make noise.\""
+  },
+  {
+   "claim": "돼지 소리는 영어 oink, 일본어 부ー, 한국어 꿀꿀",
+   "url": "https://blog.duolingo.com/animal-sounds-in-different-languages",
+   "note": "표: English \"oink\", Korean \"꿀꿀\", Japanese \"ブー\"(buu)"
+  }
+ ]
+}

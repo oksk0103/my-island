@@ -1,0 +1,110 @@
+{
+ "ep": 202,
+ "date": "2027-02-08",
+ "topic": "양띠와 염소띠",
+ "field": "국어",
+ "cat": "세계 이야기",
+ "home": {
+  "f": "양띠 해가 염소띠 해라고?",
+  "q": "베트남에 토끼띠 대신 있는 띠는?",
+  "tag": "세계 이야기 · 양띠와 염소띠"
+ },
+ "cover": {
+  "h": "양띠 해가<br>염소띠<br>해라고?",
+  "label": "양일까, 염소일까"
+ },
+ "scenes": [
+  {
+   "k": "베트남",
+   "h": "베트남에서는<br>염소띠 해다",
+   "b": "우리나라는 2027년을 양띠 해라고 해. <em>베트남</em>에서는 염소띠 해라고 부르지.",
+   "step": "염소 보기",
+   "cap": "베트남 논둑에 선 염소"
+  },
+  {
+   "k": "한자 양",
+   "h": "글자 하나에<br>두 동물이 있다",
+   "b": "띠를 나타내는 <em>한자</em> ‘양’은 양도 되고 염소도 돼. 영어로도 양과 염소로 갈린대.",
+   "step": "둘 다 보기",
+   "cap": "나란히 선 양과 염소"
+  },
+  {
+   "k": "떠올리기",
+   "h": "나라마다 다른<br>동물을 떠올린다",
+   "b": "우리는 <em>복슬복슬한</em> 양을 떠올려. 더워서 양이 드문 베트남은 염소를 떠올리지.",
+   "step": "떠올리기",
+   "cap": "눈 언덕의 양, 더운 들의 염소"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "베트남에서는 2027년이<br>염소띠 해다.",
+   "한자 ‘양’은 양도 되고<br>염소도 된다.",
+   "나라마다 떠올리는<br>동물이 다르다."
+  ],
+  "words": [
+   [
+    "띠",
+    "태어난 해를 동물로 부르는 말"
+   ],
+   [
+    "한자",
+    "중국에서 만들어져<br>우리도 써 온 글자"
+   ],
+   [
+    "베트남",
+    "동남아시아의 더운 나라"
+   ]
+  ]
+ },
+ "end": {
+  "q": "베트남에 토끼띠 대신 있는 띠는?",
+  "a": "바로 고양이띠야. 우리의 토끼띠 해가 베트남에서는 고양이띠 해거든.",
+  "h": "좋아하는 동물로<br>나만의 띠를<br>지어 봐.",
+  "btn": "답 보기"
+ },
+ "quiz": {
+  "q": "띠를 나타내는 한자 ‘양’이 뜻하는 것은?",
+  "o": [
+   "양과 염소",
+   "말과 당나귀",
+   "소와 사슴"
+  ],
+  "at": 1,
+  "k": "양도 되고 염소도"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single pair of animals standing close together as one group: on the left a fluffy cream-white woolly sheep with a soft beige face and four legs, on the right a short-haired light brown goat with two curved-back horns, a small beard, a short upright tail and four legs, natural faces with closed mouths, both looking at the viewer with curiosity, centered, large, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. a short-haired light brown goat with two curved-back horns, a small beard, a short upright tail and four legs, drawn large in the center, standing on a grassy bank between bright green rice paddies in northern Vietnam, tall rounded limestone hills and banana plants behind, warm golden sun. Fresh green and gold palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no logos. Animals have natural closed mouths and natural paws or hooves, no human smile.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. a fluffy cream-white woolly sheep with a soft beige face and four legs on the left and a short-haired light brown goat with two curved-back horns, a small beard, a short upright tail and four legs on the right, both drawn large, standing side by side on a little round flowery hill under one big soft moon. Lavender, moon yellow and green palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no logos. Animals have natural closed mouths and natural paws or hooves, no human smile.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Two gentle scenes blending softly into each other with no dividing line: on the left a fluffy cream-white woolly sheep with a soft beige face and four legs on a snowy hill with small snowflakes; on the right a short-haired light brown goat with two curved-back horns, a small beard, a short upright tail and four legs on a sunny tropical meadow with palm trees. Cool blue-white on the left, warm orange-green on the right. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no logos. Animals have natural closed mouths and natural paws or hooves, no human smile.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. One sleek tabby cat with four legs and a long tail sitting proudly on a low wall beside a flowering pink peach branch, big full moon and a few plain round red lanterns behind. Rose pink, orange and deep blue palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no logos. Animals have natural closed mouths and natural paws or hooves, no human smile."
+ },
+ "src": [
+  {
+   "claim": "베트남에서는 2027년이 염소띠 해다",
+   "url": "https://www.vietnamtourism.com/en/the-vietnamese-zodiac-the-12-animals-the-year-of-the-cat",
+   "note": "염소띠 해(Đinh Mùi)가 2027년 2월 6일에 시작한다고 적음. \"Dê is a goat.\""
+  },
+  {
+   "claim": "우리나라에서 2027년은 양띠 해이고 한국 사람은 양(sheep)을 떠올린다",
+   "url": "https://www.npr.org/blogs/codeswitch/2015/02/19/387203812/whatever-floats-your-goat-asian-languages-interpret-lunar-year-animal-differentl",
+   "note": "\"the most prototypical image of yang for Korean people is sheep.\" 2015년 양띠 해 기사이며 열두 해 뒤가 2027년(108편 마무리와 같음)"
+  },
+  {
+   "claim": "한자 양은 양도 염소도 가리키고 영어 번역이 갈린다",
+   "url": "https://www.vietnamtourism.com/en/the-vietnamese-zodiac-the-12-animals-the-year-of-the-cat",
+   "note": "\"The Chinese term covers sheep, goat or ram, so English translations of the Chinese zodiac vary.\" NPR: yang 은 goat, sheep, ram 을 다 가리킬 수 있음"
+  },
+  {
+   "claim": "베트남은 더워서 양을 보기 어렵다",
+   "url": "https://www.npr.org/blogs/codeswitch/2015/02/19/387203812/whatever-floats-your-goat-asian-languages-interpret-lunar-year-animal-differentl",
+   "note": "\"In Vietnam, there is no sheep or ram at all because the weather is so hot.\" 「전혀 없다」는 말은 지나칠 수 있어 「드문」으로 낮춤"
+  },
+  {
+   "claim": "베트남에는 토끼띠 대신 고양이띠가 있다",
+   "url": "https://www.vietnamtourism.com/en/the-vietnamese-zodiac-the-12-animals-the-year-of-the-cat",
+   "note": "\"The fourth animal is a cat (Mão or Mẹo), where the Chinese zodiac has a rabbit.\""
+  }
+ ]
+}

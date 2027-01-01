@@ -1,0 +1,115 @@
+{
+ "ep": 151,
+ "date": "2027-02-17",
+ "topic": "산호",
+ "field": "과학",
+ "cat": "바다",
+ "home": {
+  "f": "산호는 식물일까, 동물일까?",
+  "q": "산호 색은 어디에서 올까?",
+  "tag": "바다 · 산호"
+ },
+ "cover": {
+  "h": "산호는<br>식물일까,<br>동물일까?",
+  "label": "나무 닮은 산호"
+ },
+ "scenes": [
+  {
+   "k": "폴립",
+   "h": "작은 폴립이<br>모여서 산다",
+   "b": "산호는 꼭 나무처럼 생겼지? 사실은 작은 생물 <em>폴립</em>이 수백, 수천씩 모인 거야.",
+   "step": "다가가기",
+   "cap": "폴립이 다닥다닥한 산호"
+  },
+  {
+   "k": "돌집",
+   "h": "폴립은 단단한<br>돌집을 짓는다",
+   "b": "폴립은 바닷물 속 재료로 <em>석회석</em> 집을 지어. 컵처럼 생긴 이 집이 말랑한 몸을 지켜 줘.",
+   "step": "집 보기",
+   "cap": "컵처럼 생긴 산호 돌집"
+  },
+  {
+   "k": "먹이",
+   "h": "촉수를 뻗어<br>먹이를 잡는다",
+   "b": "폴립은 입 둘레의 <em>촉수</em>로 물속 먹이를 잡아. 식물과 달리 먹이를 못 만드니 동물이야!",
+   "step": "뻗어 보기",
+   "cap": "밤바다에 촉수를 편 폴립"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "작은 폴립이 모여<br>산호를 이룬다.",
+   "폴립은 단단한<br>석회석 집을 짓는다.",
+   "먹이를 잡아 먹는<br>산호는 동물이다."
+  ],
+  "words": [
+   [
+    "폴립",
+    "산호를 이루는<br>작은 동물"
+   ],
+   [
+    "석회석",
+    "산호 집을 이루는<br>단단한 돌"
+   ],
+   [
+    "촉수",
+    "먹이를 잡는<br>가늘고 긴 팔"
+   ]
+  ]
+ },
+ "end": {
+  "q": "산호 색은 어디에서 올까?",
+  "a": "식물을 닮은 아주 작은 생물이 산호 몸속에 살며 색을 줘. 먹이도 나눠 주지!",
+  "h": "손가락을 펴고<br>촉수처럼<br>살랑거려 봐.",
+  "btn": "답 보기"
+ },
+ "quiz": {
+  "q": "폴립은 무엇으로 먹이를 잡을까?",
+  "o": [
+   "촉수",
+   "돌집",
+   "지느러미"
+  ],
+  "at": 2,
+  "k": "촉수"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single branching coral colony centered, large, like a small bushy tree of chunky coral-pink and orange branches, its surface covered with many tiny flower-like polyps with little pale cream tentacles, growing from one small rounded rocky base, no fish, no bubbles, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Close view of a few chunky coral-pink and orange coral branches filling the middle, covered with many tiny flower-like polyps with pale cream tentacles, sunlit turquoise water, two small yellow fish far behind. Coral pink, turquoise and sunny yellow palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Cutaway close-up: three cup-shaped white limestone skeletons standing side by side on a pale stony coral base, drawn large, one soft coral-pink polyp sitting snugly inside each cup with its short tentacles just above the rim, soft morning water light. Ivory, coral pink and mint palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Night underwater close-up: one big coral-pink polyp in its cup, drawn large, a soft tube body with a ring of many thin pale cream tentacles stretched wide open around its small central mouth, tiny glowing drifting specks of plankton floating around and one touching a tentacle, moonlight from above. Violet, coral pink and silver-blue palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A wide colourful coral reef garden in bright shallow water: golden-brown branching coral, green round brain-like coral, purple fan coral and pink table coral growing together, sunbeams, a few small orange and blue fish swimming above. Rich rainbow but soft palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "산호 하나는 수백에서 수천의 폴립으로 이루어진다",
+   "url": "https://oceanservice.noaa.gov/facts/coral.html",
+   "note": "NOAA: 'made up of hundreds to thousands of tiny coral creatures called polyps.'"
+  },
+  {
+   "claim": "폴립은 바닷물 속 재료로 컵 모양 석회석 집을 지어 몸을 지킨다",
+   "url": "https://oceanexplorer.noaa.gov/facts/coral-animal.html",
+   "note": "NOAA: 'uses calcium carbonate (limestone) from seawater to build a hard, cup-shaped skeleton.' 'protects the soft, delicate body of the polyp.'"
+  },
+  {
+   "claim": "폴립은 입 둘레의 촉수로 먹이를 잡는다",
+   "url": "https://www.whoi.edu/ocean-learning-hub/ocean-facts/are-corals-plants-animals-or-rocks/",
+   "note": "우즈홀 해양연구소: 'a mouth ringed by tentacles', 촉수를 뻗어 먹이를 잡아 입으로 옮김"
+  },
+  {
+   "claim": "식물처럼 먹이를 스스로 만들지 않으므로 동물이다",
+   "url": "https://oceanservice.noaa.gov/facts/coral.html",
+   "note": "NOAA: 'Corals are animals, though, because they do not make their own food, as plants do.'"
+  },
+  {
+   "claim": "몸속에 사는 식물 닮은 작은 생물(황록공생조류)이 색을 준다",
+   "url": "https://coris.noaa.gov/about/what_are",
+   "note": "NOAA: 'The symbiotic zooxanthellae also confers its color to the polyp.' 이 생물이 없는 산호도 있어 모든 산호 색이 여기서 오는 것은 아님"
+  },
+  {
+   "claim": "그 생물이 먹이도 나눠 준다",
+   "url": "https://www.whoi.edu/ocean-learning-hub/ocean-facts/are-corals-plants-animals-or-rocks/",
+   "note": "그런 산호는 먹이의 90퍼센트까지 이 조류에게서 얻는다고 함(도구 요약)"
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "ep": 199,
+ "date": "2027-02-05",
+ "topic": "설날 만두",
+ "field": "국어",
+ "cat": "세계 이야기",
+ "home": {
+  "f": "중국은 왜 설에 만두를 먹을까?",
+  "q": "중국 사람은 모두 설에 만두를 먹을까?",
+  "tag": "세계 이야기 · 설날 만두"
+ },
+ "cover": {
+  "h": "중국은 왜<br>설에 만두를<br>먹을까?",
+  "label": "김 나는 만두"
+ },
+ "scenes": [
+  {
+   "k": "한밤중",
+   "h": "식구가 모여 빚고<br>한밤중에 먹는다",
+   "b": "중국 북쪽에서는 설 전날 저녁에 식구가 모여 만두를 빚어. 그리고 <em>한밤중</em>에 먹는대!",
+   "step": "만두 빚기",
+   "cap": "가지런히 빚어 둔 만두"
+  },
+  {
+   "k": "이름",
+   "h": "만두 이름이<br>새해와 닮았다",
+   "b": "중국말로 만두는 <em>자오쯔</em>야. 묵은해와 새해가 만나는 한밤중을 부르는 말과 소리가 비슷해.",
+   "step": "소리 내 보기",
+   "cap": "새해로 넘어가는 한밤중"
+  },
+  {
+   "k": "모양",
+   "h": "만두 모양에<br>바람을 담는다",
+   "b": "만두는 옛날 중국의 <em>금덩이</em>를 닮았어. 그래서 새해에 넉넉하게 살기를 바라며 먹는 거래.",
+   "step": "견주어 보기",
+   "cap": "만두와 꼭 닮은 옛 금덩이"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "중국 북쪽에서는 설에<br>만두를 빚어 먹는다.",
+   "만두 이름은 새해가<br>오는 때와 비슷하다.",
+   "금덩이 닮은 만두에<br>새해 바람을 담는다."
+  ],
+  "words": [
+   [
+    "자오쯔",
+    "소를 넣어 빚은 중국 만두"
+   ],
+   [
+    "묵은해",
+    "새해가 오기 전의<br>지난해"
+   ],
+   [
+    "넉넉하다",
+    "모자라지 않고 남을 만큼<br>많다"
+   ]
+  ]
+ },
+ "end": {
+  "q": "중국 사람은 모두 설에 만두를 먹을까?",
+  "a": "아니야. 남쪽에서는 찹쌀떡을 먹어 왔어. 설 만두는 북쪽 풍습이야.",
+  "h": "찰흙으로<br>금덩이 모양<br>만두를 빚어 봐.",
+  "btn": "답 보기"
+ },
+ "quiz": {
+  "q": "만두는 옛날 무엇을 닮았을까?",
+  "o": [
+   "금덩이",
+   "나룻배",
+   "꽃신"
+  ],
+  "at": 2,
+  "k": "금덩이"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single round bamboo steamer basket filled with plump white crescent-shaped Chinese dumplings with neatly pleated edges, compact, centered, large, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A large round bamboo tray seen from above at an angle, filled with neat rings of plump white crescent dumplings with pleated edges; around it a small wooden rolling pin, a few round flat dough wrappers, a bowl of green chive and cabbage filling, a dusting of flour, warm lamplight on a wooden table. Cream, green and warm wood palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A snowy northern Chinese courtyard house at midnight seen from outside, plain round red paper lanterns glowing under the grey tiled eaves, warm golden light from lattice windows, in front on a stone table a bowl of steaming white crescent dumplings, sky full of stars. Red, gold and midnight blue palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Side by side, large, on red silk: on the left one plump white crescent dumpling with pleated edge, curved up at both ends; on the right one shiny old Chinese gold ingot shaped like a little boat, with curved-up ends and a rounded bump in the middle, blank and unmarked. The two shapes clearly echo each other. Red, gold and cream palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A southern Chinese kitchen table by a window with misty green rice terraces: a plate of golden pan-fried rectangular slices of sticky rice cake, beside a whole round pale rice cake on a green leaf, a small bowl of white glutinous rice grains, a mandarin branch. Golden, leaf green and orange palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "중국 북쪽에서는 설 전날 저녁 식구가 함께 만두를 빚어 한밤중에 먹는다",
+   "url": "https://www.chinadaily.com.cn/a/201701/13/WS5a291369a310fcb6fafd3646.html",
+   "note": "차이나데일리: 섣달그믐에 자오쯔를 먹는 것이 북쪽의 가장 중요한 설 풍습. 저녁에 함께 빚어 자정에 먹음"
+  },
+  {
+   "claim": "자오쯔는 묵은해와 새해가 만나는 때를 부르는 말과 소리가 비슷하다",
+   "url": "https://www.chinadaily.com.cn/a/201701/13/WS5a291369a310fcb6fafd3646.html",
+   "note": "자시(밤 11시~1시)에 묵은해가 새해로 바뀌는 것을 交子(jiāozǐ)라 했고 jiaozi와 소리가 비슷함. USC 민속 자료도 'at time Zi the old and the new year intersects'"
+  },
+  {
+   "claim": "만두는 옛날 중국의 금덩이(원보)를 닮아 넉넉한 새해를 바라며 먹는다",
+   "url": "https://www.chinadaily.com.cn/a/201701/13/WS5a291369a310fcb6fafd3646.html",
+   "note": "금 원보(yuanbao)를 닮아 새해의 번영을 빌며 먹음. 원보는 돈으로 쓰였으나(돈 이야기는 피해) '금덩이'로만 씀"
+  },
+  {
+   "claim": "만두 모양은 원보 모양이다",
+   "url": "https://folklore.usc.edu/dont-break-the-dumplings-at-new-years-eve/",
+   "note": "'It is the shape of the Yuanbao, an ancient form of Chinese currency usually made of gold or silver.'"
+  },
+  {
+   "claim": "남쪽에서는 찹쌀로 만든 떡을 먹어 왔다",
+   "url": "https://www.chinadaily.com.cn/a/201701/13/WS5a29216da310fcb6fafd3d0b.html",
+   "note": "남쪽 사람들은 설에 찹쌀로 만든 'fried nian'gao'를 먹음. 자오쯔는 밀을 먹는 북쪽 풍습이고 요즘은 남쪽에도 퍼지는 중"
+  }
+ ]
+}

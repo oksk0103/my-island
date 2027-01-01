@@ -1,0 +1,120 @@
+{
+ "ep": 147,
+ "date": "2027-02-13",
+ "topic": "비행기",
+ "field": "과학",
+ "cat": "힘",
+ "home": {
+  "f": "커다란 비행기는 어떻게 하늘에 뜰까?",
+  "q": "내릴 때 날개는 왜 넓어질까?",
+  "tag": "힘 · 비행기"
+ },
+ "cover": {
+  "h": "커다란<br>비행기는<br>어떻게 뜰까?",
+  "label": "하늘의 비행기"
+ },
+ "scenes": [
+  {
+   "k": "엔진",
+   "h": "엔진이 비행기를<br>앞으로 민다",
+   "b": "큰 비행기는 커다란 코끼리 65마리쯤만큼 무거워. <em>엔진</em>이 공기를 뒤로 세게 내뿜어 비행기를 앞으로 밀어.",
+   "step": "달려 보기",
+   "cap": "활주로를 달리는 비행기"
+  },
+  {
+   "k": "날개",
+   "h": "날개가 공기를<br>아래로 민다",
+   "b": "빨리 달리면 공기가 날개를 스쳐 가. 살짝 기운 <em>날개</em>가 그 공기를 아래로 밀어.",
+   "step": "바람 보기",
+   "cap": "날개를 지나 아래로 가는 바람"
+  },
+  {
+   "k": "뜨는 힘",
+   "h": "공기가 날개를<br>위로 민다",
+   "b": "날개가 공기를 아래로 밀면 공기는 날개를 위로 밀어. 이 <em>양력</em>이 무게보다 커지면 비행기가 붕 떠!",
+   "step": "떠올라 보기",
+   "cap": "하늘로 떠오르는 비행기"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "엔진이 비행기를<br>앞으로 민다.",
+   "날개가 공기를<br>아래로 밀어낸다.",
+   "공기가 날개를 밀어 올려<br>비행기가 뜬다."
+  ],
+  "words": [
+   [
+    "엔진",
+    "앞으로 나아가게<br>힘을 내는 기계"
+   ],
+   [
+    "양력",
+    "날개를 위로<br>밀어 올리는 힘"
+   ],
+   [
+    "활주로",
+    "비행기가 뜨고 내릴 때<br>달리는 길"
+   ]
+  ]
+ },
+ "end": {
+  "q": "내릴 때 날개는 왜 넓어질까?",
+  "a": "느리게 날면 뜨는 힘이 줄어들거든. 그래서 날개를 넓게 펴서 힘을 채워.",
+  "h": "빳빳한 종이를<br>살짝 기울여<br>앞으로 밀어 봐.",
+  "btn": "답 보기"
+ },
+ "quiz": {
+  "q": "날개는 공기를 어느 쪽으로 밀까?",
+  "o": [
+   "아래쪽",
+   "위쪽",
+   "앞쪽"
+  ],
+  "at": 1,
+  "k": "아래로"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single big passenger jet airplane centered, large, climbing gently toward the upper right, three-quarter side view, creamy white body with a sky-blue belly and a coral-orange tail fin, two wide wings, exactly two round engines (one under each wing), a row of small dark round windows, realistic shape, no markings, no clouds, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. the same big passenger jet airplane (creamy white body, sky-blue belly, coral-orange tail fin, two wide wings, exactly two round engines, one under each wing), drawn large, speeding from left to right along a runway at golden sunset, wheels on the ground, a warm shimmer of pushed-out air streaming behind the engines, small amber runway lights, grass bending in the wind. Amber, peach and teal palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Close side view of one big airplane wing (creamy white, tilted slightly upward at its front edge, which points left), filling the middle. Soft pale-turquoise ribbons of wind flow from the left over and under the wing and all bend smoothly downward behind its rear edge on the right. Turquoise, cream and mint palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. the same big passenger jet airplane (creamy white body, sky-blue belly, coral-orange tail fin, two wide wings, exactly two round engines, one under each wing), drawn large, just lifting off and rising toward the upper right, seen from slightly below, the runway lights small below, soft pale-gold ribbons of air cushioning under both wings, pink dawn sky and a few small fluffy white clouds. Rose, gold and sky-blue palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. the same big passenger jet airplane (creamy white body, sky-blue belly, coral-orange tail fin, two wide wings, exactly two round engines, one under each wing), drawn large, gliding down to land at night, seen from behind and slightly above, wide flap panels stretched out and bent down along the rear edges of both wings making the wings look broader, two rows of warm runway lights ahead. Indigo, cream and warm yellow palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "큰 비행기(747-8)는 뜰 때 가장 무거우면 442톤, 커다란 코끼리 65마리쯤만큼 무겁다",
+   "url": "https://howthingsfly.si.edu/ask-an-explainer/how-much-weight-can-average-airplane-lift",
+   "note": "스미스소니언: 747-8 최대 이륙 무게 '442 metric tons'. 코끼리는 샌디에이고 동물원(animals.sandiegozoo.org/animals/elephant) 아프리카코끼리 수컷 '6.8 metric tons'까지. 442÷6.8=65로 직접 셈함"
+  },
+  {
+   "claim": "엔진이 공기를 뒤로 내뿜으면 비행기가 앞으로 밀린다",
+   "url": "https://theconversation.com/how-do-airplanes-fly-an-aerospace-engineer-explains-the-physics-of-flight-222847",
+   "note": "'When the air rushes out the back of the engines, there is a reaction force that pushes the airplane forward.'"
+  },
+  {
+   "claim": "움직여야 뜨는 힘이 생긴다",
+   "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-3",
+   "note": "NASA: 'no motion, no lift.'"
+  },
+  {
+   "claim": "기운 날개가 공기를 아래로 밀어낸다",
+   "url": "https://www.scientificamerican.com/article/no-one-can-explain-why-planes-stay-in-the-air/",
+   "note": "'The wing pushes the air down, resulting in a downward turn of the airflow.' 기운 손이 바람을 아래로 보내고 손은 올라간다는 비유도 있음"
+  },
+  {
+   "claim": "날개가 공기를 아래로 밀면 공기는 날개를 위로 민다(양력)",
+   "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-3",
+   "note": "NASA: 'The flow is turned in one direction, and the lift is generated in the opposite direction.' 다만 스미스소니언(howthingsfly.si.edu/aerodynamics/alternative-theories-lift)은 아래로 꺾인 공기를 양력의 원인이 아닌 결과로 봄. 날개 위아래 기압 차이로도 설명하므로 '이것만이 까닭'이라고 쓰지 않음"
+  },
+  {
+   "claim": "양력이 무게보다 커야 떠오른다",
+   "url": "https://theconversation.com/how-do-airplanes-fly-an-aerospace-engineer-explains-the-physics-of-flight-222847",
+   "note": "뜰 때는 양력이 무게보다 커야 한다고 설명(도구 요약)"
+  },
+  {
+   "claim": "내릴 때는 느려서 날개를 넓혀 뜨는 힘을 지킨다",
+   "url": "https://www.grc.nasa.gov/WWW/K-12/VirtualAero/BottleRocket/airplane/flap.html",
+   "note": "NASA: 뜨고 내릴 때 속도가 낮아 'To keep the lift high … try to increase the wing area'. 날개 모양도 함께 바꿈"
+  }
+ ]
+}

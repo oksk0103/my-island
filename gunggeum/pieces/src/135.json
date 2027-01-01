@@ -1,0 +1,115 @@
+{
+ "ep": 135,
+ "date": "2027-02-01",
+ "topic": "무당벌레",
+ "field": "과학",
+ "cat": "곤충",
+ "home": {
+  "f": "무당벌레는 왜 빨간 옷을 입었을까?",
+  "q": "아기 무당벌레도 동글동글할까?",
+  "tag": "곤충 · 무당벌레"
+ },
+ "cover": {
+  "h": "무당벌레는<br>왜 빨간 옷을<br>입었을까?",
+  "label": "일곱 점 무당벌레"
+ },
+ "scenes": [
+  {
+   "k": "빨간 신호",
+   "h": "빨간 옷은<br>조심하라는 신호다",
+   "b": "풀잎 위 빨간 무당벌레는 눈에 잘 띄어. 숨는 대신 “나 맛없어!” 하고 알리는 <em>경고색</em>이야.",
+   "step": "찾아보기",
+   "cap": "초록 잎 위에서 눈에 띄는 빨강"
+  },
+  {
+   "k": "다리 마디",
+   "h": "다리 마디에서<br>맛없는 물이 나온다",
+   "b": "건드리면 무당벌레는 <em>다리</em> 마디에서 물을 내. 사실은 제 피인데, 맛이 아주 고약해.",
+   "step": "살펴보기",
+   "cap": "다리 마디에 맺힌 작은 방울"
+  },
+  {
+   "k": "새의 선택",
+   "h": "새는 빨간 옷을 보고<br>그냥 지나간다",
+   "b": "유럽의 <em>박새</em>는 빨간 무당벌레를 안 건드려. 색이 또렷할수록 새가 덜 건드렸대.",
+   "step": "지켜보기",
+   "cap": "무당벌레를 두고 가는 박새"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "빨간 옷은 맛없다고<br>알리는 경고색이다.",
+   "다리 마디에서<br>맛없는 물이 나온다.",
+   "새는 또렷한 색을 보면<br>잘 안 건드린다."
+  ],
+  "words": [
+   [
+    "경고색",
+    "조심하라고 알리는<br>눈에 띄는 몸 색"
+   ],
+   [
+    "마디",
+    "다리가 꺾이는 이음매"
+   ],
+   [
+    "박새",
+    "나무에서 벌레를 찾는<br>작은 새"
+   ]
+  ]
+ },
+ "end": {
+  "q": "아기 무당벌레도 동글동글할까?",
+  "a": "아니, 아기는 길쭉하고 까매. 뾰족뾰족한 몸에 주황 점이 있어.",
+  "h": "길에서<br>눈에 띄는 색을<br>찾아봐.",
+  "btn": "답 보기"
+ },
+ "quiz": {
+  "q": "무당벌레의 맛없는 물은 어디서 나올까?",
+  "o": [
+   "다리 마디",
+   "더듬이 끝",
+   "등의 까만 점"
+  ],
+  "at": 1,
+  "k": "다리 마디"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single seven-spotted ladybug seen from above at a slight three-quarter angle, glossy bright red domed wing covers with exactly seven round black spots (one in the middle near the front where the wings meet, three on each side), black head with two white patches, two short antennae, six short black legs (three on each side), realistic insect, no human-like face, no smile, centered, large, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. the same seven-spotted ladybug as the reference (glossy bright red domed wing covers, seven round black spots, black head with two white patches, six short black legs, two short antennae, realistic insect, no smile), large in the center, standing on a broad fresh-green leaf with dewdrops among other soft green leaves, the red glowing against the green. Leaf green and red palette. (표지를 referenceImages로) No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Close side view of the same seven-spotted ladybug as the reference (glossy bright red domed wing covers, seven round black spots, black head with two white patches, six short black legs, two short antennae, realistic insect, no smile), very large, on a pale mossy twig, legs clearly visible, with two tiny shiny amber-yellow droplets sitting at its leg joints. Clean and gentle, not scary. Warm amber, moss green and red palette. (표지를 referenceImages로) No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A small great tit bird (black head, white cheeks, yellow breast with a black stripe, olive back, two thin legs) on a birch branch, turning its head away and about to hop off, while the same seven-spotted ladybug as the reference (glossy bright red domed wing covers, seven round black spots, black head with two white patches, six short black legs, two short antennae, realistic insect, no smile) walks calmly at the other end of the same branch. Spring blossoms, soft yellow and sky-blue palette. (표지를 referenceImages로) No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A seven-spotted ladybug larva, large in the center, crawling on a green stem: long narrow tapering black-grey segmented body like a tiny crocodile, small bristly bumps, a few orange spots, exactly six legs near the front. A few tiny green aphids nearby. Soft mint and orange palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "빨간 옷은 맛없다고 알리는 신호(경고색)다",
+   "url": "https://kids.nationalgeographic.com/animals/invertebrates/facts/ladybug",
+   "note": "무늬는 천적에게 'Eat something else! I taste terrible.' 콜로라도대(ladybugs-bright-colors…)도 경고색이라 설명"
+  },
+  {
+   "claim": "다리 마디에서 맛이 고약한 물이 나온다",
+   "url": "https://kids.nationalgeographic.com/animals/invertebrates/facts/ladybug",
+   "note": "'secrete an oily, foul-tasting fluid from joints in their legs'"
+  },
+  {
+   "claim": "그 물은 무당벌레의 피다",
+   "url": "https://www.colorado.edu/asmagazine/2020/07/21/ladybugs-bright-colors-advertise-toxic-chemical-defenses",
+   "note": "'they release alkaloid laced blood from the tibio-femoral joint.' 미시간대 BioKIDS: 피가 'tastes bad to predators'"
+  },
+  {
+   "claim": "유럽의 박새는 빨간 무당벌레를 안 건드린다",
+   "url": "https://www.cam.ac.uk/research/news/birds-learn-from-each-others-disgust-enabling-insects-to-evolve-bright-colours",
+   "note": "'One of the most common ladybird species is bright red, and goes untouched by great tits.'"
+  },
+  {
+   "claim": "색이 또렷할수록 새가 덜 건드린다",
+   "url": "https://news-archive.exeter.ac.uk/2015/june/title_454828_en.html",
+   "note": "'the more conspicuous and colourful the ladybird species, the less likely it is to be attacked by birds'(모형 실험 포함)"
+  },
+  {
+   "claim": "아기 무당벌레는 길쭉하고 까맣고 뾰족뾰족하며 주황 점이 있다",
+   "url": "https://kids.nationalgeographic.com/animals/invertebrates/facts/ladybug",
+   "note": "칠성무당벌레 애벌레는 'long, black, and spiky-looking with orange or yellow spots'"
+  }
+ ]
+}

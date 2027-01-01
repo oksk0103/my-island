@@ -1,0 +1,115 @@
+{
+ "ep": 137,
+ "date": "2027-02-03",
+ "topic": "얼룩말 줄무늬",
+ "field": "과학",
+ "cat": "동물",
+ "home": {
+  "f": "얼룩말은 왜 줄무늬일까?",
+  "q": "얼룩말 줄무늬는 다 똑같을까?",
+  "tag": "동물 · 얼룩말 줄무늬"
+ },
+ "cover": {
+  "h": "얼룩말은 왜<br>줄무늬일까?",
+  "label": "줄무늬 얼룩말"
+ },
+ "scenes": [
+  {
+   "k": "파리 손님",
+   "h": "파리는 얼룩말에게도<br>많이 날아온다",
+   "b": "농장에서 말과 얼룩말을 지켜봤어. <em>파리</em>는 둘에게 똑같이 많이 모여들었어.",
+   "step": "지켜보기",
+   "cap": "얼룩말에게 날아오는 작은 파리"
+  },
+  {
+   "k": "헛걸음",
+   "h": "그런데 줄무늬에는<br>잘 못 앉는다",
+   "b": "가까이 온 파리는 얼룩말을 지나치거나 콩 부딪혔어. <em>줄무늬</em>가 파리 눈을 어지럽히나 봐.",
+   "step": "다가가기",
+   "cap": "줄무늬 앞에서 헤매는 파리"
+  },
+  {
+   "k": "말의 새 옷",
+   "h": "말도 줄무늬를 입자<br>파리가 덜 앉았다",
+   "b": "줄무늬 옷을 입히니 옷에 앉는 파리가 확 줄었어. 줄무늬는 <em>파리막이</em>일지도 몰라.",
+   "step": "입혀 보기",
+   "cap": "줄무늬 옷을 입은 갈색 말"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "파리는 얼룩말에게도<br>많이 날아온다.",
+   "줄무늬 가까이에서는<br>잘 못 앉는다.",
+   "줄무늬는 파리를 막는<br>옷인지도 모른다."
+  ],
+  "words": [
+   [
+    "줄무늬",
+    "줄이 나란히<br>이어진 무늬"
+   ],
+   [
+    "파리막이",
+    "파리가 못 앉게<br>막아 주는 것"
+   ],
+   [
+    "농장",
+    "동물을 기르는 넓은 곳"
+   ]
+  ]
+ },
+ "end": {
+  "q": "얼룩말 줄무늬는 다 똑같을까?",
+  "a": "아니, 한 마리 한 마리 다 달라. 사람 손가락의 지문처럼!",
+  "h": "종이에<br>나만의 줄무늬를<br>그려 봐.",
+  "btn": "답 보기"
+ },
+ "quiz": {
+  "q": "줄무늬 옷을 입은 말은 어떻게 됐을까?",
+  "o": [
+   "파리가 덜 앉았다",
+   "파리가 더 앉았다",
+   "더 빨리 달렸다"
+  ],
+  "at": 2,
+  "k": "줄무늬 옷"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single plains zebra, whole body, standing in side view facing left, crisp black and warm-white stripes over the whole body, upright striped mane, exactly four legs with hooves, tufted tail, calm natural animal expression, no smile, centered, large, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. the same plains zebra as the reference (crisp black and warm-white stripes, upright striped mane, four legs, tufted tail, no smile) standing large in the center on a green farm meadow with a low wooden fence, a handful of tiny simple flies approaching from the left in the air. Fresh green and honey-gold palette. (표지를 referenceImages로) No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Close view of the striped flank of a plains zebra filling the center, bold black and white stripes, with five tiny flies hovering and veering away in loopy paths in front of it, none sitting on the stripes. Soft lavender and peach evening light. (표지를 referenceImages로) No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A chestnut-brown horse, whole body, side view, four legs, standing large in the center wearing a fitted cloth blanket coat with black and white zebra stripes over its back, belly and neck, brown head uncovered, in a sunny paddock; a few tiny flies fly past without landing on the coat. Warm chestnut and sky-blue palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Three plains zebras standing side by side on golden savanna grass at sunset, seen from the side, each with a clearly different black and white stripe pattern, each with four legs. Rose, gold and violet palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "말과 얼룩말이 함께 사는 농장에서 지켜봤고 파리는 둘에게 똑같이 모였다",
+   "url": "https://www.ucdavis.edu/news/how-zebra-stripes-disrupt-flies-flight-patterns",
+   "note": "영국의 말 농장. 'flies were just as attracted to zebras as they were to horses.'"
+  },
+  {
+   "claim": "가까이 온 파리는 지나치거나 부딪혔다",
+   "url": "https://www.ucdavis.edu/news/how-zebra-stripes-disrupt-flies-flight-patterns",
+   "note": "'they tend to fly past or bump into them'"
+  },
+  {
+   "claim": "줄무늬가 파리 눈을 어지럽히는 것 같다(추측)",
+   "url": "https://www.ucdavis.edu/news/how-zebra-stripes-disrupt-flies-flight-patterns",
+   "note": "'Stripes may dazzle flies in some way once they are close enough'"
+  },
+  {
+   "claim": "줄무늬 옷을 입은 말의 옷에는 파리가 훨씬 덜 앉았다",
+   "url": "https://www.eurekalert.org/news-releases/798118",
+   "note": "'flies landed far less often on the striped coat', 덮지 않은 머리에는 똑같이 앉음"
+  },
+  {
+   "claim": "줄무늬가 파리를 막는 구실일지도 모른다(설)",
+   "url": "https://www.ucdavis.edu/news/how-zebra-stripes-disrupt-flies-flight-patterns",
+   "note": "왜 진화했는지는 아직 다 모른다고 함. 내셔널지오그래픽은 위장·서로 알아보기 설도 소개 → '~인지도 몰라'로 씀"
+  },
+  {
+   "claim": "줄무늬는 얼룩말마다 다르다",
+   "url": "https://www.nationalgeographic.com/animals/mammals/facts/zebras",
+   "note": "'as unique as fingerprints—no two are exactly alike.'"
+  }
+ ]
+}

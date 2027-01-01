@@ -1,0 +1,110 @@
+{
+ "ep": 134,
+ "date": "2027-01-31",
+ "topic": "딱따구리",
+ "field": "과학",
+ "cat": "동물",
+ "home": {
+  "f": "딱따구리는 왜 나무를 쪼아 댈까?",
+  "q": "딱따구리는 머리가 괜찮을까?",
+  "tag": "동물 · 딱따구리"
+ },
+ "cover": {
+  "h": "딱따구리는<br>왜 나무를<br>쪼아 댈까?",
+  "label": "숲속 딱따구리"
+ },
+ "scenes": [
+  {
+   "k": "숨은 먹이",
+   "h": "나무껍질 밑<br>벌레를 찾는다",
+   "b": "딱따구리는 나무껍질 밑에 숨은 <em>벌레</em>를 찾아 쪼아. 긴 혀로 벌레를 쏙 꺼내.",
+   "step": "톡톡 쪼기",
+   "cap": "나무에서 먹이 찾는 딱따구리"
+  },
+  {
+   "k": "나무 집",
+   "h": "나무에 구멍을 파<br>둥지를 만든다",
+   "b": "나무를 깊이 파서 <em>둥지</em>도 만들어. 딱따구리는 부리로 집을 짓는 셈이야.",
+   "step": "집 파기",
+   "cap": "나무 구멍 집의 딱따구리"
+  },
+  {
+   "k": "북소리",
+   "h": "두두두 두드려<br>소식을 알린다",
+   "b": "노래 대신 나무를 <em>북</em>처럼 두드려. 짝을 부르고, 여기는 내 자리라고 알리는 거야.",
+   "step": "두드리기",
+   "cap": "두두두 북 치는 딱따구리"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "껍질 밑에 숨은<br>벌레를 찾으려고 쫀다.",
+   "나무에 구멍을 파서<br>둥지를 만든다.",
+   "북처럼 두드려<br>소식을 알린다."
+  ],
+  "words": [
+   [
+    "부리",
+    "새의 뾰족하고<br>단단한 입"
+   ],
+   [
+    "둥지",
+    "새가 알을 낳고<br>지내는 집"
+   ],
+   [
+    "나무껍질",
+    "나무를 감싼 겉"
+   ]
+  ]
+ },
+ "end": {
+  "q": "딱따구리는 머리가 괜찮을까?",
+  "a": "머리가 단단한 망치처럼 움직여. 몸집이 작아서 사람보다 잘 견딘대.",
+  "h": "책상을 톡톡<br>두드려 내 신호를<br>만들어 봐.",
+  "btn": "답 보기"
+ },
+ "quiz": {
+  "q": "딱따구리가 북처럼 두드리는 까닭은?",
+  "o": [
+   "소식을 알리려고",
+   "부리를 씻으려고",
+   "잠을 깨려고"
+  ],
+  "at": 2,
+  "k": "알린다"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single great spotted woodpecker with black-and-white feathers, white shoulder patch, a red patch on the back of the head, red under the tail, straight grey chisel bill, side view, clinging upright with its two feet and propped on its stiff black tail to a short piece of brown birch trunk, centered, large, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no outline around the picture, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. The same great spotted woodpecker with black-and-white feathers, white shoulder patch, a red patch on the back of the head, red under the tail, straight grey chisel bill as the reference, large, clinging upright with its two feet and propped on its stiff black tail on a mossy old oak trunk, bill touching the bark, small wood chips flying, a pale beetle grub peeking from under a lifted piece of bark. Moss green, bark brown and red palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no logos. (표지 그림을 referenceImages로 줌)",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no outline around the picture, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. The same great spotted woodpecker with black-and-white feathers, white shoulder patch, a red patch on the back of the head, red under the tail, straight grey chisel bill as the reference, large, clinging upright with its two feet and propped on its stiff black tail beside a neat round dark nest hole in a pale birch trunk, fresh wood chips falling below, pink spring blossoms around. Birch cream, blossom pink and leaf green palette. Exactly one hole. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no logos. (표지 그림을 referenceImages로 줌)",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no outline around the picture, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. The same great spotted woodpecker with black-and-white feathers, white shoulder patch, a red patch on the back of the head, red under the tail, straight grey chisel bill as the reference, large, clinging upright with its two feet and propped on its stiff black tail on a tall bare dead tree top, drumming with its bill, soft golden rings of sound spreading outward through a twilight forest of round trees. Twilight violet, gold and black-white-red palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no logos. (표지 그림을 referenceImages로 줌)",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no outline around the picture, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Close portrait of the head and shoulders of the same great spotted woodpecker with black-and-white feathers, white shoulder patch, a red patch on the back of the head, red under the tail, straight grey chisel bill as the reference, very large, side view, calm bright round eye, straight strong bill, beside a small plain wooden-handled iron hammer resting on a tree stump. Warm amber, red and charcoal palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no logos. (표지 그림을 referenceImages로 줌)"
+ },
+ "src": [
+  {
+   "claim": "나무껍질 밑 벌레를 찾고 둥지 구멍을 파려고 나무를 쫀다",
+   "url": "https://www.audubon.org/magazine/wait-do-woodpeckers-kill-trees",
+   "note": "'they're usually searching for insects underneath bark, digging out cavity nests in tree trunks'"
+  },
+  {
+   "claim": "혀로 벌레를 꺼낸다",
+   "url": "https://tpwd.texas.gov/publications/nonpwdpubs/introducing_birds/woodpeckers",
+   "note": "끝에 갈고리가 있는 혀로 나무 속 벌레를 꿰어 굴에서 끌어낸다(도구 요약)"
+  },
+  {
+   "claim": "딱따구리의 혀는 길다",
+   "url": "https://abcbirds.org/news/woodpecker-tongues/",
+   "note": "'a woodpecker's tongue is so long that it needs to be coiled around the back of its owner's skull.' 전체 길이가 몸길이의 3분의 1까지"
+  },
+  {
+   "claim": "노래보다 두드리는 소리로 알린다: 짝을 부르고 자리를 지킨다",
+   "url": "https://tpwd.texas.gov/publications/nonpwdpubs/introducing_birds/woodpeckers",
+   "note": "주로 노래가 아니라 드러밍으로 소통하며, 자리를 다투는 새를 물리고 짝을 부른다(도구 요약). 오듀본: 드러밍은 짝을 부르거나 영역을 지키는 소통"
+  },
+  {
+   "claim": "머리가 단단한 망치처럼 움직이고, 몸집이 작아 사람보다 충격을 잘 견딘다",
+   "url": "https://www.audubon.org/magazine/new-study-shakes-long-held-belief-woodpecker-hammering",
+   "note": "2022년 연구: 'Their heads and beaks essentially act like a stiff hammer, striking and stopping in unison.' 'Because birds are smaller, they can withstand more force than humans'. 머리뼈가 충격을 흡수한다는 옛 설명(미국국립공원청 등)은 쓰지 않음"
+  }
+ ]
+}

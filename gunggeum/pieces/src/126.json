@@ -1,0 +1,120 @@
+{
+ "ep": 126,
+ "date": "2027-01-23",
+ "topic": "초콜릿",
+ "field": "과학",
+ "cat": "먹을거리",
+ "home": {
+  "f": "초콜릿은 왜 입안에서 녹을까?",
+  "q": "카카오 열매는 무슨 색일까?",
+  "tag": "먹을거리 · 초콜릿"
+ },
+ "cover": {
+  "h": "초콜릿은 왜<br>입안에서<br>녹을까?",
+  "label": "초콜릿 한 조각"
+ },
+ "scenes": [
+  {
+   "k": "씨앗 기름",
+   "h": "초콜릿 속에는<br>씨앗 기름이 있다",
+   "b": "초콜릿은 카카오 씨앗으로 만들어. 씨앗의 절반쯤이 <em>카카오버터</em>라는 기름이야.",
+   "step": "열매 보기",
+   "cap": "카카오 열매와 하얀 씨앗"
+  },
+  {
+   "k": "단단할 때",
+   "h": "방 안에서는<br>단단하게 굳는다",
+   "b": "카카오버터는 방 안에서 단단해. 한 조각 속에 아주 작은 기름 <em>결정</em>이 수백만 개나 있어.",
+   "step": "조각 보기",
+   "cap": "단단하게 굳은 초콜릿"
+  },
+  {
+   "k": "녹을 때",
+   "h": "몸의 따뜻함에<br>스르르 녹는다",
+   "b": "초콜릿은 <em>34도</em>쯤이면 녹아. 우리 몸은 37도쯤이라 입에 넣으면 스르르 녹지.",
+   "step": "녹여 보기",
+   "cap": "따뜻해서 녹는 초콜릿"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "초콜릿 속에는<br>카카오버터가 있다.",
+   "카카오버터는<br>방 안에서 단단하다.",
+   "몸이 더 따뜻해서<br>입안에서 녹는다."
+  ],
+  "words": [
+   [
+    "카카오버터",
+    "카카오 씨앗에 든 기름"
+   ],
+   [
+    "결정",
+    "알갱이가 가지런히<br>모여 굳은 것"
+   ],
+   [
+    "굳다",
+    "무르던 것이 단단해지다"
+   ]
+  ]
+ },
+ "end": {
+  "q": "카카오 열매는 무슨 색일까?",
+  "a": "익으면 노랑, 주황, 빨강으로 바뀌어. 속에는 씨앗이 스무 개 넘게 있어.",
+  "h": "초콜릿 한 조각을<br>깨물지 말고<br>녹여 먹어 봐.",
+  "btn": "답 보기"
+ },
+ "quiz": {
+  "q": "초콜릿은 몇 도쯤에서 녹을까?",
+  "o": [
+   "34도쯤",
+   "4도쯤",
+   "100도쯤"
+  ],
+  "at": 2,
+  "k": "34도"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single chunky block of glossy milk chocolate made of plain blank squares, centered, large, tilted slightly, its lower right corner softly melting into thick shiny drips, warm caramel-brown with creamy highlights, no embossing, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A ripe golden-orange cacao pod cut open to show plump seeds covered in white pulp, large in the center, with a whole red pod and a small heap of roasted brown cacao beans on big green leaves. Orange, leaf green and cocoa brown palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A neat stack of firm glossy milk-chocolate squares with plain blank surfaces and crisp clean edges on a pale blue ceramic plate on a wooden table by a cool window. Powder blue, cream and chocolate palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. One plain milk-chocolate square resting in a warm golden glow, its edges softly melting into a smooth shiny caramel-brown pool with a gentle swirl on a cream dish. Rose, gold and chocolate palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A cacao tree with ripe yellow, orange and red ridged pods growing directly from its trunk, tiny pink-white flowers on the bark, broad green leaves, in soft rainforest light. Jungle green, yellow and red palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "카카오 씨앗의 절반쯤이 카카오버터다",
+   "url": "https://www.loc.gov/everyday-mysteries/chemistry/item/why-does-chocolate-melt-in-your-hand/",
+   "note": "미국 의회도서관: 'The beans from the cacao tree contain about 50 percent cocoa butter'"
+  },
+  {
+   "claim": "카카오버터는 기름(지방)이다",
+   "url": "https://edu.rsc.org/feature/chocolates-champion-chompability/3007358.article",
+   "note": "영국왕립화학회: 'Cocoa butter is a fat'"
+  },
+  {
+   "claim": "한 조각에 눈에 안 보이는 작은 결정이 수백만 개 있다",
+   "url": "https://edu.rsc.org/feature/chocolates-champion-chompability/3007358.article",
+   "note": "'contains millions of microscopic crystals of cocoa butter that are too small to see'"
+  },
+  {
+   "claim": "카카오버터는 방 안 온도에서 단단하다",
+   "url": "https://www.loc.gov/everyday-mysteries/chemistry/item/why-does-chocolate-melt-in-your-hand/",
+   "note": "'Cocoa butter is solid at room temperature, but starts to melt at about 93 degrees F.' (약 34도)"
+  },
+  {
+   "claim": "초콜릿은 34도쯤에서 녹는다",
+   "url": "https://edu.rsc.org/infographics/melting-chocolate/4013276.article",
+   "note": "좋은 초콜릿의 V형 결정이 33.8도에서 녹는다고 함. 의회도서관은 초콜릿 녹는점을 86~90°F(30~32도)로 적음 — 종류에 따라 다름"
+  },
+  {
+   "claim": "몸은 37도쯤이다",
+   "url": "https://www.loc.gov/everyday-mysteries/chemistry/item/why-does-chocolate-melt-in-your-hand/",
+   "note": "'the average temperature of the human body, which is 98.6°F' (37도)"
+  },
+  {
+   "claim": "열매가 익으면 노랑·주황·빨강이 되고 씨앗이 20~60개 들어 있다",
+   "url": "https://botanicalgarden.berkeley.edu/learn/garden-stories/does-chocolate-grow-on-trees/",
+   "note": "버클리 식물원: 'change color (yellow, orange, or red)', 씨앗 20~60개"
+  }
+ ]
+}

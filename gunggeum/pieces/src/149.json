@@ -1,0 +1,120 @@
+{
+ "ep": 149,
+ "date": "2027-02-15",
+ "topic": "고래의 숨",
+ "field": "과학",
+ "cat": "동물",
+ "home": {
+  "f": "고래는 왜 물을 뿜을까?",
+  "q": "뿜는 모양으로 고래를 알 수 있을까?",
+  "tag": "동물 · 고래의 숨"
+ },
+ "cover": {
+  "h": "고래는<br>왜 물을<br>뿜을까?",
+  "label": "숨 뿜는 고래"
+ },
+ "scenes": [
+  {
+   "k": "숨쉬기",
+   "h": "고래도 숨 쉬러<br>물 위로 온다",
+   "b": "고래는 우리처럼 <em>허파</em>로 숨을 쉬어. 향고래는 90분쯤 잠수하다가도 숨 쉬러 올라와.",
+   "step": "올라와 보기",
+   "cap": "물 위로 올라오는 고래"
+  },
+  {
+   "k": "콧구멍",
+   "h": "콧구멍이<br>머리 위에 있다",
+   "b": "고래 콧구멍은 머리 꼭대기에 있어. 이름은 <em>분수공</em>이야. 혹등고래는 두 개나 있어!",
+   "step": "위에서 보기",
+   "cap": "머리 위 콧구멍 두 개"
+  },
+  {
+   "k": "하얀 숨",
+   "h": "물줄기가 아니라<br>숨을 뿜는다",
+   "b": "고래의 따뜻한 숨이 찬 공기를 만나면 작은 <em>물방울</em>이 돼. 추운 날 입김처럼 하얗게 보여!",
+   "step": "뿜어 보기",
+   "cap": "하얗게 솟은 고래의 숨"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "고래는 허파로 숨 쉬러<br>물 위로 올라온다.",
+   "고래의 콧구멍은<br>머리 위에 있다.",
+   "하얗게 뿜는 것은<br>고래의 숨이다."
+  ],
+  "words": [
+   [
+    "허파",
+    "공기를 마셔<br>숨 쉬는 곳"
+   ],
+   [
+    "분수공",
+    "고래 머리 위의<br>콧구멍"
+   ],
+   [
+    "입김",
+    "입에서 나오는<br>하얀 김"
+   ]
+  ]
+ },
+ "end": {
+  "q": "뿜는 모양으로 고래를 알 수 있을까?",
+  "a": "긴수염고래는 V자 모양으로 뿜고, 혹등고래는 몽실몽실 구름처럼 뿜어.",
+  "h": "차가운 거울에<br>호 하고<br>입김을 불어 봐.",
+  "btn": "답 보기"
+ },
+ "quiz": {
+  "q": "고래의 콧구멍은 어디에 있을까?",
+  "o": [
+   "머리 꼭대기",
+   "꼬리 끝",
+   "배 한가운데"
+  ],
+  "at": 1,
+  "k": "머리 꼭대기"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single big humpback whale centered, large, whole body seen from the side facing left, slate-blue back clearly lighter than the background, pale cream grooved throat and belly, long white-edged flippers shaped like smooth paddles, small dorsal fin, broad tail, natural small eye and closed mouth, a tall soft pale bushy puff of mist rising from the top of its head, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Underwater view: the same big humpback whale (dark slate-blue back clearly lighter than the background, pale cream grooved throat, long white-edged paddle-like flippers), natural closed mouth, drawn large, swimming up toward the bright rippling sea surface, sunbeams streaming down around it. Aqua, turquoise and gold palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. View from above and slightly in front: the broad dark slate-blue head and back of a humpback whale resting at the calm sea surface, drawn large, exactly two slit-shaped nostrils side by side on top of the head in the middle, open, small round bumps on the front of the head, gentle turquoise ripples around. Teal, slate-blue and peach sunrise palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. the same big humpback whale (dark slate-blue back clearly lighter than the background, pale cream grooved throat, long white-edged paddle-like flippers), natural closed mouth, drawn large, back arched at the sea surface, side view, one tall bushy white puff of warm misty breath rising straight up from the top of its head and sparkling with tiny droplets in cold golden morning light, snowy mountains far behind. Gold, icy blue and white palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A stocky black right whale with pale rough patches on its head, smooth back with no dorsal fin, seen from directly behind at the sea surface, drawn large, two soft white plumes of misty breath spreading left and right from the top of its head into one clear V shape, violet and rose sunset sky and sea. Violet, rose and silver palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "고래는 우리처럼 허파로 공기를 마신다",
+   "url": "https://www.nationalgeographic.com/animals/article/whales-dont-spray-water-from-their-blowholes-and-other-myths-debunked",
+   "note": "'have lungs just like we do and breathe air like we do'"
+  },
+  {
+   "claim": "향고래는 90분쯤 물속에 있을 수 있고 숨은 물 위에서 쉰다",
+   "url": "https://www.nhm.ac.uk/discover/quick-questions/how-long-can-whales-hold-their-breath.html",
+   "note": "런던 자연사박물관: 향고래가 'around 90 minutes hunting underwater', 숨은 물 위에서 분수공으로. NOAA는 향고래 잠수를 45분까지로 적어 수가 다름(늘 90분이라는 뜻은 아님)"
+  },
+  {
+   "claim": "고래 콧구멍은 머리 꼭대기에 있고 혹등고래(수염고래)는 두 개",
+   "url": "https://www.nationalgeographic.com/animals/article/whales-dont-spray-water-from-their-blowholes-and-other-myths-debunked",
+   "note": "'a blowhole on the top of their head—or two in the case of baleen whales.'"
+  },
+  {
+   "claim": "분수공은 고래의 콧구멍이다",
+   "url": "https://ocean.si.edu/ocean-life/marine-mammals/humpback-whale-spout",
+   "note": "스미스소니언: 'blowholes--the whale's version of nostrils'"
+  },
+  {
+   "claim": "뿜는 것은 물줄기가 아니라 숨이다",
+   "url": "https://nmlc.org/what-is-a-whales-spout/",
+   "note": "'not a fountain of water; rather, it's a stream of warm air'. 내셔널지오그래픽은 분수공을 덮었던 바닷물 방울과 콧물도 섞인다고 함"
+  },
+  {
+   "claim": "따뜻한 숨이 찬 공기를 만나 작은 물방울이 된다, 추운 날 입김처럼",
+   "url": "https://www.nationalgeographic.com/animals/article/whales-dont-spray-water-from-their-blowholes-and-other-myths-debunked",
+   "note": "'it condenses into a cloud, like seeing your breath on a cold day.'"
+  },
+  {
+   "claim": "긴수염고래는 V자, 혹등고래는 구름처럼 뿜는다",
+   "url": "https://www.fisheries.noaa.gov/resource/outreach-materials/how-identify-and-report-north-atlantic-right-whales",
+   "note": "NOAA: 'Right whale exhales create a V-shaped spout. Humpback spouts are bushy and cloud-shaped.' (북대서양긴수염고래 안내)"
+  }
+ ]
+}

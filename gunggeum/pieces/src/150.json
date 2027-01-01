@@ -1,0 +1,115 @@
+{
+ "ep": 150,
+ "date": "2027-02-16",
+ "topic": "해파리",
+ "field": "과학",
+ "cat": "바다",
+ "home": {
+  "f": "해파리는 정말 뇌가 없을까?",
+  "q": "뇌가 없어도 배울 수 있을까?",
+  "tag": "바다 · 해파리"
+ },
+ "cover": {
+  "h": "해파리는<br>정말 뇌가<br>없을까?",
+  "label": "분홍빛 해파리"
+ },
+ "scenes": [
+  {
+   "k": "물 같은 몸",
+   "h": "해파리 몸은<br>거의 다 물이다",
+   "b": "해파리 몸을 똑같이 백으로 나누면 <em>아흔다섯</em>쯤이 물이야. 나머지는 다섯뿐이야.",
+   "step": "들여다보기",
+   "cap": "물처럼 맑은 해파리"
+  },
+  {
+   "k": "없는 것",
+   "h": "뇌도 심장도<br>피도 없다",
+   "b": "해파리에겐 정말로 <em>뇌</em>가 없어. 쿵쿵 뛰는 심장도 없고, 몸속을 도는 피도 없어!",
+   "step": "속 보기",
+   "cap": "속이 훤히 비치는 몸"
+  },
+  {
+   "k": "신경 그물",
+   "h": "그물 같은 신경이<br>뇌를 대신한다",
+   "b": "뇌 대신 그물처럼 이어진 <em>신경</em>이 있거든. 이걸로 빛과 냄새를 알아차리고 움직여.",
+   "step": "느껴 보기",
+   "cap": "몸에 퍼진 신경 그물"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "해파리 몸은<br>거의 다 물이다.",
+   "해파리는 뇌도 심장도<br>피도 없다.",
+   "그물 같은 신경이<br>뇌를 대신한다."
+  ],
+  "words": [
+   [
+    "신경",
+    "느낌을 몸 곳곳에<br>전하는 줄"
+   ],
+   [
+    "신경 그물",
+    "신경이 그물처럼<br>이어진 것"
+   ],
+   [
+    "뇌",
+    "생각하고 몸을<br>움직이게 하는 곳"
+   ]
+  ]
+ },
+ "end": {
+  "q": "뇌가 없어도 배울 수 있을까?",
+  "a": "손톱만 한 상자해파리는 몇 번 부딪힌 뒤 피하는 법을 배웠어. 눈도 24개야!",
+  "h": "손을 오므렸다<br>활짝 펴며<br>해파리가 돼 봐.",
+  "btn": "답 보기"
+ },
+ "quiz": {
+  "q": "해파리 몸에 가장 많은 것은?",
+  "o": [
+   "물",
+   "뼈",
+   "모래"
+  ],
+  "at": 0,
+  "k": "물이야"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single moon jellyfish centered, large, round umbrella bell in soft pearly pink and lilac with four pale horseshoe-shaped rings visible in the middle, a fringe of short fine tentacles around the edge, four frilly cream ribbons hanging below, no eyes, no mouth, no face, rather solid luminous painting, no glow around it, no bubbles, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. the same moon jellyfish (round umbrella bell in pearly pink and lilac, four pale horseshoe-shaped rings in the middle, short fine fringe around the edge, four frilly cream ribbons below, no eyes, no face), drawn large, floating in sunlit turquoise water, its bell so clear that the light ripples and green sea grass behind show softly through it. Turquoise, leaf-green and pearl pink palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Seen from slightly above: the same moon jellyfish (round umbrella bell in pearly pink and lilac, four pale horseshoe-shaped rings in the middle, short fine fringe around the edge, four frilly cream ribbons below, no eyes, no face), drawn large, bell transparent like glass so the simple inside is visible, only the four horseshoe rings and clear jelly and nothing else inside, warm golden light from above, coral-coloured water glow. Coral, gold and lilac palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. the same moon jellyfish (round umbrella bell in pearly pink and lilac, four pale horseshoe-shaped rings in the middle, short fine fringe around the edge, four frilly cream ribbons below, no eyes, no face), drawn large, side view, with a delicate regular net of fine glowing golden threads spread all over its bell like a fishing net, brighter tiny points around the edge of the bell, violet deep water. Violet, gold and pink palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. One tiny clear box jellyfish with a cube-shaped glassy bell and exactly four groups of thin trailing tentacles, one group at each lower corner, no face, drawn large in the center, swimming between tall brown mangrove roots standing in sunlit green shallow water, turning away from a root. Olive green, amber and aqua palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "해파리 몸의 95퍼센트쯤이 물이다",
+   "url": "https://oceanservice.noaa.gov/facts/jellyfish.html",
+   "note": "NOAA: 'jellyfish are about 95 percent water.' 'Only about five percent … is solid matter'"
+  },
+  {
+   "claim": "해파리는 뇌도 피도 심장도 없다",
+   "url": "https://oceanservice.noaa.gov/facts/jellyfish.html",
+   "note": "NOAA: 'Lacking brains, blood, or even hearts'"
+  },
+  {
+   "claim": "뇌 대신 신경 그물이 있다",
+   "url": "https://oceanconservancy.org/?p=69868",
+   "note": "'Instead of a brain, a sea jelly has a set of nerves commonly referred to as a nerve net or nerve ring.'"
+  },
+  {
+   "claim": "신경 그물로 냄새와 빛을 알아차리고 반응한다",
+   "url": "https://oceanservice.noaa.gov/facts/jellyfish.html",
+   "note": "NOAA: 신경 그물(nerve net)로 냄새를 맡고 빛을 알아차리고 다른 자극에 반응한다(도구 요약)"
+  },
+  {
+   "claim": "상자해파리는 손톱만 하고 눈이 24개이며 장애물 피하기를 배웠다",
+   "url": "https://www.sciencenews.org/article/brainless-jellyfish-eyes-nerves-learn",
+   "note": "'Fingernail-sized Caribbean box jellyfish use their 24 eyes to spot and dodge mangrove roots'. 카리브해의 한 종(Tripedalia cystophora) 실험"
+  },
+  {
+   "claim": "몇 번 부딪힌(피하지 못한) 뒤에 배웠다",
+   "url": "https://www.eurekalert.org/news-releases/1002202",
+   "note": "'learning takes place through failed evasions', 세 번에서 다섯 번 실패하면 행동이 바뀐다고 함"
+  }
+ ]
+}

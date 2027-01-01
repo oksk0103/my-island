@@ -1,0 +1,110 @@
+{
+ "ep": 203,
+ "date": "2027-02-09",
+ "topic": "제기차기",
+ "field": "국어",
+ "cat": "우리 문화",
+ "home": {
+  "f": "제기차기는 언제부터 했을까?",
+  "q": "제기 차는 법에도 이름이 있을까?",
+  "tag": "우리 문화 · 제기차기"
+ },
+ "cover": {
+  "h": "제기차기는<br>언제부터<br>했을까?",
+  "label": "한지로 만든 제기"
+ },
+ "scenes": [
+  {
+   "k": "엽전",
+   "h": "동그란 엽전을<br>한지로 싼다",
+   "b": "<em>엽전</em>은 가운데 구멍이 난 옛날 돈이야. 얇고 질긴 한지로 싸고 끝을 여러 갈래로 찢으면 제기가 돼.",
+   "step": "제기 만들기",
+   "cap": "엽전과 한지, 다 만든 제기"
+  },
+  {
+   "k": "옛 이름",
+   "h": "옛날 이름은<br>‘뎌기’였다",
+   "b": "조선 시대에는 제기를 <em>뎌기</em>라고 불렀대. 이 말이 조금씩 바뀌어서 지금의 ‘제기’가 됐어.",
+   "step": "불러 보기",
+   "cap": "툇마루에 놓인 제기"
+  },
+  {
+   "k": "더 옛날",
+   "h": "조선 때에도<br>제기를 찼다",
+   "b": "그러니까 <em>조선</em> 때에도 찬 거야. 더 옛날 공차기 ‘축국’에서 왔다는 이야기도 있어.",
+   "step": "옛 공 보기",
+   "cap": "옛날 공과 제기"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "엽전을 한지로 싸서<br>제기를 만든다.",
+   "조선 시대에는 제기를<br>‘뎌기’라고 불렀다.",
+   "조선 때에도<br>제기를 차며 놀았다."
+  ],
+  "words": [
+   [
+    "엽전",
+    "가운데 구멍이 난 옛날 돈"
+   ],
+   [
+    "한지",
+    "우리나라 옛 방식으로<br>만든 종이"
+   ],
+   [
+    "축국",
+    "공을 차던 옛날 놀이"
+   ]
+  ]
+ },
+ "end": {
+  "q": "제기 차는 법에도 이름이 있을까?",
+  "a": "서울에서는 두 발로 번갈아 차면 ‘어지자지’, 땅을 안 딛고 계속 차면 ‘헐랭이’래.",
+  "h": "제기를 몇 번<br>차는지 식구와<br>세어 봐.",
+  "btn": "답 보기"
+ },
+ "quiz": {
+  "q": "조선 시대에 제기를 부르던 이름은?",
+  "o": [
+   "뎌기",
+   "축국",
+   "엽전"
+  ],
+  "at": 1,
+  "k": "뎌기"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single a traditional Korean jegi (kicking shuttlecock: a small round weight wrapped in white hanji paper with a fluffy burst of long thin paper strips in cream white, soft red and soft blue), slightly tilted as if in mid-air, centered, large, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. On a warm wooden floor seen close from slightly above: three round old bronze coins, each completely plain and blank with one square hole in the middle, a stack of soft white hanji paper, and beside them a traditional Korean jegi (kicking shuttlecock: a small round weight wrapped in white hanji paper with a fluffy burst of long thin paper strips in cream white, soft red and soft blue), drawn large. Honey wood, bronze and cream palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. a traditional Korean jegi (kicking shuttlecock: a small round weight wrapped in white hanji paper with a fluffy burst of long thin paper strips in cream white, soft red and soft blue), drawn large, resting on the polished wooden porch of an old Korean thatched house, low winter afternoon sunlight, snow on the yard and a persimmon tree behind. Amber and soft blue palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. In a wide earthen yard of an old Korean village in spring light: an antique round ball stitched from brown leather panels, drawn large on the left, and a traditional Korean jegi (kicking shuttlecock: a small round weight wrapped in white hanji paper with a fluffy burst of long thin paper strips in cream white, soft red and soft blue) drawn large on the right, pine trees and a low stone wall with tiled top behind. Earth brown, moss green and sky palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. a traditional Korean jegi (kicking shuttlecock: a small round weight wrapped in white hanji paper with a fluffy burst of long thin paper strips in cream white, soft red and soft blue) flying high in mid-air, drawn large, paper strips streaming, above a snowy village yard with tiled roofs at sunset. Coral sunset and violet snow palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "엽전을 얇고 질긴 한지로 싸고 끝을 여러 갈래로 찢어 만든다",
+   "url": "https://encykorea.aks.ac.kr/Article/E0051251",
+   "note": "\"제기는 엽전이나 구멍이 난 주화를 얇고 질긴 한지나 비단으로 접어서 싼 다음\" 끝을 구멍에 꿰어 여러 갈래로 찢는다고 함"
+  },
+  {
+   "claim": "조선 시대에는 뎌기라 했고 그 말이 변해 제기가 됐다",
+   "url": "https://www.mcst.go.kr/usr/child/enter/play/jegichagi.jsp",
+   "note": "\"조선시대에는 이를 ‘뎌기’라 했는데, 이 말이 변하여 ‘제기’가 되었다.\""
+  },
+  {
+   "claim": "축국에서 왔다는 이야기가 있다",
+   "url": "https://www.mcst.go.kr/usr/child/enter/play/jegichagi.jsp",
+   "note": "\"옛날의 공차기인 ‘축국’에서 비롯되었다고 한다.\" 다만 민족문화대백과 축국 항목(E0057921)은 제기차기가 따로 있었다고 보아 설이 갈림. 그래서 「이야기도 있어」로 씀"
+  },
+  {
+   "claim": "축국은 가죽 공을 차던 옛 놀이이고 삼국시대부터 했다",
+   "url": "https://encykorea.aks.ac.kr/Article/E0057921",
+   "note": "\"가죽 주머니로 공을 만들어 쌀겨나 털 또는 공기를 넣어 발로 차던 민속놀이.\" 삼국시대부터 조선 말까지 했다고 함"
+  },
+  {
+   "claim": "어지자지, 헐랭이는 서울에서 부르던 제기 차는 법이다",
+   "url": "https://encykorea.aks.ac.kr/Article/E0051251",
+   "note": "어지자지: \"두 발을 번갈아 가며 차는 것\", 헐랭이: \"땅을 딛지 않고 계속 차는 것\""
+  }
+ ]
+}

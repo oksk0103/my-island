@@ -1,0 +1,120 @@
+{
+ "ep": 183,
+ "date": "2027-01-20",
+ "topic": "소한과 대한",
+ "field": "국어",
+ "cat": "우리 문화",
+ "home": {
+  "f": "대한이 소한 집에 놀러 갔다고?",
+  "q": "진짜로는 누가 더 추웠을까?",
+  "tag": "우리 문화 · 소한과 대한"
+ },
+ "cover": {
+  "h": "대한이<br>소한 집에<br>놀러 갔다고?",
+  "label": "곰과 여우"
+ },
+ "scenes": [
+  {
+   "k": "겨울 절기",
+   "h": "이름은 대한이<br>더 추워 보인다",
+   "b": "소한과 대한은 겨울 <em>절기</em> 이름이야. 대한은 ‘큰 추위’라는 뜻이라 더 추울 것 같지?",
+   "step": "둘을 보기",
+   "cap": "큰 곰은 대한, 작은 여우는 소한"
+  },
+  {
+   "k": "옛 속담",
+   "h": "대한이 놀러 가<br>꽁꽁 언다",
+   "b": "옛사람들은 대한이 <em>소한</em> 집에 놀러 갔다가 꽁꽁 얼었다고 했어. 소한이 더 춥다는 말이야.",
+   "step": "놀러 가기",
+   "cap": "소한 집에서 꽁꽁 언 대한"
+  },
+  {
+   "k": "까닭",
+   "h": "갑자기 추우면<br>더 춥게 느낀다",
+   "b": "소한 무렵엔 <em>강추위</em>가 처음 찾아와 깜짝 놀라. 보름 뒤 대한엔 익숙해져 견딜 만하대.",
+   "step": "추위 느끼기",
+   "cap": "추위에 익숙해진 대한 곰"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "이름만 보면 대한이<br>소한보다 추워 보인다.",
+   "속담에서는 대한이<br>소한 집에서 꽁꽁 언다.",
+   "처음 온 강추위라<br>소한이 더 춥게 느껴진다."
+  ],
+  "words": [
+   [
+    "절기",
+    "한 해를 스물넷으로<br>나눈 때"
+   ],
+   [
+    "소한",
+    "1월 5일쯤 오는 절기"
+   ],
+   [
+    "대한",
+    "1월 20일쯤 오는<br>마지막 절기"
+   ]
+  ]
+ },
+ "end": {
+  "q": "진짜로는 누가 더 추웠을까?",
+  "a": "서울의 30년 기온을 견주어 봤더니, 열다섯 번씩 이겨서 비겼대!",
+  "h": "창밖 온도를<br>사흘 동안<br>적어 봐.",
+  "btn": "답 보기"
+ },
+ "quiz": {
+  "q": "속담에서 놀러 간 것은 누구일까?",
+  "o": [
+   "대한",
+   "소한",
+   "입춘"
+  ],
+  "at": 1,
+  "k": "대한이 놀러 가"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single group of two animal friends centered, large: a big round fluffy brown bear wearing a thick red knitted scarf, hunched and shivering with frost on its fur tips, sitting next to a much smaller snow-white arctic fox with a little sky-blue scarf, calm and cozy with its tail wrapped around its paws. On a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A big round fluffy brown bear with a thick red knitted scarf and a small snow-white arctic fox with a little sky-blue scarf sit side by side on a snowy hill at dusk, the bear at least four times bigger, soft snowflakes, bare silver birch trees. Ice blue and warm brown palette. Natural animal mouths closed, real animal paws. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Inside a round snow house glowing pale turquoise, with long icicles hanging from its ceiling: a big round fluffy brown bear with a thick red knitted scarf, fur covered in frost and tiny icicles, hunched and shivering on an ice floor, while the small snow-white arctic fox with a little sky-blue scarf sits comfortably beside it. Turquoise, white and red palette. Natural animal mouths closed, real animal paws. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A bright winter morning on a snowy meadow: the big round fluffy brown bear with a thick red knitted scarf strolls comfortably on four legs through the snow, sunlit golden light, pine trees with melting snow and sparkling drops. Gold, cream and soft pine green palette. Natural animal mouths closed, real animal paws. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A wooden balance seesaw on snow, perfectly level: the big round fluffy brown bear with a thick red knitted scarf at one end and the small snow-white arctic fox with a little sky-blue scarf at the other, both sitting, evenly balanced, stars above. Violet, silver and warm red palette. Natural animal mouths closed, real animal paws. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "소한은 양력 1월 5일쯤이고 24절기의 하나다",
+   "url": "https://encykorea.aks.ac.kr/Article/E0030350",
+   "note": "민백 소한: 양력 1월 5일경, 24절기 중 스물세 번째"
+  },
+  {
+   "claim": "이름으로는 대한이 가장 추울 것 같지만 소한 때가 더 춥다고 여겼다",
+   "url": "https://encykorea.aks.ac.kr/Article/E0030350",
+   "note": "'절후의 이름으로 보아 대한 때가 가장 추운 것으로 되어 있으나 실은 우리 나라에서는 소한 때가 가장 춥다.'"
+  },
+  {
+   "claim": "대한이 소한 집에 놀러 갔다가 꽁꽁 얼었다는 속담",
+   "url": "https://encykorea.aks.ac.kr/Article/E0030350",
+   "note": "원문은 '대한이 소한 집에 놀러 갔다가 얼어 죽었다.' 아이 글이라 '꽁꽁 얼었다'로 누그러뜨림"
+  },
+  {
+   "claim": "대한은 1월 20일쯤 오는 마지막 절기다",
+   "url": "https://encykorea.aks.ac.kr/Article/E0014906",
+   "note": "민백 대한: 양력 1월 20일경, 24절기의 마지막 절후"
+  },
+  {
+   "claim": "대한은 '큰 추위'라는 뜻",
+   "url": "https://www.kukinews.com/article/view/kuk201901200045",
+   "note": "쿠키뉴스: 대한은 이름 뜻(큰 추위)과 달리 소한보다 포근한 편이라고 소개"
+  },
+  {
+   "claim": "소한 무렵 강추위를 처음 겪어 더 춥게 느끼고, 보름쯤 뒤 대한에는 익숙해져 견딜 만하다",
+   "url": "https://www.econoi.com/news/articleView.html?idxno=41435",
+   "note": "어린이 경제신문: 소한에 본격 추위를 처음 겪어 더 혹독하게 느끼고, 약 2주 뒤 대한에는 익숙해져 '견딜만 하다'"
+  },
+  {
+   "claim": "서울 30년 기온 비교는 15 대 15",
+   "url": "https://www.econoi.com/news/articleView.html?idxno=41435",
+   "note": "1994~2023년 서울 평균기온: '둘의 대결은 15:15로 무승부였어요'. 청주(1986~2015)는 소한이 1.3도 낮았다는 기사(thecm.net)도 있어 글에 '서울'을 밝힘"
+  }
+ ]
+}

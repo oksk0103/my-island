@@ -1,0 +1,115 @@
+{
+ "ep": 185,
+ "date": "2027-01-22",
+ "topic": "달 토끼",
+ "field": "국어",
+ "cat": "옛이야기",
+ "home": {
+  "f": "달에는 정말 토끼가 살까?",
+  "q": "‘달의 바다’에는 물이 있을까?",
+  "tag": "옛이야기 · 달 토끼"
+ },
+ "cover": {
+  "h": "달에는 정말<br>토끼가<br>살까?",
+  "label": "달 위의 토끼"
+ },
+ "scenes": [
+  {
+   "k": "달 토끼",
+   "h": "토끼가 달에서<br>방아를 찧는다",
+   "b": "우리 옛이야기에는 달에서 <em>옥토끼</em>가 방아를 찧는대. 달의 거뭇한 무늬가 토끼를 닮았거든.",
+   "step": "방아 찧기",
+   "cap": "달에서 방아 찧는 토끼"
+  },
+  {
+   "k": "다른 나라",
+   "h": "두꺼비가 산다는<br>이야기도 있다",
+   "b": "같은 달인데 보는 모양은 달라. 북아메리카에는 <em>두꺼비</em>가 달로 폴짝 뛰어올랐다는 이야기가 있어.",
+   "step": "두꺼비 보기",
+   "cap": "달로 뛰어오른 두꺼비"
+  },
+  {
+   "k": "진짜 정체",
+   "h": "무늬는 굳은<br>용암 들판이다",
+   "b": "무늬는 아주 먼 옛날 흘러나온 <em>용암</em>이 굳은 들판이야. 검은 돌이라 빛을 덜 비춰 거뭇해.",
+   "step": "가까이 보기",
+   "cap": "거뭇하고 넓은 달의 들판"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "옛이야기에서는 토끼가<br>달에서 방아를 찧는다.",
+   "달에 두꺼비가 산다는<br>이야기도 있다.",
+   "달 무늬는 용암이 굳은<br>넓은 들판이다."
+  ],
+  "words": [
+   [
+    "옥토끼",
+    "달에 산다는<br>이야기 속 토끼"
+   ],
+   [
+    "방아",
+    "곡식을 찧는 도구"
+   ],
+   [
+    "용암",
+    "땅속에서 나온<br>녹은 돌"
+   ]
+  ]
+ },
+ "end": {
+  "q": "‘달의 바다’에는 물이 있을까?",
+  "a": "출렁이는 물은 없어. 옛사람들이 거뭇한 들판을 바다라고 부른 거야.",
+  "h": "보름달에서<br>나만의 모양을<br>찾아봐.",
+  "btn": "답 보기"
+ },
+ "quiz": {
+  "q": "달의 거뭇한 무늬는 무엇일까?",
+  "o": [
+   "굳은 용암",
+   "깊은 물",
+   "우거진 숲"
+  ],
+  "at": 2,
+  "k": "용암"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single big round full moon centered, large, glowing warm pale gold, with soft grey-blue dark patches, and a small fluffy white rabbit with long ears sitting on its top edge, seen from the side, looking down curiously. Natural closed mouth, no halo, no stars. On a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. On a pale golden moon surface a fluffy white rabbit, large, stands beside a wooden mortar with a wooden pestle resting inside it, one laurel-like tree behind. Pale gold, cream and jade palette. Natural animal mouths closed, real animal paws. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A big green-brown warty toad, four legs, leaps high above a dark river and pine forest toward a huge glowing full moon. Moss green, silver and teal palette. Natural animal mouths closed, real animal paws. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Wide view over the surface of the Moon: a vast smooth dark charcoal-blue lava plain between bright pale cratered hills, black starry sky. Charcoal, silver and ivory palette. No animals. Natural animal mouths closed, real animal paws. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A huge realistic full moon with smooth darker patches rising above a quiet rooftop and a pine branch, large in the center. Honey gold and dusk violet palette. No animals. Natural animal mouths closed, real animal paws. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "우리 옛이야기에 달에서 옥토끼가 방아를 찧는다",
+   "url": "https://sgsg.hankyung.com/article/2005101277861",
+   "note": "'우리나라의 옛날 전설에는 달에는 옥토끼가 방아를 찧고 있다고 알려져 있다.'"
+  },
+  {
+   "claim": "달 무늬가 토끼를 닮아 보인다",
+   "url": "https://www.isas.jaxa.jp/home/research-portal/en/gateway/2025/0129",
+   "note": "JAXA: 달 바다 무늬가 토끼나 얼굴 모양을 닮음(the pattern of the lunar mare resembles the shape of a rabbit or a face)"
+  },
+  {
+   "claim": "북아메리카에 두꺼비가 달로 뛰어올랐다는 이야기가 있다",
+   "url": "https://rmg.co.uk/stories/topics/what-man-moon",
+   "note": "그리니치 왕립박물관: 살리시 사람들 이야기에서 두꺼비가 늑대를 피해 달로 뛰어오름. mentalfloss도 태평양 북서부의 달 두꺼비를 소개"
+  },
+  {
+   "claim": "무늬는 굳은 용암 들판이고 빛을 덜 비춘다",
+   "url": "https://rmg.co.uk/stories/topics/what-man-moon",
+   "note": "'huge hardened lava plains', 화산암이라 다른 곳보다 빛을 덜 반사"
+  },
+  {
+   "claim": "아주 먼 옛날의 용암이며 어두운 곳을 바다라고 불렀다",
+   "url": "https://openstax.org/books/astronomy-2e/pages/9-2-the-lunar-surface",
+   "note": "'dark-colored basalt (volcanic lava) laid down in volcanic eruptions billions of years ago', 'They called the dark areas \"seas\"'"
+  },
+  {
+   "claim": "달에 출렁이는 물은 없다",
+   "url": "https://openstax.org/books/astronomy-2e/pages/9-2-the-lunar-surface",
+   "note": "'there is no atmosphere or water on the Moon'. 얼음 이야기와 헷갈리지 않게 '출렁이는 물'로 씀"
+  }
+ ]
+}

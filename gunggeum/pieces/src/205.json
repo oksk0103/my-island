@@ -1,0 +1,115 @@
+{
+ "ep": 205,
+ "date": "2027-02-11",
+ "topic": "뱃길 찾기",
+ "field": "국어",
+ "cat": "세계 이야기",
+ "home": {
+  "f": "길 없는 바다에서 어떻게 길을 찾았을까?",
+  "q": "새도 뱃길을 알려 주었을까?",
+  "tag": "세계 이야기 · 뱃길 찾기"
+ },
+ "cover": {
+  "h": "바다에서는<br>길을 어떻게<br>찾았을까?",
+  "label": "돛을 단 배"
+ },
+ "scenes": [
+  {
+   "k": "북극성",
+   "h": "늘 그 자리에<br>있는 별을 본다",
+   "b": "<em>북극성</em>은 밤새 거의 같은 자리에 떠 있어. 그 별이 있는 쪽이 북쪽이라, 뱃사람은 별을 보고 방향을 잡았지.",
+   "step": "별 찾아보기",
+   "cap": "북쪽 하늘에 뜬 북극성"
+  },
+  {
+   "k": "나침반",
+   "h": "물에 뜬 바늘이<br>북쪽을 가리킨다",
+   "b": "자석이 된 바늘을 지푸라기에 얹어 물에 띄우면 북쪽을 가리켜. 이게 옛날 <em>나침반</em>이야.",
+   "step": "바늘 띄우기",
+   "cap": "물그릇에 뜬 지푸라기와 바늘"
+  },
+  {
+   "k": "등대",
+   "h": "등대 불빛이<br>항구를 알린다",
+   "b": "항구 가까이 오면 <em>등대</em>가 불빛으로 알려 줘. 이집트의 옛 등대는 별로 착각할 만큼 환했대.",
+   "step": "불 켜 보기",
+   "cap": "밤바다를 비추는 옛 등대"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "북극성을 보고<br>북쪽을 알았다.",
+   "물에 띄운 바늘이<br>나침반이 되었다.",
+   "등대 불빛이<br>항구를 알려 주었다."
+  ],
+  "words": [
+   [
+    "북극성",
+    "북쪽 하늘에 떠 있는 별"
+   ],
+   [
+    "나침반",
+    "북쪽을 알려 주는 도구"
+   ],
+   [
+    "항구",
+    "배가 드나들고 머무는 곳"
+   ]
+  ]
+ },
+ "end": {
+  "q": "새도 뱃길을 알려 주었을까?",
+  "a": "바이킹은 까마귀를 날려 보냈대. 새가 곧장 땅으로 날아가면 배가 따라갔지.",
+  "h": "맑은 날 밤에<br>북두칠성을<br>찾아봐.",
+  "btn": "답 보기"
+ },
+ "quiz": {
+  "q": "물에 띄운 나침반 바늘은 어디를 가리킬까?",
+  "o": [
+   "북쪽",
+   "해 뜨는 쪽",
+   "가까운 항구"
+  ],
+  "at": 1,
+  "k": "북쪽"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single an old wooden sailing ship with a brown curved hull, one mast and one big plain cream-white square sail, a small glowing lantern at the stern, seen from the side, whole ship visible, no water, no emblem, centered, large, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. an old wooden sailing ship with a brown curved hull, one mast and one big plain cream-white square sail, drawn large, sailing on a calm dark-blue sea toward one single bright star with a soft glow high in the clear night sky, a scatter of much smaller faint stars around. Deep blue, silver and lantern amber palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Close view of a wide dark ceramic bowl filled with clear water on a wooden ship table: one short piece of golden straw floats in the center with one slim steel needle lying along it, gentle ripples, lantern light, a dark rough stone beside the bowl. Amber, teal water and brown palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A tall ancient stone lighthouse in three stacked tiers (square, then eight-sided, then round) with a bright golden fire at its top, standing at a harbor entrance at night, drawn large; an old wooden sailing ship with a brown curved hull, one mast and one big plain cream-white square sail small, approaching on sparkling water. Gold fire, sandstone and indigo palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. One black raven with two wings spread flying over the sea toward a distant green island with snowy mountains at sunrise, and a wooden Viking-style longship with a plain striped sail and a plain curved prow following behind it. Rose dawn and sea green palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no logos. Animals have natural closed mouths and natural paws or hooves, no human smile."
+ },
+ "src": [
+  {
+   "claim": "북극성은 밤새 거의 같은 자리에 있고 북쪽을 알려 준다",
+   "url": "https://science.nasa.gov/solar-system/skywatching/night-sky-network/what-is-the-north-star-and-how-do-you-find-it/",
+   "note": "\"always stays in roughly the same place in the sky.\" 지구 북극의 거의 바로 위에 있어 북쪽을 알려 준다고 함"
+  },
+  {
+   "claim": "뱃사람이 북극성을 보고 방향을 잡았다",
+   "url": "https://vos.noaa.gov/MWL/aug_08/navigation_tools.shtml",
+   "note": "페니키아 뱃사람이 \"would maintain the right direction by observing the Ursa Minor constellation\" 하고, 그것이 지금의 북극성이라고 설명"
+  },
+  {
+   "claim": "자석이 된 바늘을 지푸라기에 얹어 물에 띄운 나침반이 있었다",
+   "url": "https://vos.noaa.gov/MWL/aug_08/navigation_tools.shtml",
+   "note": "\"some were magnetized needles (magnetized by the lodestone) which floated on a straw and pointed north\""
+  },
+  {
+   "claim": "등대는 밤에 항구를 알렸고 알렉산드리아 등대는 별로 착각할 만큼 밝았다",
+   "url": "https://www.nationalgeographic.com/history/history-magazine/article/this-wonder-of-the-ancient-world-shone-brightly-for-more-than-a-thousand-years",
+   "note": "\"at night, they could safely spot the harbor.\" / \"so bright that it could be mistaken for a star in the dark.\""
+  },
+  {
+   "claim": "바이킹 뱃사람이 까마귀를 날려 땅을 찾았다",
+   "url": "https://www.pbs.org/wgbh/nova/article/secrets-of-ancient-navigators/",
+   "note": "플로키가 땅이 가깝다 싶으면 배에 둔 까마귀를 풀었고, 까마귀가 곧장 땅으로 날아가면 뒤따랐다고 함(플로키는 아이슬란드 옛이야기 속 인물이라 「~대」로 씀. 까마귀를 굶겼다는 대목은 뺌)"
+  },
+  {
+   "claim": "북두칠성으로 북극성을 찾는다(해 보기)",
+   "url": "https://science.nasa.gov/solar-system/skywatching/night-sky-network/what-is-the-north-star-and-how-do-you-find-it/",
+   "note": "북두칠성 국자 끝의 두 별이 북극성을 가리킨다고 설명"
+  }
+ ]
+}

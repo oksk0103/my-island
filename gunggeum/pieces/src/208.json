@@ -1,0 +1,105 @@
+{
+ "ep": 208,
+ "date": "2027-02-14",
+ "topic": "국기의 별과 달",
+ "field": "국어",
+ "cat": "세계 이야기",
+ "home": {
+  "f": "국기에 왜 별과 달이 떠 있을까?",
+  "q": "국기 속 동그라미는 모두 해일까?",
+  "tag": "세계 이야기 · 국기"
+ },
+ "cover": {
+  "h": "국기에 왜<br>별과 달이<br>떠 있을까?",
+  "label": "초승달과 별"
+ },
+ "scenes": [
+  {
+   "k": "호주",
+   "h": "호주 국기에는<br>남십자성이 있다",
+   "b": "호주 국기의 별 다섯은 남쪽 하늘의 <em>남십자성</em>이야. 옛 뱃사람들의 길잡이였대.",
+   "step": "별 찾기",
+   "cap": "바다 위에 뜬 남십자성"
+  },
+  {
+   "k": "브라질",
+   "h": "브라질 국기에는<br>진짜 하늘이 있다",
+   "b": "별 스물일곱 개를 <em>리우데자네이루</em> 하늘에 있던 자리대로 놓았어. 주마다 별이 하나씩이야.",
+   "step": "하늘 보기",
+   "cap": "리우데자네이루의 별 하늘"
+  },
+  {
+   "k": "싱가포르",
+   "h": "초승달은 자라는<br>젊은 나라다",
+   "b": "싱가포르 국기의 <em>초승달</em>은 커 가는 젊은 나라를 뜻해. 별과 달에 나라의 뜻을 담았지.",
+   "step": "달 보기",
+   "cap": "싱가포르 바다 위 초승달"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "호주 국기에는 남쪽 하늘<br>남십자성이 있다.",
+   "브라질 국기에는<br>진짜 하늘의 별이 있다.",
+   "싱가포르 초승달은<br>젊은 나라를 뜻한다."
+  ],
+  "words": [
+   [
+    "남십자성",
+    "남쪽 하늘에 십자가<br>모양으로 뜨는 별"
+   ],
+   [
+    "주",
+    "큰 나라를 나눈 땅"
+   ],
+   [
+    "초승달",
+    "눈썹처럼 가늘게 뜬 달"
+   ]
+  ]
+ },
+ "end": {
+  "q": "국기 속 동그라미는 모두 해일까?",
+  "a": "아니야. 팔라우 국기의 노란 동그라미는 해가 아니라 보름달이거든.",
+  "h": "여러 나라<br>국기에서 별과<br>달을 찾아봐.",
+  "btn": "답 보기"
+ },
+ "quiz": {
+  "q": "싱가포르 국기의 초승달은 무슨 뜻일까?",
+  "o": [
+   "커 가는 젊은 나라",
+   "길을 잃은 배",
+   "잠자는 바다"
+  ],
+  "at": 2,
+  "k": "젊은 나라"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single big glowing golden crescent moon, thin and smooth, with five small warm-white five-pointed stars floating close beside it in a loose cluster, no face on the moon, centered, large, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A calm southern sea at night with an old wooden sailing ship with cream sails seen from the side, and high above it the Southern Cross: exactly four large bright white stars forming a tall upright kite-like cross, plus one small fainter star just beside the lower right of the cross centre; only tiny dim dust stars elsewhere. Deep teal, silver and cream palette. No lines between stars. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. The bay of Rio de Janeiro at night: the tall smooth rounded Sugarloaf Mountain rising from the water, dark green forested hills, palm trees on a curved beach, warm tiny town lights along the shore, and a huge sky full of sparkling stars of many sizes. Emerald green, golden yellow and deep blue palette. No statue, no buildings with signs. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A thin glowing crescent moon low over a warm tropical sea at rosy dusk, with young green shoots and a small slender palm tree growing on a little island in the front, lanterns on a small wooden boat, pink orchids blooming. Coral red, rose and cream palette. No face on the moon. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A huge round golden full moon over the Pacific islands of Palau: small mushroom-shaped green limestone islets in calm clear sky-blue water, one empty carved wooden canoe resting on the moonlit water. Sky blue, gold and deep green palette. No face on the moon. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "호주 국기의 별 다섯 개는 남십자성, 옛 뱃사람이 길을 찾는 데 도움이 됨",
+   "url": "https://pmc.gov.au/resources/australian-symbols-booklet/national-symbols/australian-national-flag",
+   "note": "호주 총리내각부: 'A radiant star group helped early sailors find their way to Australia'. 국기에는 이 밖에 큰 연방의 별이 하나 더 있음"
+  },
+  {
+   "claim": "브라질 국기의 별 27개는 주마다 하나, 1889년 리우데자네이루 하늘의 실제 자리",
+   "url": "https://www.spacecentre.co.uk/news/space-now-blog/stars-and-constellations-on-flags/",
+   "note": "'based on their actual positions in the Rio de Janeiro sky on the morning of 15 November 1889', 주마다 별 하나. 아침 하늘이라 글에 '밤하늘'이라 쓰지 않음"
+  },
+  {
+   "claim": "싱가포르 초승달은 떠오르는 젊은 나라",
+   "url": "https://www.roots.gov.sg/en/stories-landing/stories/the-singapore-story-through-60-objects/self-government-and-independence/singapore-flag/story",
+   "note": "'The crescent moon represents a young nation on the ascendant.' 별 다섯은 민주·평화·발전·정의·평등"
+  },
+  {
+   "claim": "팔라우 국기의 노란 원은 보름달",
+   "url": "https://en.wikipedia.org/wiki/Flag_of_Palau",
+   "note": "'represents the full moon'. crwflags.com 도 원이 달이라고 함"
+  }
+ ]
+}

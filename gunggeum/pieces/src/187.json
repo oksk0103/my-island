@@ -1,0 +1,120 @@
+{
+ "ep": 187,
+ "date": "2027-01-24",
+ "topic": "울음소리 새 이름",
+ "field": "국어",
+ "cat": "말의 유래",
+ "home": {
+  "f": "부엉이는 누가 이름을 지었을까?",
+  "q": "영어로는 뻐꾸기를 뭐라고 할까?",
+  "tag": "말의 유래 · 울음소리 새 이름"
+ },
+ "cover": {
+  "h": "부엉이는<br>누가 이름을<br>지었을까?",
+  "label": "부엉이와 뻐꾸기"
+ },
+ "scenes": [
+  {
+   "k": "부엉",
+   "h": "부엉 우는 새라<br>부엉이다",
+   "b": "밤에 <em>부엉</em> 하고 우는 새가 있어. 우는 소리에 ‘이’를 붙여 부엉이라고 부르게 됐대.",
+   "step": "들어 보기",
+   "cap": "밤 나무에 앉은 부엉이"
+  },
+  {
+   "k": "뻐꾹",
+   "h": "뻐꾹 우는 새는<br>뻐꾸기다",
+   "b": "<em>뻐꾹</em> 하고 우는 새는 뻐꾸기야. ‘뻐꾹’에 ‘이’가 붙은 말인데, 소리 나는 대로 뻐꾸기라고 적어.",
+   "step": "불러 보기",
+   "cap": "숲에서 우는 뻐꾸기"
+  },
+  {
+   "k": "소쩍",
+   "h": "새들이 제 이름을<br>노래한다",
+   "b": "소쩍새도 <em>소쩍</em> 하고 울어. 그러니까 새가 스스로 제 이름을 부르며 운 셈이야!",
+   "step": "또 들어 보기",
+   "cap": "달밤에 우는 소쩍새"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "부엉 하고 우는 새라서<br>부엉이라고 부른다.",
+   "뻐꾹 하고 우는 새라서<br>뻐꾸기라고 부른다.",
+   "소쩍새 이름에도<br>울음소리가 들어 있다."
+  ],
+  "words": [
+   [
+    "울음소리",
+    "동물이 우는 소리"
+   ],
+   [
+    "소쩍새",
+    "소쩍 하고 우는<br>올빼미 무리의 새"
+   ],
+   [
+    "흉내",
+    "소리나 몸짓을 따라 함"
+   ]
+  ]
+ },
+ "end": {
+  "q": "영어로는 뻐꾸기를 뭐라고 할까?",
+  "a": "‘쿠쿠’라고 해. 영어 이름도 뻐꾸기 울음소리를 흉내 낸 말로 본대.",
+  "h": "창밖 새소리로<br>새 이름을<br>지어 봐.",
+  "btn": "답 보기"
+ },
+ "quiz": {
+  "q": "뻐꾸기 이름에 든 소리는 무엇일까?",
+  "o": [
+   "뻐꾹",
+   "부엉",
+   "소쩍"
+  ],
+  "at": 1,
+  "k": "뻐꾹"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single group of two birds perched on one short brown branch, centered, large: on the left a big brown eagle owl with two upright ear tufts, large round orange eyes and streaked breast; on the right a slimmer grey common cuckoo with pale breast finely barred with dark lines, long tail and yellow eye ring, its beak open as if calling. On a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A big brown eagle owl with two upright ear tufts and large round orange eyes perched large on a mossy pine branch in a moonlit forest. Deep teal, brown and amber palette. Natural animal mouths closed, real animal paws. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A slim grey common cuckoo with a pale breast finely barred with dark lines and a long tail perched large on a leafy branch in a bright early-summer forest, beak open calling. Fresh green, grey and lemon palette. Natural animal mouths closed, real animal paws. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A small round grey-brown scops owl with yellow eyes and short ear tufts perched large on a blossoming branch before a full moon, beak slightly open. Plum, silver and soft pink palette. Natural animal mouths closed, real animal paws. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A wooden cuckoo clock shaped like a small carved house with plain leaf carvings and a blank dial without any marks, a tiny grey cuckoo peeking from its open little door, large in the center. Walnut, green and cream palette. Natural animal mouths closed, real animal paws. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "부엉이는 '부엉'에 '-이'가 붙은 말",
+   "url": "https://en.wiktionary.com/wiki/%EB%B6%80%EC%97%89%EC%9D%B4",
+   "note": "위키낱말사전: 부엉(울음소리를 흉내 낸 말)+이. 국립국어원 자료에서는 이 어원을 직접 밝힌 쪽을 찾지 못해 '~대'로 씀"
+  },
+  {
+   "claim": "'부엉, 뻐꾹'은 동물 울음소리를 흉내 낸 말이다",
+   "url": "https://www.korean.go.kr/nkview/nklife/2006_4/2006_0411.pdf",
+   "note": "새국어생활: 울음소리 의성어 보기로 '부엉, 뻐꾹, 꾀꼴꾀꼴, 맹꽁'"
+  },
+  {
+   "claim": "뻐꾸기는 '뻐꾹'에 '-이'가 붙었으나 소리대로 적는다",
+   "url": "https://korean.jj.ac.kr/korean/_res/etc/explanation.pdf",
+   "note": "한글 맞춤법 해설 제23항 붙임: 개구리·귀뚜라미·뻐꾸기는 '-하다/-거리다'가 붙을 수 없는 말이라 원형을 밝히지 않음"
+  },
+  {
+   "claim": "뻐꾸기는 뻐꾹 뻐꾹 운다",
+   "url": "https://encykorea.aks.ac.kr/Article/E0025324",
+   "note": "민백 뻐꾸기: 번식기에 '뻐꾹 뻐꾹' 소리를 냄"
+  },
+  {
+   "claim": "소쩍새는 소쩍 소쩍 울고 올빼미과이다",
+   "url": "https://encykorea.aks.ac.kr/Article/E0030289",
+   "note": "민백: '소쩍 소쩍' 또는 '소쩍다 소쩍다'라는 울음소리. 얽힌 전설은 슬퍼서 쓰지 않음"
+  },
+  {
+   "claim": "소쩍새 이름은 울음소리를 바탕으로 한다",
+   "url": "https://www.korean.go.kr/nkview/nklife/1993_2/1993_0201.pdf",
+   "note": "새국어생활: 의성어·의태어를 바탕으로 만들어진 말의 보기에 '개구리, 소쩍새'"
+  },
+  {
+   "claim": "영어 cuckoo도 울음소리를 흉내 낸 말로 본다",
+   "url": "https://www.etymonline.com/fr/word/cuckoo",
+   "note": "수컷의 울음을 흉내 낸 말로 봄(probably). 소리는 '쿠쿠'로 적음"
+  }
+ ]
+}

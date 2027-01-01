@@ -1,0 +1,120 @@
+{
+ "ep": 128,
+ "date": "2027-01-25",
+ "topic": "토성 고리",
+ "field": "과학",
+ "cat": "우주",
+ "home": {
+  "f": "토성의 고리는 무엇으로 되어 있을까?",
+  "q": "고리는 토성에만 있을까?",
+  "tag": "우주 · 토성 고리"
+ },
+ "cover": {
+  "h": "토성 고리는<br>무엇으로<br>되어 있을까?",
+  "label": "고리를 두른 토성"
+ },
+ "scenes": [
+  {
+   "k": "얼음 조각",
+   "h": "고리는 수많은<br>얼음 조각이다",
+   "b": "토성 고리는 통째로 된 판이 아니야. <em>얼음</em>과 돌 조각 수십억 개가 모여 도는 거야.",
+   "step": "가까이 가기",
+   "cap": "토성을 도는 얼음 조각들"
+  },
+  {
+   "k": "크기",
+   "h": "조각마다 크기가<br>아주 다르다",
+   "b": "먼지만큼 작은 조각도 있고 <em>집채만</em> 한 조각도 있어. 산만큼 큰 것도 몇 개 있대.",
+   "step": "견줘 보기",
+   "cap": "크고 작은 얼음 조각"
+  },
+  {
+   "k": "두께",
+   "h": "아주 넓은데<br>아주 얇다",
+   "b": "고리는 토성에서 28만 킬로미터쯤까지 뻗어. 그런데 두께는 보통 <em>10미터</em>쯤이야.",
+   "step": "옆에서 보기",
+   "cap": "옆에서 본 얇은 고리"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "토성 고리는 얼음과<br>돌 조각이다.",
+   "조각은 먼지만 한 것도<br>집채만 한 것도 있다.",
+   "고리는 아주 넓지만<br>아주 얇다."
+  ],
+  "words": [
+   [
+    "토성",
+    "커다란 고리를 두른<br>행성"
+   ],
+   [
+    "행성",
+    "해 둘레를 도는<br>크고 둥근 것"
+   ],
+   [
+    "두께",
+    "두꺼운 만큼을 잰 것"
+   ]
+  ]
+ },
+ "end": {
+  "q": "고리는 토성에만 있을까?",
+  "a": "목성, 천왕성, 해왕성에도 고리가 있어. 그런데 훨씬 어두워서 잘 안 보여.",
+  "h": "종이 한 장을<br>옆으로 세워<br>얇기를 봐.",
+  "btn": "답 보기"
+ },
+ "quiz": {
+  "q": "토성 고리의 두께는 보통 얼마쯤일까?",
+  "o": [
+   "10미터쯤",
+   "지구만큼",
+   "토성만큼"
+  ],
+  "at": 2,
+  "k": "10미터"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single planet Saturn centered, large, with soft butterscotch and cream cloud bands and wide tilted rings in pale gold, cream and silvery ice tones with one dark gap, whole rings inside the picture, no face, crisp edges, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Inside the rings of Saturn: countless glittering chunks of pale blue-white ice and a few tan rocks drift in a wide curving band, with the butterscotch-and-cream globe of Saturn large behind them. Ice blue, butterscotch and cream palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A close group of floating space ice of very different sizes: one enormous craggy pale-blue ice boulder, several medium chunks, and a sparkling sprinkle of tiny grains like sand, lit by warm sunlight. Aqua, lilac and white palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Planet Saturn, butterscotch and cream, drawn large, seen exactly edge-on so its wide rings look like one very thin straight bright silver-gold line across its middle, a few small moons as dots on the line, sparse stars. Gold, cream and plum palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Three planets floating together in space: a large cream-and-rust banded Jupiter, a pale aqua Uranus and a deep blue Neptune, each with a very faint thin dim ring around it, sparse stars, no faces. Rust, aqua and cobalt palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "고리는 얼음과 돌 조각 수십억 개로 되어 있다",
+   "url": "https://science.nasa.gov/saturn/facts",
+   "note": "NASA: 'billions of small chunks of ice and rock coated with other materials such as dust'"
+  },
+  {
+   "claim": "고리 조각들은 토성 둘레를 돈다",
+   "url": "https://www.nasa.gov/solar-system/ring-a-round-the-saturn-grades-k-4/",
+   "note": "NASA: 'They circle around Saturn at very high speeds.'"
+  },
+  {
+   "claim": "먼지만 한 것부터 집채만 한 것, 드물게 산만 한 것도 있다",
+   "url": "https://science.nasa.gov/saturn/facts",
+   "note": "'tiny, dust-sized icy grains to chunks as big as a house' / 'A few particles are as large as mountains.'"
+  },
+  {
+   "claim": "고리는 토성에서 28만 2천 킬로미터까지 뻗는다",
+   "url": "https://science.nasa.gov/saturn/facts",
+   "note": "'extends up to 175,000 miles (282,000 kilometers) from the planet'"
+  },
+  {
+   "claim": "두께는 보통 10미터쯤이다",
+   "url": "https://science.nasa.gov/saturn/facts",
+   "note": "주요 고리의 높이가 'typically about 30 feet (10 meters)'. NASA 어린이 글은 30~300피트, Space Place는 100미터쯤으로도 적음"
+  },
+  {
+   "claim": "목성·천왕성·해왕성에도 고리가 있다",
+   "url": "https://www.nasa.gov/solar-system/ring-a-round-the-saturn-grades-k-4/",
+   "note": "'Jupiter, Uranus and Neptune have rings, too.'"
+  },
+  {
+   "claim": "그 고리들은 훨씬 어두워 잘 안 보인다",
+   "url": "https://planetary.org/articles/rings-of-the-solar-system",
+   "note": "행성협회: 세 행성의 고리는 훨씬 어두워 큰 망원경이나 탐사선이 있어야 보인다고 함"
+  }
+ ]
+}

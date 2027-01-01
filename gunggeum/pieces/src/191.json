@@ -1,0 +1,100 @@
+{
+ "ep": 191,
+ "date": "2027-01-28",
+ "topic": "방귀쟁이 시합",
+ "field": "국어",
+ "cat": "옛이야기",
+ "home": {
+  "f": "방귀 시합을 한 이야기가 있다고?",
+  "q": "진짜 숭어도 높이 뛸까?",
+  "tag": "옛이야기 · 방귀 시합"
+ },
+ "cover": {
+  "h": "방귀 시합을<br>한 이야기가<br>있다고?",
+  "label": "들썩이는 절구"
+ },
+ "scenes": [
+  {
+   "k": "방귀쟁이",
+   "h": "아랫녘과 윗녘이<br>시합을 한다",
+   "b": "옛이야기에 <em>방귀쟁이</em> 둘이 나와. 아랫녘과 윗녘에 사는 두 사람이 누가 더 센지 겨뤘대.",
+   "step": "마을 보기",
+   "cap": "마주 보는 두 마을"
+  },
+  {
+   "k": "뿡뿡 대결",
+   "h": "절굿공이가<br>날아갔다 온다",
+   "b": "한쪽이 뿡! 하면 <em>절굿공이</em>가 휙 날아가. 다른 쪽이 뿡! 하면 휙 되돌아오지.",
+   "step": "뿡 날리기",
+   "cap": "하늘을 나는 절굿공이"
+  },
+  {
+   "k": "무승부",
+   "h": "절굿공이가<br>물고기가 된다",
+   "b": "둘의 힘이 비슷해서 승부가 안 났대. 그러다 떨어진 절굿공이가 <em>숭어</em>로 변했다는 거야!",
+   "step": "퐁당 빠지기",
+   "cap": "물에서 숭어가 된 절굿공이"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "두 마을의 방귀쟁이가<br>시합을 했다.",
+   "방귀 바람에 절굿공이가<br>왔다 갔다 했다.",
+   "떨어진 절굿공이가<br>숭어가 됐다고 한다."
+  ],
+  "words": [
+   [
+    "방귀쟁이",
+    "방귀를 잘 뀌는 사람"
+   ],
+   [
+    "절굿공이",
+    "절구에 곡식을 빻는<br>긴 나무 막대"
+   ],
+   [
+    "무승부",
+    "이긴 쪽도 진 쪽도 없음"
+   ]
+  ]
+ },
+ "end": {
+  "q": "진짜 숭어도 높이 뛸까?",
+  "a": "응, 잘 뛰어. 그물에 들어가도 곧잘 뛰어나간다고 옛 책에 적혀 있어.",
+  "h": "숭어처럼<br>제자리에서<br>폴짝 뛰어 봐.",
+  "btn": "답 보기"
+ },
+ "quiz": {
+  "q": "방귀 바람에 날아간 것은 무엇일까?",
+  "o": [
+   "절굿공이",
+   "가마솥",
+   "물항아리"
+  ],
+  "at": 1,
+  "k": "절굿공이"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single old Korean wooden mortar (jeolgu): an hourglass-shaped hollowed log of honey-brown wood with visible grain, and just above it its long wooden pestle (thick rounded ends, thin middle) hopping up tilted, touching the rim, with two small swirly puffs of pale yellow wind, centered, large, filling most of the picture, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no faces, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Two little old Korean villages of thatched-roof cottages on two green hills facing each other across a stream at sunset, a honey-brown wooden mortar with its long pestle in the yard of each village; a few autumn leaves swirling. Warm orange and green palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A long honey-brown wooden pestle, thick rounded ends and thin middle, drawn very large, flying through a bright moonlit sky over thatched roofs, pushed by a big playful swirl of pale yellow wind; straw bits and leaves whirl around it. Teal, yellow and honey-brown palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. At a river surface: a splash where a honey-brown wooden pestle is plunging in on the left, and on the right a silver grey mullet fish with natural fins leaping out of the same splash, honey-brown wood grain fading on its tail as if it had just changed. Aqua, silver and honey-brown palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Dawn sea near the shore: one silver grey mullet fish, natural anatomy, leaping high above the water in a clean arc with sparkling drops, a loose fishing net floating on the water below. Peach sky glow, silver and turquoise palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "아랫녘과 윗녘 방귀쟁이가 시합했고 절굿공이가 날아갔다 날아왔다 했다",
+   "url": "https://encykorea.aks.ac.kr/Article/E0021672",
+   "note": "방귀쟁이 설화 첫째 유형: 아랫녘(남)·윗녘(여) 방귀쟁이가 겨룸. '서로 방귀를 뀌어 절굿공이(또는 방앗공이·절구통)가 날아갔다가 날아왔다가 하였다.'"
+  },
+  {
+   "claim": "승부가 나지 않았고 떨어진 절굿공이가 숭어가 되었다",
+   "url": "https://encykorea.aks.ac.kr/Article/E0021672",
+   "note": "'절굿공이가 떨어져 몽숭어(또는 방아 고기·가오리)가 되었다.' 이야기마다 다름. 원문의 '몽숭어'를 '숭어'로 쉽게 씀. 여자가 이기는 이야기도 많다고 함"
+  },
+  {
+   "claim": "숭어는 잘 뛰고 그물에서도 곧잘 뛰어나간다고 옛 책에 적혀 있다",
+   "url": "https://encykorea.aks.ac.kr/Article/E0032083",
+   "note": "『자산어보』 인용: '잘 헤엄치고 잘 뛴다', '그물 안에 들었다 하더라도 그물에서 곧잘 뛰어나간다.'"
+  }
+ ]
+}

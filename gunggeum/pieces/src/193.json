@@ -1,0 +1,115 @@
+{
+ "ep": 193,
+ "date": "2027-01-30",
+ "topic": "감자와 고구마 이름",
+ "field": "국어",
+ "cat": "말의 유래",
+ "home": {
+  "f": "감자 이름은 원래 누구 것이었을까?",
+  "q": "제주도에서는 감자를 뭐라고 할까?",
+  "tag": "말의 유래 · 감자와 고구마"
+ },
+ "cover": {
+  "h": "감자 이름은<br>원래 누구<br>것이었을까?",
+  "label": "감자와 고구마"
+ },
+ "scenes": [
+  {
+   "k": "옛 이름",
+   "h": "고구마 이름이<br>감저였다",
+   "b": "우리나라에 먼저 온 건 고구마야. 그때 이름은 <em>감저</em>, 단맛이 나는 마라는 뜻이었어.",
+   "step": "맛보기",
+   "cap": "잎이 무성한 고구마 덩굴"
+  },
+  {
+   "k": "이름 바뀜",
+   "h": "뒤에 온 감자가<br>이름을 가져간다",
+   "b": "60년쯤 뒤에 지금의 감자가 들어왔어. 감저에서 온 <em>감자</em>라는 이름을 새 친구가 가져가 버렸지!",
+   "step": "감자 캐기",
+   "cap": "갓 캔 동글동글한 감자"
+  },
+  {
+   "k": "새 이름",
+   "h": "고구마는 새로<br>이름을 얻는다",
+   "b": "고구마는 일본 <em>대마도</em>에서 씨를 얻어 왔어. 고구마라는 이름도 그곳 말에서 왔다고 본대.",
+   "step": "바다 건너기",
+   "cap": "바다를 건너온 고구마"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "고구마의 옛 이름은<br>감저였다.",
+   "뒤에 온 감자가<br>그 이름을 가져갔다.",
+   "고구마는 대마도 말에서<br>온 이름으로 본다."
+  ],
+  "words": [
+   [
+    "감저",
+    "단맛이 나는 마,<br>고구마의 옛 이름"
+   ],
+   [
+    "마",
+    "땅속 뿌리를 먹는 식물"
+   ],
+   [
+    "대마도",
+    "우리나라와 가까운<br>일본의 섬"
+   ]
+  ]
+ },
+ "end": {
+  "q": "제주도에서는 감자를 뭐라고 할까?",
+  "a": "제주말로 감자는 ‘지실’이야. ‘감제’라고 하면 고구마란다!",
+  "h": "감자와 고구마를<br>나란히 놓고<br>만져 봐.",
+  "btn": "답 보기"
+ },
+ "quiz": {
+  "q": "‘감저’는 무슨 뜻이었을까?",
+  "o": [
+   "단맛이 나는 마",
+   "매운맛 나는 무",
+   "동그란 콩"
+  ],
+  "at": 0,
+  "k": "단맛이 나는 마"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single pair: one round yellow-brown potato with small dimples and one long spindle-shaped reddish-purple sweet potato with pointed ends, leaning together and touching, centered, large, filling most of the picture, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no faces, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A cutaway garden bed: lush green heart-shaped sweet potato leaves and trailing vines above ground, and below the soil line a cluster of four big spindle-shaped reddish-purple sweet potatoes hanging from the roots; one cut open beside them showing warm golden flesh. Purple, green and gold palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A heap of round yellow-brown potatoes with small dimples, freshly dug, lying on dark crumbly soil beside a potato plant with small white star-shaped flowers and a wooden basket, morning light; one reddish-purple sweet potato half hidden far behind. Earth brown, cream and fresh green palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A small old wooden sailing boat with plain cream sails crossing a calm turquoise sea toward a green coast, its deck filled with a big straw basket of reddish-purple sweet potatoes with a few green sprouts, drawn large in the foreground; a hilly island behind. Turquoise, purple and sunny gold palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A Jeju Island field at dusk edged by low black volcanic stone walls, a wide gentle mountain behind; in front on a flat black stone, a woven basket with round yellow-brown potatoes on the left and reddish-purple sweet potatoes on the right. Violet dusk, black stone and warm orange palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "감저는 단맛을 가진 마라는 뜻이고 고구마의 이름이었다",
+   "url": "https://dh.aks.ac.kr/sillokwiki/index.php/%EA%B0%90%EC%A0%80(%E7%94%98%E8%97%B7)",
+   "note": "조선왕조실록사전 감저: '단맛을 가진 ‘마’라는 의미'"
+  },
+  {
+   "claim": "60년쯤 뒤 들어온 감자가 이름을 가져갔다",
+   "url": "https://dh.aks.ac.kr/sillokwiki/index.php/%EA%B0%90%EC%A0%80(%E7%94%98%E8%97%B7)",
+   "note": "약 60년 뒤 들어온 감자(북저)에게 이름을 '빼앗겼고' 고구마라는 이름으로 굳어짐"
+  },
+  {
+   "claim": "감자라는 말은 감저에서 왔고 뜻이 바뀌었다",
+   "url": "https://www.korean.go.kr/nkview/nklife/2009_3/2009_0306.pdf",
+   "note": "국립국어원 새국어생활: '‘감자’란 말은 본래의 뜻한 바를 잃고 새로운 의미를 갖게 된 것입니다.' 감져가 감자로 바뀐 까닭은 밝혀지지 않음"
+  },
+  {
+   "claim": "고구마는 대마도에서 씨를 얻어 왔다",
+   "url": "https://encykorea.aks.ac.kr/Article/E0003335",
+   "note": "'1763년 조엄이 일본에 통신사로 가던 중 대마도에 들러 그 종자를 얻어 동래와 제주도에서 시험삼아 심게 한 것이 처음이다.'"
+  },
+  {
+   "claim": "고구마라는 이름은 대마도 말에서 왔다고 본다",
+   "url": "https://www.korean.go.kr/nkview/nklife/2009_3/2009_0306.pdf",
+   "note": "대마도 방언 '코코이모(孝行藷)'에서 왔다는 견해가 타당하다고 봄. 『해사일기』의 '고귀위마'가 근거"
+  },
+  {
+   "claim": "제주도에서는 감자를 지실, 고구마를 감제라고 한다",
+   "url": "https://www.korean.go.kr/nkview/nklife/2009_3/2009_0306.pdf",
+   "note": "방언 자료: 제주도 고구마 '감제', 감자(마령서) '지실'. '지슬'로 적는 곳도 있음"
+  }
+ ]
+}

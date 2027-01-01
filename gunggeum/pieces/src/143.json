@@ -1,0 +1,115 @@
+{
+ "ep": 143,
+ "date": "2027-02-09",
+ "topic": "불꽃놀이",
+ "field": "과학",
+ "cat": "빛",
+ "home": {
+  "f": "불꽃놀이는 왜 색이 다 다를까?",
+  "q": "가장 만들기 어려운 불꽃 색은?",
+  "tag": "빛 · 불꽃놀이"
+ },
+ "cover": {
+  "h": "불꽃놀이는<br>왜 색이<br>다 다를까?",
+  "label": "알록달록 불꽃"
+ },
+ "scenes": [
+  {
+   "k": "작은 별",
+   "h": "불꽃 속에는<br>‘별’이 들어 있다",
+   "b": "쏘아 올리는 공 속에 작은 알갱이가 가득해. 이 알갱이 이름이 바로 <em>별</em>이야.",
+   "step": "공 속 보기",
+   "cap": "작은 알갱이가 가득한 공"
+  },
+  {
+   "k": "금속 가루",
+   "h": "알갱이가 뜨거워지면<br>빛을 낸다",
+   "b": "알갱이에는 <em>금속</em>이 든 가루가 섞여 있어. 뜨거워진 금속은 받은 힘을 빛으로 내보내.",
+   "step": "빛 보기",
+   "cap": "뜨거워져 빛나는 알갱이"
+  },
+  {
+   "k": "저마다 색",
+   "h": "금속마다<br>내는 색이 다르다",
+   "b": "전깃줄에 쓰는 <em>구리</em>는 파란빛을 내. 나트륨은 노란빛, 바륨은 초록빛이야.",
+   "step": "하늘 보기",
+   "cap": "파랑, 노랑, 초록 불꽃"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "공 속에는 ‘별’이라는<br>알갱이가 들어 있다.",
+   "알갱이 속 금속이<br>뜨거워지면 빛을 낸다.",
+   "금속마다 색이 달라서<br>불꽃이 알록달록하다."
+  ],
+  "words": [
+   [
+    "금속",
+    "구리나 쇠 같은 물질"
+   ],
+   [
+    "구리",
+    "전깃줄에 많이 쓰는<br>붉은빛 금속"
+   ],
+   [
+    "알갱이",
+    "작고 동그란 조각"
+   ]
+  ]
+ },
+ "end": {
+  "q": "가장 만들기 어려운 불꽃 색은?",
+  "a": "바로 파란색이야. 구리는 온도가 꼭 맞아야 고운 파란빛을 내거든.",
+  "h": "사진이나 영상에서<br>파란 불꽃을<br>찾아 봐.",
+  "btn": "답 보기"
+ },
+ "quiz": {
+  "q": "구리는 무슨 빛을 낼까?",
+  "o": [
+   "파란빛",
+   "노란빛",
+   "초록빛"
+  ],
+  "at": 2,
+  "k": "구리"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single big round firework burst like a chrysanthemum flower with crisp separate glowing trails in coral red, golden yellow, emerald green and sky blue, centered, large, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A large round paper-brown ball cut open like a fruit so we see inside: neat rings of many small round pellets in muted coral, yellow, green and blue around a small centre, resting in a soft pool of warm light. Kraft brown and muted rainbow palette. No fire. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Extreme close-up high in the night sky of a few small round pellets flying outward, each glowing brilliantly with its own trail of sparkling golden-white light. Gold, white and amber palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Three big separate firework flowers in the night sky over a calm sea: one pure blue, one golden yellow, one emerald green, their colours mirrored in gentle waves. Exactly three bursts. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. One single magnificent deep sapphire-blue firework blossom high over sleeping dark hills and a quiet river with soft blue reflections. Sapphire, cobalt and a touch of silver palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "색을 내는 작은 알갱이를 '별(star)'이라 부른다",
+   "url": "https://www.mentalfloss.com/article/587158/how-do-fireworks-get-their-colors",
+   "note": "'small pellets, charmingly named \"stars,\" are the key to the fireworks's colors.'"
+  },
+  {
+   "claim": "알갱이에는 금속이 든 가루(금속염)가 섞여 있다",
+   "url": "https://www.mentalfloss.com/article/587158/how-do-fireworks-get-their-colors",
+   "note": "'The stars are filled with different combinations of metal salts that each add a bright color.'"
+  },
+  {
+   "claim": "뜨거워진 금속이 받은 에너지를 빛으로 내보낸다",
+   "url": "https://news.galveston.tamu.edu/2025/07/03/lighting-up-the-sky-the-chemistry-behind-americas-birthday/",
+   "note": "'When heated, these metal salts emit light at specific wavelengths.' '...release excess energy in the form of visible light.' 에너지를 아이 말 '힘'으로 씀"
+  },
+  {
+   "claim": "구리는 파랑, 나트륨은 노랑, 바륨은 초록",
+   "url": "https://www.usgs.gov/faqs/what-minerals-produce-colors-fireworks?page=1",
+   "note": "USGS 표: greens=barium, blues=copper, yellows=sodium"
+  },
+  {
+   "claim": "구리는 전깃줄에 쓴다",
+   "url": "https://www.usgs.gov/news/featured-story/coloring-sky-powering-our-lives-0",
+   "note": "'The vast majority of copper today is used for electrical purposes.'"
+  },
+  {
+   "claim": "파란색이 가장 어렵고, 구리는 알맞은 온도의 폭이 좁다",
+   "url": "https://www.pbs.org/newshour/science/how-chemistry-lights-up-the-sky-for-the-fourth-of-july",
+   "note": "'Due to copper's narrow temperature range, blue is the most difficult color for pyrotechnic experts to create.'"
+  }
+ ]
+}

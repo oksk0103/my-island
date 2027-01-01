@@ -1,0 +1,120 @@
+{
+ "ep": 127,
+ "date": "2027-01-24",
+ "topic": "올빼미 목",
+ "field": "과학",
+ "cat": "동물",
+ "home": {
+  "f": "올빼미는 어떻게 뒤를 돌아볼까?",
+  "q": "부엉이 머리의 뿔은 귀일까?",
+  "tag": "동물 · 올빼미 목"
+ },
+ "cover": {
+  "h": "올빼미는<br>어떻게 뒤를<br>돌아볼까?",
+  "label": "뒤돌아본 올빼미"
+ },
+ "scenes": [
+  {
+   "k": "고정된 눈",
+   "h": "올빼미 눈알은<br>거의 안 움직인다",
+   "b": "우리는 눈알을 굴려 옆을 봐. 올빼미 눈알은 <em>뼈고리</em>에 꽉 잡혀 있어서 고개를 돌려야 해.",
+   "step": "눈 보기",
+   "cap": "앞만 바라보는 큰 눈"
+  },
+  {
+   "k": "목뼈",
+   "h": "목뼈가 사람보다<br>훨씬 많다",
+   "b": "사람 목뼈는 일곱 개야. 올빼미 무리는 <em>열두</em> 개나 열네 개라서 목이 아주 잘 돌아가.",
+   "step": "목 늘이기",
+   "cap": "목을 쭉 뽑은 올빼미"
+  },
+  {
+   "k": "빙그르르",
+   "h": "고개를 돌려<br>등 뒤까지 본다",
+   "b": "올빼미는 고개를 왼쪽으로도 오른쪽으로도 <em>270도</em>쯤 돌려. 한 바퀴의 4분의 3이나 돼.",
+   "step": "돌려 보기",
+   "cap": "등 뒤를 돌아본 올빼미"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "눈알이 거의 안 움직여<br>고개를 돌린다.",
+   "목뼈가 사람보다<br>훨씬 많다.",
+   "고개를 270도쯤 돌려<br>등 뒤까지 본다."
+  ],
+  "words": [
+   [
+    "뼈고리",
+    "눈알을 둘러싸<br>잡아 주는 뼈"
+   ],
+   [
+    "목뼈",
+    "목 속에 이어진 뼈"
+   ],
+   [
+    "270도",
+    "한 바퀴의 4분의 3만큼"
+   ]
+  ]
+ },
+ "end": {
+  "q": "부엉이 머리의 뿔은 귀일까?",
+  "a": "그건 귀가 아니라 깃털이야. 진짜 귀는 머리 양옆 깃털 속에 숨어 있어.",
+  "h": "눈알은 가만두고<br>고개만 살살<br>돌려 옆을 봐.",
+  "btn": "답 보기"
+ },
+ "quiz": {
+  "q": "올빼미가 고개를 돌려 옆을 보는 까닭은?",
+  "o": [
+   "눈알이 잘 안 움직여서",
+   "귀가 잘 안 들려서",
+   "날개가 무거워서"
+  ],
+  "at": 0,
+  "k": "눈알"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single tawny owl centered, large, perched on a short mossy branch, body seen from behind showing folded grey-brown wings with white spots, its round head turned completely backward to look at the viewer; smooth round head with NO ear tufts, large dark brown-black eyes, small yellow beak, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Close front view of a grey-brown tawny owl with white spots, smooth round head with NO ear tufts, large dark brown-black eyes looking straight ahead, small yellow beak, peeking from a tree hollow in soft lantern-gold light. Brown, gold and moss palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A grey-brown tawny owl with white spots and NO ear tufts stands tall on a branch, stretching its feathered neck up very long and alert, large dark eyes, small yellow beak, two feathered feet, moonlit pine branches. Silver-blue and pine green palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A grey-brown tawny owl with white spots and NO ear tufts, drawn large, perched with its back to the viewer and folded wings visible, its round head turned fully around to look back over its back, large dark eyes, small yellow beak, autumn leaves on the branch and a crescent moon. Russet, amber and indigo palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A large eagle-owl with two tall feather tufts on top of its head, tawny-brown streaked feathers, orange eyes, small dark beak, perched on a rocky ledge with pine needles under a starry sky. Ochre, orange and slate palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "올빼미 눈알은 뼈고리에 잡혀 있다",
+   "url": "https://www.owlresearchinstitute.org/adaptations",
+   "note": "올빼미연구소: 'Each enormous eyeball is locked in one position by bony plates called the sclerotic ring.' 논문(PMC5472525)은 'almost immobile'이라고 해서 '거의'를 붙임"
+  },
+  {
+   "claim": "사람은 눈알을 굴리지만 올빼미는 못 한다",
+   "url": "https://mdc.mo.gov/wildlife/wildlife-facts/bird-facts/owl-facts",
+   "note": "미주리주 자연보전국: 'While human eyes can move in the socket, owls' eyes are fixed and can't turn.'"
+  },
+  {
+   "claim": "사람 목뼈는 일곱 개다",
+   "url": "https://animals.sandiegozoo.org/node/66",
+   "note": "샌디에이고 동물원: 'Just like humans, giraffes have seven neck vertebrae.'"
+  },
+  {
+   "claim": "올빼미 무리의 목뼈는 열두 개나 열네 개다",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5472525",
+   "note": "원숭이올빼미는 'composed of 14 cervical vertebrae', 올빼미(Strix aluco)는 12개로 적음(다른 연구 인용). 흔히 쓰는 '모두 14개'와 달라 둘 다 적음"
+  },
+  {
+   "claim": "고개를 양쪽으로 270도쯤 돌린다",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5472525",
+   "note": "'Head rotations of 270° to the left and right are possible.'"
+  },
+  {
+   "claim": "머리 위 뿔 같은 깃은 귀가 아니라 깃털이고, 진짜 귀는 머리 양옆 깃털 밑에 있다",
+   "url": "https://www.owlresearchinstitute.org/adaptations",
+   "note": "깃 뭉치는 'have nothing to do with hearing', 귀는 'a slit on each side of its skull'"
+  },
+  {
+   "claim": "뿔 같은 깃(귀뿔깃)이 있으면 부엉이, 없으면 올빼미로 구별해 부른다",
+   "url": "https://encykorea.aks.ac.kr/Article/E0038888",
+   "note": "민족문화대백과: '귀뿔깃이 있는 종들은 부엉이, 귀뿔깃이 없는 종들은 올빼미로 구별하여 부르고 있다.'"
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "ep": 132,
+ "date": "2027-01-29",
+ "topic": "안개",
+ "field": "과학",
+ "cat": "날씨",
+ "home": {
+  "f": "안개는 왜 낄까?",
+  "q": "아침 안개는 왜 금세 걷힐까?",
+  "tag": "날씨 · 안개"
+ },
+ "cover": {
+  "h": "안개는<br>왜 낄까?",
+  "label": "안개 낀 언덕"
+ },
+ "scenes": [
+  {
+   "k": "땅 위 구름",
+   "h": "안개는 땅에<br>닿은 구름이다",
+   "b": "하늘에 떠 있으면 구름, 땅에 닿으면 <em>안개</em>야. 안개 속을 걸으면 구름 속을 걷는 거지!",
+   "step": "걸어 보기",
+   "cap": "땅에 내려앉은 구름, 안개"
+  },
+  {
+   "k": "작은 물방울",
+   "h": "아주 작은 물방울이<br>떠 있다",
+   "b": "안개는 아주 작은 <em>물방울</em>이 모인 거야. 1킬로미터 앞도 안 보이면 안개라고 불러.",
+   "step": "들여다보기",
+   "cap": "크게 그려 본 안개 물방울"
+  },
+  {
+   "k": "식은 밤",
+   "h": "밤에 식은 공기가<br>안개를 만든다",
+   "b": "맑고 잔잔한 밤, 땅이 식으면 공기도 차가워져. 공기 속 <em>수증기</em>가 물방울로 바뀌어.",
+   "step": "밤새 보기",
+   "cap": "차가운 밤, 들판에 낀 안개"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "안개는 땅에 닿은<br>구름이다.",
+   "아주 작은 물방울이<br>공기에 떠 있다.",
+   "밤에 공기가 식으면<br>수증기가 물방울이 된다."
+  ],
+  "words": [
+   [
+    "안개",
+    "땅 가까이에 떠 있는<br>작은 물방울들"
+   ],
+   [
+    "수증기",
+    "눈에 안 보이게<br>공기에 섞인 물"
+   ],
+   [
+    "식다",
+    "더운 기운이 없어지다"
+   ]
+  ]
+ },
+ "end": {
+  "q": "아침 안개는 왜 금세 걷힐까?",
+  "a": "해가 뜨면 땅이 따뜻해져. 그러면 밤새 낀 안개는 대개 곧 걷혀.",
+  "h": "차가운 컵에<br>맺히는 물방울을<br>찾아봐.",
+  "btn": "답 보기"
+ },
+ "quiz": {
+  "q": "안개는 무엇이 모인 것일까?",
+  "o": [
+   "아주 작은 물방울",
+   "아주 작은 먼지",
+   "아주 작은 꽃가루"
+  ],
+  "at": 1,
+  "k": "물방울"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single small round green hill with three pine trees, wrapped around its middle by one thick fluffy cream-white ribbon of fog, treetops peeking out above, centered, large, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no outline around the picture, no smoke. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A wide valley at dawn seen from a hill: a thick soft cream-white cloud resting right on the ground, filling the valley like a fluffy blanket, with round treetops and one small red-roofed cottage roof rising out of it, a few similar clouds floating high in the sky. Cream, peach and pine green palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no outline around the picture, no smoke. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A wondrous magnified close-up: hundreds of tiny clear round water droplets of different sizes floating in the air, each catching soft pearl and aqua light, drifting around one dewy spider-free pine twig with green needles in the center. Aqua, pearl and pine green palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no outline around the picture, no smoke. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A calm clear starry night over a cool meadow with a crescent moon: a low thin flat layer of pale blue-white fog lying just above the grass, wrapping around the lower trunks of two round trees and a wooden fence, clear starry air above it. Ink blue, silver and mint palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no outline around the picture, no smoke. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Early morning: a big golden sun rising behind a meadow with a wooden fence and two round trees, the last thin wisps of cream fog thinning and opening above sparkling dewy grass. Golden yellow, apricot and fresh green palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "땅에 닿으면 안개, 하늘에 떠 있으면 구름이다",
+   "url": "https://www.sciencetimes.co.kr/?p=89361",
+   "note": "'하늘에 떠 있으면 구름이 되며 지면에 접해 있다면 안개가 되는 것이다.' NOAA SciJinks: 'Fog is a kind of cloud that touches the ground.'"
+  },
+  {
+   "claim": "안개는 아주 작은 물방울이고 1킬로미터 앞이 안 보일 때를 말한다",
+   "url": "https://www.sciencetimes.co.kr/?p=89361",
+   "note": "'안개(fog)란 매우 작은 물방울이 대기 중에 떠다니고 있는 현상으로 가시거리가 1km 미만인 경우로 정의한다.'"
+  },
+  {
+   "claim": "땅 가까운 공기가 식으면 수증기가 물방울로 바뀌어 안개가 된다",
+   "url": "https://scijinks.gov/fog",
+   "note": "'Fog forms when the air near the ground cools enough to turn its water vapor into liquid water or ice.'"
+  },
+  {
+   "claim": "맑고 잔잔한 밤에 땅이 식으며 안개가 잘 낀다",
+   "url": "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/fog",
+   "note": "복사안개: 맑고 바람이 잔잔한 밤, 땅이 열을 잃고 가까운 공기를 식혀 넘친 물기가 안개로 맺힌다(도구 요약). 안개가 끼는 방법은 이것 말고도 있음"
+  },
+  {
+   "claim": "해가 떠 땅이 따뜻해지면 밤안개는 대개 곧 걷힌다",
+   "url": "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/fog",
+   "note": "복사안개는 보통 해가 뜬 뒤 땅이 데워지며 곧 사라진다(도구 요약)"
+  }
+ ]
+}

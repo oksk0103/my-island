@@ -1,0 +1,110 @@
+{
+ "ep": 124,
+ "date": "2027-01-21",
+ "topic": "기린 목뼈",
+ "field": "과학",
+ "cat": "동물",
+ "home": {
+  "f": "기린 목에는 뼈가 몇 개일까?",
+  "q": "기린은 물을 어떻게 마실까?",
+  "tag": "동물 · 기린 목뼈"
+ },
+ "cover": {
+  "h": "기린 목에는<br>뼈가<br>몇 개일까?",
+  "label": "목이 긴 기린"
+ },
+ "scenes": [
+  {
+   "k": "긴 목",
+   "h": "기린 목은<br>어른 키만 하다",
+   "b": "기린 목은 길이가 <em>1미터</em> 80센티미터쯤이야. 키가 큰 어른만큼 길어.",
+   "step": "올려다보기",
+   "cap": "높은 잎에 닿는 기린 목"
+  },
+  {
+   "k": "일곱 개",
+   "h": "기린 목뼈는<br>딱 일곱 개다",
+   "b": "기린 목뼈는 <em>일곱</em> 개야. 사람도, 조그만 생쥐도 목뼈가 똑같이 일곱 개야.",
+   "step": "세어 보기",
+   "cap": "목뼈 수가 같은 기린과 생쥐"
+  },
+  {
+   "k": "긴 뼈",
+   "h": "뼈 하나하나가<br>아주 길다",
+   "b": "기린은 목뼈 하나가 <em>25센티미터</em>를 넘기도 해. 뼈가 많은 게 아니라 길쭉한 거야.",
+   "step": "뼈 보기",
+   "cap": "길쭉한 뼈와 조그만 뼈"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "기린 목은 길이가<br>어른 키만 하다.",
+   "기린도 사람도<br>목뼈는 일곱 개다.",
+   "기린은 목뼈 하나가<br>아주 길다."
+  ],
+  "words": [
+   [
+    "목뼈",
+    "목 속에 이어진 뼈"
+   ],
+   [
+    "길쭉하다",
+    "좁고 길다"
+   ],
+   [
+    "센티미터",
+    "길이를 재는 단위"
+   ]
+  ]
+ },
+ "end": {
+  "q": "기린은 물을 어떻게 마실까?",
+  "a": "다리가 길어서 목이 땅에 안 닿아. 앞다리를 벌리거나 무릎을 굽혀 마셔.",
+  "h": "목 뒤를<br>살살 만져<br>뼈를 찾아봐.",
+  "btn": "답 보기"
+ },
+ "quiz": {
+  "q": "생쥐의 목뼈는 몇 개일까?",
+  "o": [
+   "일곱 개",
+   "두 개",
+   "스무 개"
+  ],
+  "at": 1,
+  "k": "생쥐"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single giraffe centered, large, shown from the chest up with its very long neck rising and head turned to the left, honey-cream coat with chestnut-brown patches, two short ossicones with dark tufts, short brown mane, natural closed animal mouth, lower edge ending in a clean soft painted edge, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A tall giraffe with honey-cream coat and chestnut patches, whole body with four long legs, stretches its very long neck up to nibble green leaves high in a flat-topped acacia tree on a golden savanna at sunset. Gold, olive and coral palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. The same honey-cream giraffe with chestnut patches lowers its long neck so its head comes close to one tiny brown field mouse sitting on a mossy log, both looking at each other with natural closed animal mouths. Soft morning light, fresh green and peach palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A neat museum-like still life on a wooden table: one very long smooth ivory giraffe neck bone, elongated with rounded knobby ends, lies beside one tiny short ivory neck bone of a small animal, next to a few acacia leaves, in warm lamplight. Clean and friendly, no skull. Ivory, walnut and sage palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A honey-cream giraffe with chestnut patches at a calm blue waterhole at dusk, its two front legs spread wide apart and long neck bent down so its mouth touches the water, exactly four legs, soft reflection. Blue, lavender and honey palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "기린 목은 1.8미터쯤이다",
+   "url": "https://animals.sandiegozoo.org/node/66",
+   "note": "샌디에이고 동물원: 'A giraffe's 6-foot (1.8-meter) neck'. 어른 키에 견준 것은 이 길이를 쉽게 풀어 쓴 것(다른 동물원 글은 8피트라고도 함)"
+  },
+  {
+   "claim": "기린 목뼈는 사람처럼 일곱 개다",
+   "url": "https://animals.sandiegozoo.org/node/66",
+   "note": "'Just like humans, giraffes have seven neck vertebrae.'"
+  },
+  {
+   "claim": "생쥐도 목뼈가 일곱 개다",
+   "url": "https://www.cam.ac.uk/research/news/how-sloths-got-their-long-neck",
+   "note": "케임브리지대: 기린·사람·생쥐·코끼리·아르마딜로가 'all have exactly seven'"
+  },
+  {
+   "claim": "기린 목뼈 하나가 25센티미터를 넘기도 한다",
+   "url": "https://animals.sandiegozoo.org/node/66",
+   "note": "'each one can be over 10 inches (25.4 centimeters) long!'"
+  },
+  {
+   "claim": "목이 땅에 닿지 않아 앞다리를 벌리거나 무릎을 굽혀 마신다",
+   "url": "https://giraffeconservation.org/facts-about-giraffe/do-giraffe-drink/",
+   "note": "기린보전재단: 'even the tallest neck on Earth can't reach the ground'. 앞다리를 벌리거나 무릎을 굽힌다고 함"
+  }
+ ]
+}

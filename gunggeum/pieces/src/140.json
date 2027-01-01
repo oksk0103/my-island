@@ -1,0 +1,120 @@
+{
+ "ep": 140,
+ "date": "2027-02-06",
+ "topic": "찹쌀떡",
+ "field": "과학",
+ "cat": "먹을거리",
+ "home": {
+  "f": "찹쌀떡은 왜 이렇게 쫄깃할까?",
+  "q": "가래떡도 찹쌀로 만들까?",
+  "tag": "먹을거리 · 찹쌀떡"
+ },
+ "cover": {
+  "h": "찹쌀떡은<br>왜 이렇게<br>쫄깃할까?",
+  "label": "말랑한 찹쌀떡"
+ },
+ "scenes": [
+  {
+   "k": "두 가지 쌀",
+   "h": "쌀에는 멥쌀과<br>찹쌀이 있다",
+   "b": "잘 마른 <em>찹쌀</em>은 우유처럼 뽀얘. 익히면 멥쌀보다 훨씬 끈끈해지지.",
+   "step": "견줘 보기",
+   "cap": "맑은 멥쌀과 뽀얀 찹쌀"
+  },
+  {
+   "k": "녹말 모양",
+   "h": "찹쌀 녹말은<br>나뭇가지 모양이다",
+   "b": "쌀 속 <em>녹말</em>에는 곧은 것과 가지 친 것이 있어. 찹쌀에는 가지 친 것이 거의 가득해.",
+   "step": "크게 보기",
+   "cap": "가지 친 녹말을 상상한 그림"
+  },
+  {
+   "k": "쿵덕쿵덕",
+   "h": "찌고 치면<br>쫄깃해진다",
+   "b": "가지 친 녹말은 익으면 풀처럼 끈끈해져. 찐 찹쌀을 <em>떡메</em>로 오래 치면 쫄깃한 떡이 돼.",
+   "step": "떡 치기",
+   "cap": "떡메 옆의 김 나는 찰떡"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "쌀에는 멥쌀과<br>찹쌀이 있다.",
+   "찹쌀 녹말은<br>가지를 많이 쳤다.",
+   "익으면 끈끈해져서<br>쫄깃한 떡이 된다."
+  ],
+  "words": [
+   [
+    "찹쌀",
+    "익히면 아주 끈끈한 쌀"
+   ],
+   [
+    "녹말",
+    "쌀이나 감자에<br>많이 든 하얀 가루"
+   ],
+   [
+    "떡메",
+    "떡을 칠 때 쓰는<br>커다란 나무 방망이"
+   ]
+  ]
+ },
+ "end": {
+  "q": "가래떡도 찹쌀로 만들까?",
+  "a": "아니, 가래떡은 멥쌀로 만들어. 멥쌀가루를 쪄서 치고 길게 밀지.",
+  "h": "찹쌀과 멥쌀을<br>나란히 놓고<br>견줘 봐.",
+  "btn": "답 보기"
+ },
+ "quiz": {
+  "q": "찹쌀 녹말은 어떤 모양일까?",
+  "o": [
+   "나뭇가지 모양",
+   "동그란 공 모양",
+   "네모난 상자 모양"
+  ],
+  "at": 1,
+  "k": "나뭇가지 모양"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single round soft white Korean glutinous rice cake (chapssaltteok) dusted with white starch powder, with a second one cut in half leaning on it showing smooth dark red-bean filling, centered, large, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Two small wooden bowls side by side, large in the center: the left bowl full of slightly translucent glassy short-grain rice, the right bowl full of opaque milky-white short-grain glutinous rice, a few grains of each scattered in front on a linen cloth. Warm wood, cream and sage palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. An imaginative magnified view: a glowing cream-white structure like a tree seen from the side, one stem dividing again and again into many short branches, made of tiny round pearl-like beads linked together, large in the center, floating among a few soft giant rice grains. Pearl, gold and teal palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A wide low wooden board with a big smooth glossy lump of steamed white glutinous rice dough stretching softly, a large wooden rice-cake mallet resting beside it, a little warm steam, a small bowl of golden soybean powder. Cozy lantern light. Honey wood and cream palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Long smooth white cylinder-shaped Korean rice cakes (garaetteok) stacked neatly on a round woven bamboo tray, one cut into a few oval slices in front, beside a small bowl of white rice grains. Soft green and warm straw palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "찹쌀은 마르면 뽀얗고 불투명하다",
+   "url": "https://koreascience.kr/article/JAKO201720636500296.pdf",
+   "note": "한국작물학회지 2017: 수분이 줄면 찹쌀이 불투명한 흰색이 된다고 설명"
+  },
+  {
+   "claim": "찹쌀은 멥쌀보다 훨씬 끈끈하다(찰기)",
+   "url": "https://encykorea.aks.ac.kr/Article/E0055310",
+   "note": "민족문화대백과 찹쌀: 찰기가 훨씬 많고, 녹말이 아밀로펙틴만으로 이루어졌기 때문"
+  },
+  {
+   "claim": "녹말에는 곧은 것과 가지 친 것이 있고, 가지 친 것은 뜨거운 물에서 풀처럼 된다",
+   "url": "https://ars.usda.gov/ARSUserFiles/60280500/OUTREACH/Vocabulary%20words%20for%20%20DB%20NRRC%20visitors.pdf",
+   "note": "미국 농무부: 아밀로스는 곧은 사슬, 아밀로펙틴은 가지 친 사슬로 뜨거운 물에서 부풀어 풀·젤이 됨. 찹쌀(waxy)은 아밀로펙틴만 있고 cooks very sticky"
+  },
+  {
+   "claim": "찹쌀 녹말은 거의 다 가지 친 것이다",
+   "url": "https://koreascience.kr/article/JAKO201720636500296.pdf",
+   "note": "찹쌀 전분의 약 96~100%가 아밀로펙틴"
+  },
+  {
+   "claim": "찐 찹쌀을 떡메로 오래 쳐서 떡을 만든다",
+   "url": "https://encykorea.aks.ac.kr/Article/E0047012",
+   "note": "민족문화대백과 인절미: 찐 찹쌀(지에밥)을 안반에 놓고 떡메로 오래 침. 순 찹쌀이어야 차지고 보드랍다고 함"
+  },
+  {
+   "claim": "찰떡은 쫄깃하다",
+   "url": "https://koreascience.kr/article/JAKO201720636500296.pdf",
+   "note": "찰떡의 '특유의 쫄깃하고 부드러운 질감'"
+  },
+  {
+   "claim": "가래떡은 멥쌀가루를 쪄서 치고 길게 밀어 만든다",
+   "url": "https://encykorea.aks.ac.kr/Article/E0000103",
+   "note": "민족문화대백과 가래떡: '멥쌀로 둥글고 길게 만든 떡', '멥쌀가루를 시루에 쪄서 안반에 놓고 잘 친 다음' 굴려 밈"
+  }
+ ]
+}

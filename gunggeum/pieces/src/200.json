@@ -1,0 +1,120 @@
+{
+ "ep": 200,
+ "date": "2027-02-06",
+ "topic": "까치설날",
+ "field": "국어",
+ "cat": "우리 문화",
+ "home": {
+  "f": "까치설날은 정말 까치의 설날일까?",
+  "q": "섣달그믐에 자면 눈썹이 하얘질까?",
+  "tag": "우리 문화 · 까치설날"
+ },
+ "cover": {
+  "h": "까치설날은<br>정말 까치의<br>설날일까?",
+  "label": "설을 맞은 까치"
+ },
+ "scenes": [
+  {
+   "k": "하루 전",
+   "h": "까치설날은<br>설 하루 전날이다",
+   "b": "까치설날은 까치의 생일이 아니야. 설날 바로 <em>전날</em>, 한 해의 마지막 날인 섣달그믐을 말해.",
+   "step": "하루 넘기기",
+   "cap": "설 전날 저녁의 한옥"
+  },
+  {
+   "k": "작은설",
+   "h": "설 전날은<br>작은설과 같다",
+   "b": "큰 설의 전날이니 <em>작은설</em>인 셈이야. 이날 밤엔 집 안 곳곳에 불을 밝히고 잠을 안 잤대.",
+   "step": "불 밝히기",
+   "cap": "곳곳에 불을 밝힌 밤"
+  },
+  {
+   "k": "까치",
+   "h": "아치가 까치로<br>바뀌었다고 본다",
+   "b": "작은설인 ‘아치설’이 <em>까치설</em>로 변했다고 본대. 까치가 설과 잘 어울렸거든.",
+   "step": "이름 바꾸기",
+   "cap": "새해 아침을 여는 까치"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "까치설날은 설날<br>바로 전날이다.",
+   "설 전날 밤에는 집 안<br>곳곳에 불을 밝혔다.",
+   "‘아치설’이 변해<br>까치설이 됐다고 본다."
+  ],
+  "words": [
+   [
+    "섣달그믐",
+    "음력으로 한 해의<br>마지막 날"
+   ],
+   [
+    "작은설",
+    "큰 설의 바로 전날"
+   ],
+   [
+    "희망",
+    "좋은 일이 오기를<br>바라는 마음"
+   ]
+  ]
+ },
+ "end": {
+  "q": "섣달그믐에 자면 눈썹이 하얘질까?",
+  "a": "하얘지진 않아. 옛날 아이들은 그렇게 믿고 윷놀이로 졸음을 쫓았대.",
+  "h": "까치설날 밤에<br>식구들과<br>윷놀이해 봐.",
+  "btn": "답 보기"
+ },
+ "quiz": {
+  "q": "까치설날은 언제일까?",
+  "o": [
+   "설날 바로 전날",
+   "설날 바로 다음 날",
+   "설날 일주일 뒤"
+  ],
+  "at": 0,
+  "k": "전날"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single black-and-white Korean magpie with glossy blue-green wings, white belly and shoulders, and a long dark tail, two legs, perched on a short persimmon branch, a small red silk ribbon tied on the branch, compact, centered, large, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A traditional Korean tiled-roof house on a snowy evening, deep orange sunset glow, a black-and-white magpie with blue-green wings and long tail perched large on a bare persimmon branch in front, a low stone wall, a warm lit paper door, a row of tidy shoes on the stone step. Orange, violet and snow-white palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A traditional Korean house courtyard at night seen slightly from above, every corner lit: paper lanterns and small oil lamps glowing in the rooms, on the wooden porch, in the kitchen doorway, the storeroom and beside the row of brown clay jars on a stone terrace, soft snow on the roofs, starry sky. Amber, brown and deep blue palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Bright new-year sunrise: one black-and-white magpie with glossy blue-green wings and long dark tail flying with wings spread, large in the centre, over snowy tiled roofs of a small Korean village, big golden sun behind, pine branch in front. Gold, rose and blue-green palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A cozy warm room at night: four wooden half-round yut sticks tossed on a soft straw mat, flat pale sides and rounded dark sides, a little heap of small red and blue game tokens, an oil lamp glowing, and a sleepy white puppy with fluffy white eyebrows curled on a cushion beside it. Warm amber, cream and red palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "까치설날은 설날 전날인 섣달그믐날이다",
+   "url": "https://www.korean.go.kr/nkview/nklife/2005_2/2005_0207.pdf",
+   "note": "국립국어원 새국어생활 2005: '설날의 전날, 곧 섣달 그믐날을 까치설이라고 한다.'"
+  },
+  {
+   "claim": "까치설은 작은설과 같다",
+   "url": "https://www.korean.go.kr/nkview/nklife/2005_2/2005_0207.pdf",
+   "note": "'이 까치설은 설날의 전날이니 작은설과 같다.'"
+  },
+  {
+   "claim": "이날 밤 집 안 곳곳에 불을 밝히고 잠을 자지 않았다",
+   "url": "https://encykorea.aks.ac.kr/Article/E0031480",
+   "note": "수세: '집안의 곳곳에 불을 밝혀놓고 새벽닭이 울 때까지 잠을 자지 않았다.'"
+  },
+  {
+   "claim": "아치설이 까치설로 바뀌었다고 본다",
+   "url": "https://www.korean.go.kr/nkview/nklife/2005_2/2005_0207.pdf",
+   "note": "'까치설의 까치는 아치의 변형이라고 볼 수 있다.' 유래는 설이 갈림: 프레시안 글은 아찬설(이른 설)에서, 민족문화대백과(E0011215)는 좋은 소식을 전하는 까치의 이름을 붙인 것이라 함. 그래서 '본대'로 씀"
+  },
+  {
+   "claim": "까치는 희망찬 설과 잘 어울렸다",
+   "url": "https://www.korean.go.kr/nkview/nklife/2005_2/2005_0207.pdf",
+   "note": "까치는 '설날이 지향하는 희망의 이미지와 맞아떨어졌기 때문에'"
+  },
+  {
+   "claim": "섣달그믐에 자면 눈썹이 희어진다고 믿어 윷놀이로 졸음을 쫓았다",
+   "url": "https://encykorea.aks.ac.kr/Article/E0031480",
+   "note": "'윷놀이와 같은 놀이를 하면서 졸음을 쫓으려 애를 썼는데, … 이날 밤에 잠을 자면 눈썹이 희어진다고 믿었기 때문이다.'"
+  },
+  {
+   "claim": "2027년 설날은 2월 7일이라 2월 6일이 까치설날이다",
+   "url": "https://kholidayz.com/year/2027/seollal",
+   "note": "2027년 설날은 2월 7일(일)"
+  }
+ ]
+}

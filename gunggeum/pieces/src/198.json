@@ -1,0 +1,120 @@
+{
+ "ep": 198,
+ "date": "2027-02-04",
+ "topic": "입춘",
+ "field": "국어",
+ "cat": "우리 문화",
+ "home": {
+  "f": "입춘에는 왜 대문에 글을 붙일까?",
+  "q": "입춘에 보리 뿌리는 왜 뽑아 봤을까?",
+  "tag": "우리 문화 · 입춘"
+ },
+ "cover": {
+  "h": "입춘에는 왜<br>대문에 글을<br>붙일까?",
+  "label": "봄맞이 대문"
+ },
+ "scenes": [
+  {
+   "k": "입춘",
+   "h": "입춘은 봄으로<br>들어서는 날이다",
+   "b": "<em>입춘</em>은 봄으로 접어드는 날이야. 2월 4일쯤이라 아직 춥지만 봄맞이를 했어.",
+   "step": "봄 찾아보기",
+   "cap": "눈 속에 맺힌 매화 꽃망울"
+  },
+  {
+   "k": "아이 글씨",
+   "h": "아이가 쓴 글씨를<br>귀하게 여겼다",
+   "b": "입춘 글은 아이가 쓰는 일이 많았대. 아이 <em>글씨</em>가 나쁜 기운을 쫓는다고 여겼거든.",
+   "step": "붓 들어 보기",
+   "cap": "먹과 붓, 하얀 종이"
+  },
+  {
+   "k": "좋은 말",
+   "h": "좋은 일이 오라고<br>글을 붙인다",
+   "b": "‘입춘대길’은 봄이 오니 <em>좋은</em> 일이 많기를 바라는 말이야. 그 마음을 대문에 붙여 둔 거지.",
+   "step": "붙여 보기",
+   "cap": "하얀 종이를 붙인 대문"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "입춘은 봄으로<br>접어드는 날이다.",
+   "아이가 쓴 글씨를<br>귀하게 여겼다.",
+   "좋은 일을 바라며<br>대문에 글을 붙였다."
+  ],
+  "words": [
+   [
+    "입춘",
+    "봄으로 접어드는 절기"
+   ],
+   [
+    "절기",
+    "한 해를 스물넷으로<br>나눈 때"
+   ],
+   [
+    "입춘대길",
+    "봄이 오니 좋은 일이<br>많기를 바라는 말"
+   ]
+  ]
+ },
+ "end": {
+  "q": "입춘에 보리 뿌리는 왜 뽑아 봤을까?",
+  "a": "그해 농사가 잘될지 점쳐 본 거야. 입춘은 농사의 기준인 첫 절기거든.",
+  "h": "좋은 말을<br>종이에 써서<br>방문에 붙여 봐.",
+  "btn": "답 보기"
+ },
+ "quiz": {
+  "q": "입춘 글은 누가 쓰는 일이 많았을까?",
+  "o": [
+   "어린아이",
+   "임금님",
+   "대장장이"
+  ],
+  "at": 1,
+  "k": "아이가 쓰는"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single traditional Korean wooden double gate with a small curved dark tiled roof and round iron rings, two long blank white paper strips pasted on its doors in a V shape, a blooming white plum branch leaning beside it, compact solid silhouette, centered, large, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Close view of a dark plum tree branch with plump pink-red buds and two or three just-opened pale pink five-petalled blossoms, a little melting snow resting on the branch with sparkling water drops, a low stone wall and snowy garden glowing with early sun behind. Rose, white and icy blue palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A low wooden writing desk by a paper window: a dark ink stone with glossy black ink, a small bamboo brush resting on a little ceramic stand, long completely blank sheets of white paper weighted by a smooth stone, a tiny celadon water dropper, warm sunlight. Cream, ink black and celadon green palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A traditional Korean wooden double gate with a dark tiled roof, two long completely blank white paper strips pasted on its doors in a V shape, a white plum tree in bloom beside it, melting snow at the foot of the stone wall, golden morning light spilling through. Warm wood, white and gold palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. An early spring barley field with rows of short fresh green barley shoots in dark soil with patches of melting snow; in the foreground one young barley plant lies on the soil showing its several fine white roots. Fresh green, dark brown and pale blue palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "입춘은 봄으로 접어드는 절기이고 양력 2월 4일쯤이다",
+   "url": "https://encykorea.aks.ac.kr/Article/E0047822",
+   "note": "양력 2월 4일경, 봄으로 접어드는 절후"
+  },
+  {
+   "claim": "2027년 입춘은 2월 4일이다",
+   "url": "https://dallyeok.com/solarterms/ipchun/",
+   "note": "2027년 입춘 2월 4일(목) 10:46"
+  },
+  {
+   "claim": "어린아이가 쓰는 경우가 많았고 아이 글씨가 나쁜 기운을 물리친다고 여겼다",
+   "url": "https://encykorea.aks.ac.kr/Article/E0058051",
+   "note": "'춘축' 항목: 어린아이의 천진한 글씨로 쓰면 사기(邪氣)를 물리친다고 여겨 어린아이가 쓰는 경우가 많았음"
+  },
+  {
+   "claim": "대문 등에 좋은 글귀를 써 붙였다",
+   "url": "https://encykorea.aks.ac.kr/Article/E0058051",
+   "note": "대문, 난간, 대들보, 기둥 등에 좋은 글귀를 적은 종이를 붙임"
+  },
+  {
+   "claim": "입춘대길은 봄이 오니 좋은 일이 많기를 바라는 말이다",
+   "url": "https://www.newsis.com/view/NISX20240202_0002614666",
+   "note": "입춘대길 건양다경: 봄이 시작되니 운이 크게 따르고 밝고 경사스러운 일이 많으리라는 뜻"
+  },
+  {
+   "claim": "보리 뿌리를 뽑아 그해 농사를 점쳤다",
+   "url": "https://encykorea.aks.ac.kr/Article/E0047822",
+   "note": "농사의 기준이 되는 첫 절기이므로 보리뿌리를 뽑아 그해 농사의 흉풍을 가려보는 농사점을 침"
+  },
+  {
+   "claim": "낱말 풀이(절기: 한 해를 스물넷으로 나눈 때)",
+   "url": "https://dallyeok.com/solarterms/ipchun/",
+   "note": "입춘을 24절기의 첫째 절기라 함"
+  }
+ ]
+}

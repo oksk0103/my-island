@@ -1,0 +1,110 @@
+{
+ "ep": 207,
+ "date": "2027-02-13",
+ "topic": "공항이라는 말",
+ "field": "국어",
+ "cat": "말의 유래",
+ "home": {
+  "f": "비행기 타는 곳은 왜 공항일까?",
+  "q": "우주선에게도 항구가 있을까?",
+  "tag": "말의 유래 · 공항"
+ },
+ "cover": {
+  "h": "비행기 타는<br>곳이 왜<br>공항일까?",
+  "label": "하늘로 뜬 비행기"
+ },
+ "scenes": [
+  {
+   "k": "항구",
+   "h": "‘항’은 배가<br>머무는 항구다",
+   "b": "공항의 <em>항</em>은 항구라는 뜻이야. 항구는 배가 들어오고 떠나는 곳이지.",
+   "step": "항구 보기",
+   "cap": "배가 드나드는 저녁 항구"
+  },
+  {
+   "k": "비행정",
+   "h": "물에 내리는<br>비행기도 있었다",
+   "b": "옛날 바다 건너에는 활주로가 드물었어. 그래서 배를 닮은 <em>비행정</em>이 물 위에 내렸지.",
+   "step": "내려 보기",
+   "cap": "물 위에 내려앉는 비행정"
+  },
+  {
+   "k": "하늘",
+   "h": "공항은 비행기의<br>하늘 항구다",
+   "b": "<em>공</em>에는 하늘이라는 뜻이 있어. 배에게 항구가 있듯, 비행기에겐 하늘 항구인 공항이 있지.",
+   "step": "날아 보기",
+   "cap": "불 켜진 공항을 떠나는 비행기"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "공항의 ‘항’은<br>항구라는 뜻이다.",
+   "옛날에는 물에 내리는<br>비행정도 있었다.",
+   "공항은 비행기가 쓰는<br>하늘의 항구다."
+  ],
+  "words": [
+   [
+    "항구",
+    "배가 드나들고 머무는 곳"
+   ],
+   [
+    "비행정",
+    "물 위에 뜨고 내리는 비행기"
+   ],
+   [
+    "활주로",
+    "비행기가 달려서<br>뜨고 내리는 길"
+   ]
+  ]
+ },
+ "end": {
+  "q": "우주선에게도 항구가 있을까?",
+  "a": "있어. 영어로 스페이스포트라고 하는데, 우주 항구라는 뜻이야. 우주선을 쏘아 올리는 곳이지.",
+  "h": "항구의 ‘항’이<br>들어간 말을<br>더 찾아봐.",
+  "btn": "답 보기"
+ },
+ "quiz": {
+  "q": "공항의 ‘항’은 무슨 뜻일까?",
+  "o": [
+   "항구",
+   "날개",
+   "구름"
+  ],
+  "at": 0,
+  "k": "항구"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single rounded passenger airplane, cream white with a coral-red tail and coral-red stripe along the body, two wings, one jet engine under each wing, seen from the side and slightly from the front as it gently climbs to the right, no face on the plane, centered, large, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A peaceful small sea harbor at golden dusk: one big friendly wooden sailing ship with cream sails moored at a stone pier in the center, two small fishing boats gliding in, a little striped lighthouse glowing at the end of the pier, warm lamp light reflected on calm teal water. Teal, amber and cream palette. Hulls are plain without any markings. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A large vintage 1930s flying boat airplane, silver-cream, with a deep boat-shaped hull, one high wing on top of the body, four propeller engines on the front of the wing (two on each side), just touching down on the calm sea of a bay, its boat-like belly cutting a white splash of spray in the turquoise water, no wheels. Small green hills behind, soft pink morning sky. Turquoise, silver and rose palette. The plane body is plain without any markings. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. An airport at night seen from a little above: a long dark runway with two neat rows of warm golden lights leading into the distance, a rounded cream-white passenger airplane with a coral-red tail and coral-red stripe, two wings with one jet engine under each wing, large in the center, just lifting off the runway; a slim control tower with glowing windows at one side, big starry violet sky. Violet, gold and coral palette. No markings painted on the runway or the plane. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A tall plain white rocket with an orange nose standing upright on a launch pad beside a simple steel tower at a quiet seaside, warm lamps glowing around it, calm dark-blue sea behind, a big bright round moon and many stars above. Not launching, no smoke. Midnight blue, warm orange and white palette. No flags. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "공항(空港)의 항은 항구라는 뜻, 항구는 배가 드나드는 곳",
+   "url": "https://encykorea.aks.ac.kr/Article/E0004547",
+   "note": "한국민족문화대백과 '공항' 한자 풀이: 港 '뱃길 항, 항구 항'. 공항은 여객기·화물기의 이착륙이 가능한 비행장"
+  },
+  {
+   "claim": "공(空)에는 하늘이라는 뜻이 있다",
+   "url": "https://hangulhanja.com/en/hanja/空",
+   "note": "훈음은 '빌 공'. 뜻에 'Sky, space'가 있고 낱말로 공항(空港), 공중(空中)을 듦. '하늘 항구'는 두 뜻을 이어 푼 것"
+  },
+  {
+   "claim": "영어 airport 도 air 와 port 를 합친 말(참고)",
+   "url": "https://www.etymonline.com/de/word/airport",
+   "note": "air 와 port 의 합성어, 1919년부터 널리 쓰임"
+  },
+  {
+   "claim": "옛날 바다 건너에는 포장된 공항이 드물어 비행정이 물에 내렸다, 배를 닮았다",
+   "url": "https://www.smithsonianmag.com/blogs/air-space-museum/2024/08/26/luxury-liners-of-the-air/",
+   "note": "2차 대전 전에는 해외 목적지 대부분에 포장된 공항이 없었음. 비행정은 'essentially a hybrid between a ship and an airplane'"
+  },
+  {
+   "claim": "스페이스포트는 우주선을 쏘아 올리는 곳, 항구·공항에 빗댄 말",
+   "url": "https://en.wikipedia.org/wiki/Spaceport",
+   "note": "'a site for launching or receiving spacecraft', 'by analogy to a seaport for ships or an airport for aircraft'"
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "ep": 138,
+ "date": "2027-02-04",
+ "topic": "북극과 남극",
+ "field": "과학",
+ "cat": "땅",
+ "home": {
+  "f": "북극과 남극, 어디가 더 추울까?",
+  "q": "북극곰과 펭귄은 만날 수 있을까?",
+  "tag": "땅 · 북극과 남극"
+ },
+ "cover": {
+  "h": "북극과 남극,<br>어디가<br>더 추울까?",
+  "label": "바다 위 빙산"
+ },
+ "scenes": [
+  {
+   "k": "북극",
+   "h": "북극 얼음 밑에는<br>바다가 있다",
+   "b": "북극은 바다 위에 <em>얼음</em>이 얇게 떠 있는 곳이야. 얼음 밑 바닷물이 추위를 조금 누그러뜨려.",
+   "step": "들춰 보기",
+   "cap": "바다 위에 뜬 북극 얼음"
+  },
+  {
+   "k": "남극",
+   "h": "남극 얼음 밑에는<br>땅이 있다",
+   "b": "남극은 두꺼운 얼음이 덮인 높은 <em>땅</em>이야. 높이 올라갈수록 공기는 더 차가워지지.",
+   "step": "올라가기",
+   "cap": "높은 땅을 덮은 남극 얼음"
+  },
+  {
+   "k": "겨울 온도",
+   "h": "그래서 남극이<br>훨씬 더 춥다",
+   "b": "겨울 평균은 북극점이 영하 40도쯤이야. <em>남극점</em>은 영하 60도쯤이니까 남극이 더 추워!",
+   "step": "견줘 보기",
+   "cap": "꽁꽁 언 남극의 긴 밤"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "북극은 바다 위에<br>얼음이 떠 있다.",
+   "남극은 높은 땅 위에<br>얼음이 덮여 있다.",
+   "남극점의 겨울이<br>20도쯤 더 춥다."
+  ],
+  "words": [
+   [
+    "북극점",
+    "지구의 맨 북쪽 끝"
+   ],
+   [
+    "남극점",
+    "지구의 맨 남쪽 끝"
+   ],
+   [
+    "영하",
+    "물이 어는 0도보다<br>더 낮은 온도"
+   ]
+  ]
+ },
+ "end": {
+  "q": "북극곰과 펭귄은 만날 수 있을까?",
+  "a": "자연에서는 못 만나. 북극곰은 북극에 사는데, 북극엔 펭귄이 없거든.",
+  "h": "지구본에서<br>북극과 남극을<br>찾아봐.",
+  "btn": "답 보기"
+ },
+ "quiz": {
+  "q": "북극 얼음 밑에는 무엇이 있을까?",
+  "o": [
+   "바다",
+   "높은 산",
+   "넓은 들판"
+  ],
+  "at": 0,
+  "k": "바다"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single floating iceberg with a tall snowy peak above and a larger pale turquoise part below, faceted bright ice in white, mint and sky blue, centered, large, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Cutaway view of the Arctic: a thin layer of white floating sea ice on top with a few open cracks, and below it deep clear blue-green ocean water with two small silvery fish. Low golden sun. Teal, white and soft gold palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Cutaway view of Antarctica: a very thick dome of layered white and pale blue ice covering high brown rocky land and hidden mountains beneath, clearly rock under the ice, no water under it. Crisp lilac sky. White, ice-blue, lilac and warm brown palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. The high flat Antarctic ice plateau in the long winter night: endless wind-carved snow ridges glittering with frost under a starry sky with a soft green and violet aurora. No animals, no buildings. Emerald, violet and white palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A round simple planet Earth globe large in the center with snowy white caps at its top and bottom; one polar bear (four legs, cream fur) stands on the top ice cap, and one emperor penguin (two feet, two flippers, black and white with yellow neck patch) stands beside a small snow mound near the bottom ice cap, far apart from each other. Blue, cream and soft yellow palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "북극 얼음은 얇고 밑에 바다가 있다",
+   "url": "https://divediscover.whoi.edu/?p=5181",
+   "note": "'The Arctic's ice is relatively thin compared with Antarctica and it has water, not land, under it.'"
+  },
+  {
+   "claim": "얼음 밑 바다가 북극의 추위를 누그러뜨린다",
+   "url": "https://polardiscovery.whoi.edu/poles/weather.html",
+   "note": "얇은 얼음 밑의 바다가 기온을 누그러뜨린다고 설명. 남극은 거대한 땅덩이라 바다에서 열을 거의 못 받음"
+  },
+  {
+   "claim": "남극은 두꺼운 얼음이 덮인 높은 땅이다",
+   "url": "https://divediscover.whoi.edu/?p=5181",
+   "note": "수천 피트 얼음에 덮였고 평균 높이가 어느 대륙보다 높다고 함"
+  },
+  {
+   "claim": "높이 올라갈수록 공기가 차가워진다",
+   "url": "https://polardiscovery.whoi.edu/poles/weather.html",
+   "note": "1km 오를 때마다 약 6.5도씩 낮아진다고 함. 남극 평균 높이 2.3km"
+  },
+  {
+   "claim": "겨울 평균은 북극점 영하 40도, 남극점 영하 60도",
+   "url": "https://science.nasa.gov/kids/earth/which-pole-is-colder/",
+   "note": "NASA 표: 겨울 북극점 -40°C, 남극점 -60°C. 남극점이 여름·겨울 모두 더 추움. 차이 20도는 이 두 값을 뺀 것"
+  },
+  {
+   "claim": "북극곰은 북극에 살고 북극에는 펭귄이 없다",
+   "url": "https://www.nationalgeographic.com/animals/article/arctic-antarctica-wildlife-myths-explained",
+   "note": "'there are no penguins in the Arctic'. '못 만난다'는 사는 곳이 달라서 나온 말"
+  }
+ ]
+}

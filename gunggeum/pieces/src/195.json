@@ -1,0 +1,115 @@
+{
+ "ep": 195,
+ "date": "2027-02-01",
+ "topic": "베네치아",
+ "field": "국어",
+ "cat": "세계 이야기",
+ "home": {
+  "f": "베네치아는 어떻게 물에 서 있을까?",
+  "q": "베네치아에서는 구급차도 배일까?",
+  "tag": "세계 이야기 · 베네치아"
+ },
+ "cover": {
+  "h": "베네치아는<br>어떻게 물에<br>서 있을까?",
+  "label": "물 위의 집"
+ },
+ "scenes": [
+  {
+   "k": "얕은 바다",
+   "h": "안전한 섬을 찾아<br>사람들이 왔다",
+   "b": "천오백 년쯤 전, 사람들은 <em>안전한</em> 섬을 찾아왔어. 둘레 물이 얕아서 낯선 배는 들어오기 어려웠거든.",
+   "step": "섬 찾아보기",
+   "cap": "얕은 바다에 흩어진 작은 섬들"
+  },
+  {
+   "k": "나무 말뚝",
+   "h": "진흙 속에 나무를<br>빽빽이 박는다",
+   "b": "땅이 무른 진흙이라 나무 <em>말뚝</em>을 잔뜩 박았어. 리알토 다리 밑에만 만 사천 개쯤 있대.",
+   "step": "말뚝 박기",
+   "cap": "집을 떠받치는 나무 말뚝"
+  },
+  {
+   "k": "물속 나무",
+   "h": "물에 잠긴 나무는<br>잘 썩지 않는다",
+   "b": "물과 진흙 속에는 <em>산소</em>가 아주 적어. 그래서 나무 말뚝이 오래오래 버티며 도시를 받쳐 줘.",
+   "step": "물속 보기",
+   "cap": "물속에서 버티는 말뚝들"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "사람들은 안전한<br>섬을 찾아왔다.",
+   "무른 진흙에 나무<br>말뚝을 빽빽이 박았다.",
+   "산소가 적은 물속에서<br>말뚝이 오래 버틴다."
+  ],
+  "words": [
+   [
+    "말뚝",
+    "땅에 박아 세우는 기둥"
+   ],
+   [
+    "진흙",
+    "물기가 많아 질척한 흙"
+   ],
+   [
+    "산소",
+    "숨 쉴 때 꼭 필요한 기체"
+   ]
+  ]
+ },
+ "end": {
+  "q": "베네치아에서는 구급차도 배일까?",
+  "a": "응, 배야. 구급대원이 물길로 달려가. 쓰레기도 배로 실어 나른대.",
+  "h": "흙에 나뭇가지를<br>여러 개 꽂고<br>상자를 올려 봐.",
+  "btn": "답 보기"
+ },
+ "quiz": {
+  "q": "물속 말뚝이 잘 안 썩는 까닭은?",
+  "o": [
+   "산소가 아주 적어서",
+   "물이 아주 따뜻해서",
+   "물고기가 지켜 줘서"
+  ],
+  "at": 2,
+  "k": "산소"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single narrow Venetian canal house with coral-pink plaster, pointed-arch white stone windows, green shutters and terracotta tile roof, standing on a compact patch of turquoise water with one small empty black gondola moored at its door, compact silhouette with crisp edges, centered, large, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Bird's-eye view of a calm shallow turquoise lagoon scattered with many small low green marshy islands with reeds, a few tiny thatched wooden huts on the largest island in the middle, two small empty wooden rowing boats at its shore, white egrets wading. Golden morning light, sage, turquoise and gold palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Cutaway side view: a coral-pink Venetian canal house with pointed-arch white windows and green shutters stands on a flat white stone base at the waterline; below the base a dense row of many thick vertical brown wooden piles packed side by side, driven deep into soft brown mud, tips resting in a firmer pale clay layer. Turquoise water beside the house. Warm brown, coral and turquoise palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Underwater close view in quiet blue-green water: several thick old brown wooden piles standing upright in soft mud, strong and whole, holding up a white stone slab above, small silver fish swimming between them, gentle moonbeams slanting down. Deep teal, brown and silver palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A Venetian canal at golden evening: in the foreground a small plain bright-orange and white rescue motorboat with a blue lamp on its roof, empty, completely blank without markings; behind it a wooden cargo boat; pastel canal houses on both sides and a small arched white stone bridge. Apricot, orange and teal palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "천오백 년쯤 전(5~6세기) 사람들이 석호의 섬으로 피해 왔다",
+   "url": "https://festival.si.edu/2002/the-silk-road/venice-geography-and-history/smithsonian",
+   "note": "스미스소니언: 5~6세기 피난민이 'took refuge in the many islands situated in the marshy lagoon'. 원고에서는 까닭(침입)을 '안전한 섬을 찾아'로만 씀"
+  },
+  {
+   "claim": "물이 얕아 낯선 배가 들어오기 어려웠다",
+   "url": "https://festival.si.edu/2002/the-silk-road/venice-geography-and-history/smithsonian",
+   "note": "'The lagoon provided an ideal refuge because it is shallow, and boats unfamiliar with the channels will run aground.'"
+  },
+  {
+   "claim": "무른 진흙에 나무 말뚝을 박았다",
+   "url": "https://www.idealista.it/en/news/lifestyle-in-italy/2025/03/25/214370-how-venice-was-built-the-italian-masterpiece-of-lagoon-engineering",
+   "note": "'driving thousands of wooden piles into the lagoon bed until they reached a compact layer.'"
+  },
+  {
+   "claim": "리알토 다리 밑에만 말뚝이 만 사천 개쯤 있다",
+   "url": "https://www.aol.com/venice-isn-t-floating-city-201241303.html",
+   "note": "'Under the Rialto Bridge alone, records indicate approximately 14,000'"
+  },
+  {
+   "claim": "물과 진흙 속에는 산소가 적어 말뚝이 잘 썩지 않는다",
+   "url": "https://www.idealista.it/en/news/lifestyle-in-italy/2025/03/25/214370-how-venice-was-built-the-italian-masterpiece-of-lagoon-engineering",
+   "note": "'do not rot when submerged in an anaerobic environment' / 'the lagoon's muddy seabed, where oxygen is scarce'"
+  },
+  {
+   "claim": "구급대원은 물길로 다니고 쓰레기도 배로 나른다",
+   "url": "https://www.deccanherald.com/dhie/social-studies/2026/07/30/how-venice-gets-its-groceries-by-boat",
+   "note": "'Emergency medical teams travel through canals instead of streets.' 'Garbage collection also happens by boat.'"
+  }
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "ep": 130,
+ "date": "2027-01-27",
+ "topic": "골골 소리",
+ "field": "과학",
+ "cat": "동물",
+ "home": {
+  "f": "고양이는 왜 골골거릴까?",
+  "q": "사자도 골골거릴까?",
+  "tag": "동물 · 골골 소리"
+ },
+ "cover": {
+  "h": "고양이는<br>왜<br>골골거릴까?",
+  "label": "눈 감은 고양이"
+ },
+ "scenes": [
+  {
+   "k": "목소리 집",
+   "h": "골골 소리는<br>목에서 난다",
+   "b": "목 속 <em>성대</em>가 부르르 떨리면 골골 소리가 나. 1초에 스무 번 넘게 떨린대!",
+   "step": "귀 대 보기",
+   "cap": "쿠션에서 골골거리는 고양이"
+  },
+  {
+   "k": "숨소리",
+   "h": "숨을 쉬는 내내<br>골골거린다",
+   "b": "고양이는 숨을 <em>들이쉴</em> 때도, 내쉴 때도 골골거려. 그래서 소리가 길게 이어져.",
+   "step": "숨 쉬기",
+   "cap": "길게 이어지는 골골 소리"
+  },
+  {
+   "k": "골골 까닭",
+   "h": "좋을 때도 떨릴 때도<br>골골거린다",
+   "b": "편안하고 기분 좋을 때 골골거려. 낯설고 떨릴 때 <em>마음</em>을 달래려고 그러기도 한대.",
+   "step": "엿보기",
+   "cap": "상자에서 마음을 달래는 고양이"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "골골 소리는 목 속<br>성대가 떨려서 난다.",
+   "들이쉴 때도 내쉴 때도<br>골골거린다.",
+   "기분 좋을 때도, 마음을<br>달랠 때도 골골거린다."
+  ],
+  "words": [
+   [
+    "성대",
+    "목 속에서 떨리며<br>소리를 내는 곳"
+   ],
+   [
+    "골골",
+    "고양이가 목에서<br>내는 낮은 소리"
+   ],
+   [
+    "달래다",
+    "마음을 편안하게<br>가라앉히다"
+   ]
+  ]
+ },
+ "end": {
+  "q": "사자도 골골거릴까?",
+  "a": "사자는 크게 으르렁거리지만 골골거리지는 못해. 치타는 골골거릴 수 있대!",
+  "h": "목에 손을 대고<br>‘음~’ 하며<br>떨림을 느껴 봐.",
+  "btn": "답 보기"
+ },
+ "quiz": {
+  "q": "골골 소리는 어디에서 날까?",
+  "o": [
+   "목 속 성대",
+   "꼬리 끝",
+   "발바닥"
+  ],
+  "at": 0,
+  "k": "성대"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single fluffy silver-grey tabby cat with a white chest and white paws, curled in a cozy loaf pose, eyes gently closed, natural small closed cat mouth, tail wrapped around its body, centered, large, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no outline around the picture, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. The same silver-grey tabby cat with a white chest and white paws as the reference, large, resting on a round mustard-yellow cushion, head raised and eyes closed, with soft golden ripples of light spreading in gentle rings from its throat. Gold, silver-grey and plum palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no logos. (표지 그림을 referenceImages로 줌)",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no outline around the picture, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. The same silver-grey tabby cat with a white chest and white paws as the reference, large, asleep on its side on a wide window sill beside a potted fern, its fluffy chest rounded with breath, one long smooth ribbon of soft turquoise light flowing in a continuous wave past its nose and chest, moonlit window behind. Turquoise, silver and leaf green palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no logos. (표지 그림을 referenceImages로 줌)",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no outline around the picture, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. The same silver-grey tabby cat with a white chest and white paws as the reference, large, sitting tucked inside an open cardboard box lined with a soft coral blanket, only its head, chest and two front paws visible, ears slightly lowered, round eyes looking up shyly, a warm lamp glowing beside the box. Plain box without any marks. Coral, warm brown and silver palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no logos. (표지 그림을 referenceImages로 줌)",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no outline around the picture, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A slender spotted cheetah with black tear lines lying relaxed in golden savanna grass in the foreground, large, eyes half closed, mouth closed; farther behind on a flat rock a maned lion stands with head lifted, roaring softly. Sunset orange and gold palette, no blood, calm. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no logos."
+ },
+ "src": [
+  {
+   "claim": "골골 소리는 목 속 후두(성대)에서 난다",
+   "url": "https://medienportal.univie.ac.at/en/media/recent-press-releases/detailansicht-en/artikel/cats-purr-differently-than-previously-thought",
+   "note": "'Their sound is generated in the cat's larynx or \"voice box\"'. 성대 속 특별한 'pad'가 낮은 소리를 내게 하는 것 같다고 함. 정확한 원리는 아직 연구 중(스미스소니언)"
+  },
+  {
+   "claim": "1초에 스무 번 넘게 떨린다(20~30헤르츠)",
+   "url": "https://cfa.org/cat-talk/the-how-and-why-of-cats-purrs/",
+   "note": "'A cat's purr measures in on the low end of the tonal range, at 20-30 hertz.' 스미스소니언: 25~30헤르츠"
+  },
+  {
+   "claim": "들이쉴 때도 내쉴 때도 골골 소리가 난다",
+   "url": "https://cfa.org/cat-talk/the-how-and-why-of-cats-purrs/",
+   "note": "'It also allows the purr sound to form on both the inhale AND the exhale.'"
+  },
+  {
+   "claim": "편안하고 기분 좋을 때 골골거린다",
+   "url": "https://cfa.org/cat-talk/the-how-and-why-of-cats-purrs/",
+   "note": "'The most obvious is that cats purr when they are relaxed and happy.'"
+  },
+  {
+   "claim": "낯설고 떨릴 때 스스로 마음을 달래려고 골골거리는 것으로 본다",
+   "url": "https://cfa.org/cat-talk/the-how-and-why-of-cats-purrs/",
+   "note": "'cats also purr in stressful situations, such as during an examination.' 'Purring is also thought of as a way that cats self-calm in stressful situations.'"
+  },
+  {
+   "claim": "사자는 으르렁거리고 골골거리지는 못한다",
+   "url": "https://www.discoverwildlife.com/animal-facts/mammals/why-do-only-big-cats-roar",
+   "note": "'There are four big cats that can roar: lion, tiger, leopard and jaguar' 'Big cats don't purr' 판테라도 사자 등의 몸 구조가 'prevents true purring'이라 함"
+  },
+  {
+   "claim": "치타는 골골거릴 수 있다",
+   "url": "https://www.panthera.org/blog-post/which-big-cats-purr",
+   "note": "'Cheetahs have a fully ossified hyoid bone that allows them to purr during both inhalation and exhalation.'"
+  }
+ ]
+}

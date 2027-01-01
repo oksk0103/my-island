@@ -1,0 +1,105 @@
+{
+ "ep": 145,
+ "date": "2027-02-11",
+ "topic": "돌고래 잠",
+ "field": "과학",
+ "cat": "동물",
+ "home": {
+  "f": "돌고래는 물속에서 어떻게 잘까?",
+  "q": "한쪽 눈을 뜨고 자는 새도 있을까?",
+  "tag": "동물 · 돌고래 잠"
+ },
+ "cover": {
+  "h": "돌고래는<br>물속에서<br>어떻게 잘까?",
+  "label": "헤엄치는 돌고래"
+ },
+ "scenes": [
+  {
+   "k": "숨쉬기",
+   "h": "돌고래는 자면서도<br>숨을 챙겨야 한다",
+   "b": "돌고래는 몇 분마다 <em>물</em> 위로 올라와 숨 쉬어. 숨을 스스로 챙겨야 해서 푹 못 자.",
+   "step": "물 위로 가기",
+   "cap": "숨 쉬러 올라온 돌고래"
+  },
+  {
+   "k": "반쪽 잠",
+   "h": "뇌가 반쪽씩<br>번갈아 잔다",
+   "b": "그래서 돌고래는 <em>뇌</em>를 반쪽만 재워. 나머지 반쪽은 깨어서 숨 쉴 때를 챙겨.",
+   "step": "잠 재우기",
+   "cap": "반쪽은 쉬고 반쪽은 깬 모습"
+  },
+  {
+   "k": "한쪽 눈",
+   "h": "한쪽 눈은<br>뜨고 잔다",
+   "b": "잘 때 <em>한쪽</em> 눈만 감아. 두 시간쯤 지나면 자는 쪽과 깨어 있는 쪽을 바꿔.",
+   "step": "눈 보기",
+   "cap": "한쪽 눈을 감은 돌고래"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "돌고래는 자면서도<br>스스로 숨을 챙긴다.",
+   "뇌를 반쪽씩<br>번갈아 재운다.",
+   "한쪽 눈만 감고 자다가<br>쪽을 바꾼다."
+  ],
+  "words": [
+   [
+    "뇌",
+    "머릿속에서 몸을<br>움직이게 하는 곳"
+   ],
+   [
+    "번갈아",
+    "차례를 바꾸어 가며"
+   ],
+   [
+    "챙기다",
+    "잊지 않고 살피다"
+   ]
+  ]
+ },
+ "end": {
+  "q": "한쪽 눈을 뜨고 자는 새도 있을까?",
+  "a": "청둥오리가 그래. 줄 맨 끝에서 자는 오리는 바깥쪽 눈을 뜨고 둘레를 살펴.",
+  "h": "한쪽 눈만 감고<br>방 안을<br>둘러봐.",
+  "btn": "답 보기"
+ },
+ "quiz": {
+  "q": "돌고래는 잘 때 뇌를 어떻게 할까?",
+  "o": [
+   "반쪽만 재운다",
+   "모두 재운다",
+   "조금도 안 재운다"
+  ],
+  "at": 1,
+  "k": "반쪽만"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single sleek grey bottlenose dolphin with a pale cream belly, short rounded beak with closed natural mouth, one curved back fin, two smooth paddle flippers and a flat horizontal tail, whole body in side view, gently curved as it swims, centered, large, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A sleek grey bottlenose dolphin with a pale cream belly, short rounded beak with closed natural mouth, one curved back fin, two smooth paddle flippers and a flat horizontal tail, large in the centre, rising at the surface of a moonlit sea, back and blowhole just above the water, a small fine spray from the blowhole. Silver and turquoise palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A sleek grey bottlenose dolphin with a pale cream belly, short rounded beak with closed natural mouth, one curved back fin, two smooth paddle flippers and a flat horizontal tail, large, whole body in side view, floating quietly underwater; inside its head a small simple rounded glow in two halves, one half dim sleepy violet and the other half bright warm gold. Violet, gold and teal palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Close view of the head of a sleek grey bottlenose dolphin with a pale cream belly, short rounded beak with closed natural mouth, one curved back fin, two smooth paddle flippers and a flat horizontal tail, floating calmly just under the surface at night, the eye on the side we see gently closed, soft moonbeams coming through the water. Deep teal and silver palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Exactly four mallard ducks resting side by side in a row on a log by a moonlit pond, heads tucked low; the duck at the right end has its eye open, the others have eyes closed. Green, chestnut and blue palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "몇 분마다 숨을 쉬어야 하고 숨을 스스로 챙긴다",
+   "url": "https://utmsi.utexas.edu/science-and-the-sea/radio-program/sleeping-dolphins/",
+   "note": "텍사스대 해양연구소: 'consciously control each breath, even while they sleep'. 'Since they have to breathe every few minutes, they can't just nod off the way people do.'"
+  },
+  {
+   "claim": "뇌 반쪽만 자고 나머지는 깨어 있다",
+   "url": "https://www.scientificamerican.com/article/how-do-whales-and-dolphin/",
+   "note": "'the bottlenose dolphin shuts down only half of its brain, along with the opposite eye.' 'The other half of the brain stays awake at a low level of alertness.' 큰돌고래를 두고 한 설명"
+  },
+  {
+   "claim": "한쪽 눈을 감고, 두 시간쯤 뒤 쪽을 바꾼다",
+   "url": "https://www.scientificamerican.com/article/how-do-whales-and-dolphin/",
+   "note": "'After approximately two hours, the animal will reverse this process.'"
+  },
+  {
+   "claim": "줄 끝의 청둥오리는 바깥쪽 눈을 뜨고 잔다",
+   "url": "https://www.gi.alaska.edu/alaska-science-forum/bird-brains-stay-alert-while-ducks-sleep",
+   "note": "알래스카대: 'birds stationed at ends of a line kept their outside eyes open 86 percent of the time.' 'one hemisphere of the mallard's brain is awake while the other is sleeping'"
+  }
+ ]
+}

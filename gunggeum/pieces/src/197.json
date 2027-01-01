@@ -1,0 +1,110 @@
+{
+ "ep": 197,
+ "date": "2027-02-03",
+ "topic": "도깨비방망이",
+ "field": "국어",
+ "cat": "옛이야기",
+ "home": {
+  "f": "도깨비는 왜 깜짝 놀랐을까?",
+  "q": "개암은 요즘 어디에 들어 있을까?",
+  "tag": "옛이야기 · 도깨비방망이"
+ },
+ "cover": {
+  "h": "도깨비는<br>왜 깜짝<br>놀랐을까?",
+  "label": "도깨비방망이"
+ },
+ "scenes": [
+  {
+   "k": "개암",
+   "h": "나무꾼이 산에서<br>개암을 줍는다",
+   "b": "옛날에 나무꾼이 산에서 <em>개암</em>을 주웠대. 개암은 땅콩처럼 고소한 갈색 열매야.",
+   "step": "개암 줍기",
+   "cap": "산길에 떨어진 개암"
+  },
+  {
+   "k": "빈집",
+   "h": "도깨비가 방망이를<br>뚝딱 두드린다",
+   "b": "날이 저물어 빈집에 묵는데 도깨비들이 왔어. <em>방망이</em>를 뚝딱하면 갖고 싶은 게 나왔대!",
+   "step": "두드려 보기",
+   "cap": "뚝딱, 보물이 나온 빈집"
+  },
+  {
+   "k": "딱 소리",
+   "h": "‘딱’ 소리에<br>도깨비가 달아난다",
+   "b": "숨은 나무꾼이 개암을 깨물자 <em>딱!</em> 도깨비들은 놀라서 방망이도 두고 달아났대.",
+   "step": "깨물어 보기",
+   "cap": "방망이만 남은 빈집"
+  }
+ ],
+ "sum": {
+  "lines": [
+   "나무꾼이 산에서<br>개암을 주웠다.",
+   "도깨비방망이를 치면<br>갖고 싶은 게 나왔다.",
+   "개암 깨무는 소리에<br>도깨비가 달아났다."
+  ],
+  "words": [
+   [
+    "개암",
+    "개암나무에 열리는<br>고소한 열매"
+   ],
+   [
+    "나무꾼",
+    "산에서 땔나무를<br>하는 사람"
+   ],
+   [
+    "묵다",
+    "어떤 곳에서 하룻밤 지내다"
+   ]
+  ]
+ },
+ "end": {
+  "q": "개암은 요즘 어디에 들어 있을까?",
+  "a": "초콜릿에 든 헤이즐넛이 개암의 가까운 친척이야. 유럽개암나무의 열매거든.",
+  "h": "연필을 살살<br>뚝딱 두드리고<br>소원을 말해 봐.",
+  "btn": "답 보기"
+ },
+ "quiz": {
+  "q": "도깨비들이 두고 간 것은 무엇일까?",
+  "o": [
+   "방망이",
+   "감투",
+   "항아리"
+  ],
+  "at": 2,
+  "k": "방망이"
+ },
+ "art": {
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single magical Korean folktale wooden club, thick rounded chestnut-brown wood with smooth knobs and a golden glow, a red cord tied around its handle, with three round brown hazelnuts in leafy green husks beside its base, compact, centered, large, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. An autumn mountain path: several round brown hazelnuts, each half wrapped in a ragged leafy green husk, large in the foreground on golden fallen leaves, a hazel bush with round toothed leaves beside them, an empty wooden Korean back-carrier frame loaded with firewood resting against a tree. Amber, brown and olive palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Inside an old empty Korean thatched house at night with wooden beams and paper doors: a thick chestnut-brown wooden club with smooth knobs and a red cord floats tilted in mid-air, golden sparkles bursting around it, and below it on the floor a heap of treasures: rolls of colourful silk, a heaped bowl of rice, round rice cakes, shining gold beads. Gold, plum and teal palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Inside the same old empty Korean thatched house: on the wooden floor lies a thick chestnut-brown wooden club with smooth knobs and a red cord, still glowing softly, dropped alone in the centre; next to it one large hazelnut cracked neatly in two halves showing its cream kernel; the wooden door stands wide open to a blue moonlit night with swirling leaves and three small blue will-o'-the-wisp lights flying far away. Moonlit blue, gold and brown palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A cozy table still life: a wooden bowl of round brown hazelnuts, a few cracked open showing cream kernels, beside plain unwrapped squares of milk chocolate with whole hazelnuts in them, a small green hazel branch with leaves. Chocolate brown, cream and green palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+ },
+ "src": [
+  {
+   "claim": "착한 사람이 산에서 나무를 하다 개암을 주웠다",
+   "url": "https://encykorea.aks.ac.kr/Article/E0015530",
+   "note": "'도깨비방망이 설화' 줄거리: 산에서 나무를 하다 개암을 주워 부모와 자기 몫으로 나눠 넣음"
+  },
+  {
+   "claim": "개암은 땅콩·호두처럼 고소한 갈색 열매다",
+   "url": "https://encykorea.aks.ac.kr/Article/E0001689",
+   "note": "'땅콩이나 호두의 맛처럼 고소하여', '둥근 모양 견과가 갈색으로 성숙한다'"
+  },
+  {
+   "claim": "빈집에 묵는데 도깨비들이 방망이로 갖고 싶은 것을 나오게 했다",
+   "url": "https://dh.aks.ac.kr/Edu/wiki/index.php/도깨비_방망이_속의_도깨비",
+   "note": "'방망이를 뚝딱거려서 갖고 싶은 것들을 모두 나오게 하였다'"
+  },
+  {
+   "claim": "개암을 깨무는 딱 소리에 놀라 방망이를 버리고 달아났다",
+   "url": "https://dh.aks.ac.kr/Edu/wiki/index.php/도깨비_방망이_속의_도깨비",
+   "note": "'개암을 하나 딱하고 깨물자', '그 소리에 놀라서 방망이를 버리고 도망쳤으므로'. 뒤에 욕심쟁이가 매를 맞는 대목은 빼고 씀"
+  },
+  {
+   "claim": "초콜릿에 든 헤이즐넛은 유럽개암나무의 열매다",
+   "url": "https://m.seoul.co.kr/news/2023/08/23/20230823025003",
+   "note": "'커피, 초콜릿, 버터 등에 들어가는 헤이즐넛은 … 유럽개암나무라는 종의 열매로 만들기 때문이다.'"
+  }
+ ]
+}
