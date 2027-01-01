@@ -6,7 +6,7 @@
  "cat": "곤충",
  "home": {
   "f": "개미는 왜 한 줄로 걸어갈까?",
-  "q": "먹이가 떨어지면 냄새길은 어떻게 될까?",
+  "q": "먹이가 다 없어지면 냄새길은 어떻게 될까?",
   "tag": "곤충 · 개미 냄새길"
  },
  "cover": {
@@ -58,7 +58,7 @@
   ]
  },
  "end": {
-  "q": "먹이가 떨어지면 냄새길은 어떻게 될까?",
+  "q": "먹이가 다 없어지면 냄새길은 어떻게 될까?",
   "a": "개미들이 더는 냄새를 묻히지 않아. 그래서 냄새길이 차츰 사라져.",
   "h": "개미 줄을<br>만나면 눈으로<br>따라가 봐.",
   "btn": "답 보기"
@@ -107,7 +107,7 @@
    "note": "'as more ants follow the path to food, pheromones become more concentrated along the path'"
   },
   {
-   "claim": "먹이가 떨어지면 냄새를 더 묻히지 않아 길이 차츰 사라진다",
+   "claim": "먹이가 다 없어지면 냄새를 더 묻히지 않아 길이 차츰 사라진다",
    "url": "https://www.uky.edu/Ag/Entomology/ythfacts/allyr/ants.htm",
    "note": "'When all the food is gone, the workers no longer secrete trail pheromone and eventually the trail fades away.'"
   }

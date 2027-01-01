@@ -17,14 +17,14 @@
   {
    "k": "호주",
    "h": "호주 국기에는<br>남십자성이 있다",
-   "b": "호주 국기의 별 다섯은 남쪽 하늘의 <em>남십자성</em>이야. 옛 뱃사람들의 길잡이였대.",
+   "b": "호주 국기 오른쪽의 별 다섯은 남쪽 하늘의 <em>남십자성</em>이야. 옛 뱃사람들의 길잡이였대.",
    "step": "별 찾기",
    "cap": "바다 위에 뜬 남십자성"
   },
   {
    "k": "브라질",
    "h": "브라질 국기에는<br>진짜 하늘이 있다",
-   "b": "별 스물일곱 개를 <em>리우데자네이루</em> 하늘에 있던 자리대로 놓았어. 주마다 별이 하나씩이야.",
+   "b": "별 스물일곱 개는 브라질 도시 <em>리우데자네이루</em>의 하늘을 본떴어. 주마다 별이 하나씩이야.",
    "step": "하늘 보기",
    "cap": "리우데자네이루의 별 하늘"
   },
@@ -74,10 +74,10 @@
   "k": "젊은 나라"
  },
  "art": {
-  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single big glowing golden crescent moon, thin and smooth, with five small warm-white five-pointed stars floating close beside it in a loose cluster, no face on the moon, centered, large, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
+  "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single big glowing golden crescent moon, thin and smooth, its curved bright edge on the right side and its horns pointing left, with five small warm-white five-pointed stars floating close beside it in a loose cluster, no face on the moon, centered, large, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
   "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A calm southern sea at night with an old wooden sailing ship with cream sails seen from the side, and high above it the Southern Cross: exactly four large bright white stars forming a tall upright kite-like cross, plus one small fainter star just beside the lower right of the cross centre; only tiny dim dust stars elsewhere. Deep teal, silver and cream palette. No lines between stars. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
   "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. The bay of Rio de Janeiro at night: the tall smooth rounded Sugarloaf Mountain rising from the water, dark green forested hills, palm trees on a curved beach, warm tiny town lights along the shore, and a huge sky full of sparkling stars of many sizes. Emerald green, golden yellow and deep blue palette. No statue, no buildings with signs. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
-  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A thin glowing crescent moon low over a warm tropical sea at rosy dusk, with young green shoots and a small slender palm tree growing on a little island in the front, lanterns on a small wooden boat, pink orchids blooming. Coral red, rose and cream palette. No face on the moon. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A thin glowing crescent moon (curved bright edge on the right side, horns pointing left) low over a warm tropical sea at rosy dusk, with young green shoots and a small slender palm tree growing on a little island in the front, lanterns on a small wooden boat, pink orchids blooming. Coral red, rose and cream palette. No face on the moon. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
   "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A huge round golden full moon over the Pacific islands of Palau: small mushroom-shaped green limestone islets in calm clear sky-blue water, one empty carved wooden canoe resting on the moonlit water. Sky blue, gold and deep green palette. No face on the moon. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
  },
  "src": [
@@ -100,6 +100,11 @@
    "claim": "팔라우 국기의 노란 원은 보름달",
    "url": "https://en.wikipedia.org/wiki/Flag_of_Palau",
    "note": "'represents the full moon'. crwflags.com 도 원이 달이라고 함"
+  },
+  {
+   "claim": "브라질 국기의 별은 리우데자네이루 하늘을 본뜬 것이다",
+   "url": "https://en.wikipedia.org/wiki/Flag_of_Brazil",
+   "note": "1889년 11월 15일 아침 리우 하늘을 하늘 바깥에서 본 모습이라 실제와 좌우가 뒤집힘. 그래서 '있던 자리대로' 대신 '본떴어'로 씀. 별 27개는 주와 연방구(수도)를 뜻함"
   }
  ]
 }

@@ -17,7 +17,7 @@
   {
    "k": "털 한 가닥",
    "h": "양털 한 가닥은<br>꼬불꼬불하다",
-   "b": "양털은 한 가닥 한 가닥이 <em>물결</em>처럼 굽어 있어. 그래서 만지면 폭신하고 통통 튀어.",
+   "b": "양털은 한 가닥 한 가닥이 <em>물결</em>처럼 굽어 있어. 그래서 만지면 폭신하고, 눌러도 다시 부풀어.",
    "step": "털 들여다보기",
    "cap": "물결처럼 굽은 양털 가닥"
   },
@@ -82,7 +82,7 @@
  },
  "src": [
   {
-   "claim": "양털 가닥은 꼬불꼬불해서 폭신하고 통통 튄다",
+   "claim": "양털 가닥은 꼬불꼬불해서 폭신하고 눌러도 다시 부푼다(springy)",
    "url": "https://www.sciencelearn.org.nz/resources/875-wool-fibre-properties",
    "note": "'The crimp in wool fibres makes it soft and springy to touch.' 위키백과 Wool: crimp는 'the strong natural wave present in each wool fiber'"
   },

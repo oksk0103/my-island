@@ -16,7 +16,7 @@
  "scenes": [
   {
    "k": "인도",
-   "h": "인도 요리는<br>이름이 저마다다",
+   "h": "인도 요리는<br>이름이 다 다르다",
    "b": "카레의 고향은 인도야. 그런데 인도에선 요리마다 <em>향신료</em>도 이름도 달라.",
    "step": "향 맡아 보기",
    "cap": "색색의 인도 향신료"
@@ -64,7 +64,7 @@
   "btn": "답 보기"
  },
  "quiz": {
-  "q": "카레는 어느 나라들을 거쳐 왔을까?",
+  "q": "우리나라에 온 카레가 거친 세 나라는?",
   "o": [
    "인도, 영국, 일본",
    "미국, 호주, 브라질",
@@ -88,8 +88,8 @@
   },
   {
    "claim": "요리마다 향신료를 다르게 쓴다",
-   "url": "https://atlasobscura.com/articles/what-is-curry-powder",
-   "note": "요리마다 향신료를 새로 갈아 썼다고 함. 마두르 재프리: 인도 사람은 카레가루를 쓰지 않는다"
+   "url": "https://www.foodnetwork.com/how-to/packages/food-network-essentials/what-is-curry",
+   "note": "같은 염소 요리도 벵골에서 만들면 'the spices are totally different'이고 이름도 다르다고 함(로간 조시 / 고샤 망쇼)"
   },
   {
    "claim": "영국에서 향신료를 섞은 카레가루를 만들어 팔았다",
@@ -114,7 +114,12 @@
   {
    "claim": "카레가 노란 것은 강황 때문, 강황은 땅속줄기",
    "url": "https://fieldreport.caes.uga.edu/publications/C1371/",
-   "note": "노란색은 커큐민에서 나옴, 쓰는 부분은 땅속에서 자라는 줄기(rhizome). scroll.in: 카레가루는 'turmeric-heavy blend'"
+   "note": "노란색은 강황의 커큐민에서 나옴, 쓰는 부분은 땅속에서 자라는 줄기(rhizome). foodnetwork.com 도 강황이 카레가루의 노란빛을 낸다고 함"
+  },
+  {
+   "claim": "영국 사람들이 인도 맛을 쉽게 내려고 향신료를 미리 섞었다",
+   "url": "https://www.foodnetwork.com/how-to/packages/food-network-essentials/what-is-curry",
+   "note": "'Curry powder is a British invention of convenience'"
   }
  ]
 }

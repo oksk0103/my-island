@@ -31,7 +31,7 @@
   {
    "k": "풍차 나라",
    "h": "퍼낸 물은<br>강으로 나간다",
-   "b": "퍼낸 물은 강으로 보내. 물을 빼 만든 땅이 <em>폴더</em>야. 1600년대엔 풍차가 9천 채쯤이나 있었대!",
+   "b": "퍼낸 물은 강으로 보내. 물을 빼 만든 땅이 <em>폴더</em>야. 1850년쯤엔 풍차가 9천 채나 있었대!",
    "step": "강으로 보내기",
    "cap": "물길 따라 늘어선 풍차"
   }
@@ -59,7 +59,7 @@
  },
  "end": {
   "q": "멈춘 풍차도 말을 할 수 있을까?",
-  "a": "날개를 멈춘 모양으로 소식을 알렸어. 아기가 태어난 기쁜 날도 알렸지.",
+  "a": "날개를 멈춘 모양으로 소식을 알리기도 했어. 아기가 태어난 기쁜 날도 알렸지.",
   "h": "바람개비를<br>접어서<br>후 불어 봐.",
   "btn": "답 보기"
  },
@@ -97,9 +97,9 @@
    "note": "'use wind power to move water from the polders to the basins', 나무 풍차는 scoop wheel로 아래 물길에서 위 물길로 올림"
   },
   {
-   "claim": "1600년대에 풍차가 9천 채쯤 있었다",
-   "url": "https://www.dutchnews.nl/2018/05/10-things-you-should-know-about-dutch-windmills",
-   "note": "'some nine thousand dotted the landscape in the 17th century.' 물 푸는 풍차만이 아니라 방앗간 풍차까지 더한 수"
+   "claim": "1850년쯤 풍차가 9천 채 있었다",
+   "url": "https://solar.lowtechmagazine.com/2009/10/history-of-industrial-windmills.html",
+   "note": "1750년 6천~8천 채, 1850년 9천 채. iamexpat.nl도 19세기에 9천 채쯤이라고 함. dutchnews.nl은 17세기에 9천 채라고 하나 더 자세한 이 자료를 따름. 물 푸는 풍차만이 아니라 방앗간 풍차까지 더한 수"
   },
   {
    "claim": "날개를 멈춘 모양으로 결혼·아기 탄생 같은 소식을 알렸다",

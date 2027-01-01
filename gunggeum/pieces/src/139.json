@@ -31,7 +31,7 @@
   {
    "k": "하루 종일",
    "h": "사람 심장은 하루에<br>10만 번쯤 뛴다",
-   "b": "사람 심장은 쉴 때 1분에 70번쯤 뛰어. 밤낮으로 쿵쿵, 하루를 모으면 <em>10만</em> 번쯤이야!",
+   "b": "어른 심장은 쉴 때 1분에 70번쯤 뛰어. 밤낮으로 쿵쿵, 하루를 모으면 <em>10만</em> 번쯤이야!",
    "step": "모아 보기",
    "cap": "하루치 쿵쿵을 구슬로 모으면"
   }
@@ -92,9 +92,9 @@
    "note": "코끼리 '30 times a minute', 생쥐는 1분에 700번까지. NWF 블로그도 아시아코끼리 쉴 때 약 30번"
   },
   {
-   "claim": "사람 심장은 쉴 때 1분에 70번쯤, 하루 10만 번쯤 뛴다",
+   "claim": "어른 심장은 쉴 때 1분에 70번쯤, 하루 10만 번쯤 뛴다",
    "url": "https://blog.nwf.org/2011/02/valentines-day-some-animals-really-have-heart/",
-   "note": "'beats around 72 times a minute when at rest', 'that's 100,000 times a day'. 72×60×24=103,680. 아이는 조금 더 빠를 수 있음(프런티어스 키즈: children often have slightly higher rates)"
+   "note": "'beats around 72 times a minute when at rest', 'that's 100,000 times a day'. 72×60×24=103,680. 아이는 조금 더 빠를 수 있어 본문은 '어른 심장'으로 씀(미국 NCBI NBK593193 표: 6~12살 70~100, 어른 60~100. 프런티어스 키즈: children often have slightly higher rates)"
   },
   {
    "claim": "움직이면 근육에 산소가 더 필요해 심장이 빨리 뛴다",

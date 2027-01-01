@@ -8,7 +8,7 @@ EPX[141]={...{"day": "2월 7일", "topic": "양털", "cat": "동물", "field": "
    tx(S,1120,712,"복슬복슬 양",'v22m','middle');
    let on=false;return ()=>{if(on||calm())return;on=true;loop(S,t=>P.setAttribute('transform',`translate(0,${(4*Math.sin(t*.6)).toFixed(1)})`));};}},
  scenes:[
-  {...{"k": "털 한 가닥", "h": "양털 한 가닥은<br>꼬불꼬불하다", "b": "양털은 한 가닥 한 가닥이 <em>물결</em>처럼 굽어 있어. 그래서 만지면 폭신하고 통통 튀어.", "steps": ["털 들여다보기"]},
+  {...{"k": "털 한 가닥", "h": "양털 한 가닥은<br>꼬불꼬불하다", "b": "양털은 한 가닥 한 가닥이 <em>물결</em>처럼 굽어 있어. 그래서 만지면 폭신하고, 눌러도 다시 부풀어.", "steps": ["털 들여다보기"]},
    draw(S){const W=810,H=540,X=667,Y=112,im=P141(S,'art/141-s0.webp',X,Y,W,H,'m141a',.3);
     const g=grp(S,0);tx(g,X+W/2,Y+H+50,"물결처럼 굽은 양털 가닥",'v28','middle');
     return ()=>U141(im,()=>show(g));}},

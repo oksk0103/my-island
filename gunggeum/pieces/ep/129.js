@@ -8,7 +8,7 @@ EPX[129]={...{"day": "1월 26일", "topic": "방귀", "cat": "우리 몸", "fiel
    tx(S,1120,712,"깜짝 놀란 강아지",'v22m','middle');
    let on=false;return ()=>{if(on||calm())return;on=true;loop(S,t=>P.setAttribute('transform',`translate(0,${(4*Math.sin(t*.6)).toFixed(1)})`));};}},
  scenes:[
-  {...{"k": "삼킨 공기", "h": "먹고 마실 때<br>공기도 삼킨다", "b": "먹고 마실 때 <em>공기</em>도 조금 따라 들어와. 트림으로 안 나온 공기는 장으로 가.", "steps": ["꿀꺽하기"]},
+  {...{"k": "삼킨 공기", "h": "먹고 마실 때<br>공기도 삼킨다", "b": "먹고 마실 때 <em>공기</em>도 조금 따라 들어와. 트림으로 안 나온 공기는 창자로 가.", "steps": ["꿀꺽하기"]},
    draw(S){const W=810,H=540,X=667,Y=112,im=P129(S,'art/129-s0.webp',X,Y,W,H,'m129a',.3);
     const g=grp(S,0);tx(g,X+W/2,Y+H+50,"물과 함께 공기를 삼키는 강아지",'v28','middle');
     return ()=>U129(im,()=>show(g));}},

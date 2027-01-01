@@ -31,7 +31,7 @@
   {
    "k": "마른풀 가루",
    "h": "작은 마른풀 가루가<br>구멍 자리가 된다",
-   "b": "우유에 들어간 아주 작은 <em>마른풀</em> 가루 둘레에 기체가 모여. 그 자리가 구멍이래!",
+   "b": "우유에 들어간 아주 작은 <em>마른풀</em> 가루 둘레에 기체가 모여. 바로 거기에 구멍이 생긴대!",
    "step": "잘라 보기",
    "cap": "마른풀과 구멍 난 치즈"
   }
@@ -98,8 +98,8 @@
   },
   {
    "claim": "우유에 들어간 아주 작은 마른풀 가루가 구멍이 생기는 자리가 된다",
-   "url": "https://www.scientificamerican.com/article/number-and-size-of-swiss-cheese-holes-can-be-programmed/",
-   "note": "마른풀 가루가 'could act as highly effective eye nuclei.' 넣은 양에 따라 구멍 수가 달라짐. CBS: 'tiny pieces of hay dust are responsible for the famous holes in cheeses like Emmentaler or Appenzeller'"
+   "url": "https://www.newsd.admin.ch/newsd/message/attachments/39613.pdf",
+   "note": "스위스 연방정부 배포 자료: 마른풀 가루는 'eye starting points', 'In the absence of hay particles hardly any holes are formed.' 사이언티픽 아메리칸(number-and-size-of-swiss-cheese-holes-can-be-programmed): 마른풀 가루가 'could act as highly effective eye nuclei.' 넣은 양에 따라 구멍 수가 달라짐. CBS: 'tiny pieces of hay dust are responsible for the famous holes in cheeses like Emmentaler or Appenzeller'"
   },
   {
    "claim": "치즈 구멍을 '눈'이라고도 부른다",
@@ -109,7 +109,7 @@
   {
    "claim": "기계로 우유를 짜면서 마른풀 가루가 덜 들어가 구멍이 줄었다",
    "url": "https://www.swissinfo.ch/eng/sci-tech/mystery-solved_hay-particles-responsible-for-holes-in-swiss-cheese/41457054",
-   "note": "'there have been fewer holes in Swiss cheeses such as Emmentaler.' CBS: 'The milk's too clean.' 헛간에서 짜던 방법이 기계로 바뀐 때문이라 함"
+   "note": "'there have been fewer holes in Swiss cheeses such as Emmentaler.' 스위스 연방정부 자료(39613.pdf): 닫힌 기계로 짜면서 우유에 들어가는 마른풀 가루가 줄었다고 함. CBS: 'The milk's too clean.' 헛간에서 짜던 방법이 기계로 바뀐 때문이라 함"
   }
  ]
 }

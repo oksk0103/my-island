@@ -60,7 +60,7 @@
  "end": {
   "q": "여름에 얼음은 누가 받았을까?",
   "a": "임금님이 신하들에게 나눠 주곤 했어. 아픈 사람에게 줄 얼음도 있었대.",
-  "h": "얼음 하나를<br>수건에 싸고<br>살펴봐.",
+  "h": "얼음 하나를<br>수건에 싸서<br>지켜봐.",
   "btn": "답 보기"
  },
  "quiz": {
@@ -78,7 +78,7 @@
   "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A wide frozen river on a winter morning between snowy hills and pine trees; in the center a neat rectangular opening cut in the thick ice, and several big clear blue square ice blocks stacked on a wooden sled with straw rope. Icy blue and pale gold palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
   "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Summer day: a long low grass-covered mound like a small green hill (old Korean seokbinggo ice house), a small stone-framed doorway at the front, exactly three small stone vents on its ridge, bright sunlight on the grass, wildflowers and pine trees beside it. Fresh green and sunny yellow palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
   "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Inside an old Korean stone ice store: curved stone arches forming the ceiling with one square vent hole letting in a beam of daylight, big pale-blue ice blocks piled on the sloping stone floor with golden straw and rice husks packed thickly between and over them, a narrow drain channel in the floor. Cool blue, stone grey and straw gold. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
-  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A summer palace veranda of old Korea with a tiled roof edge and green trees: on a low wooden table a wide brass bowl full of sparkling clear ice cubes, beside it a slice of watermelon and a folding fan with a plain blank surface. Warm wood, green and ice-blue palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
+  "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A summer palace veranda of old Korea with a tiled roof edge and green trees: on a low wooden table a wide brass bowl full of irregular chipped chunks of clear ice, beside it a slice of watermelon and a folding fan with a plain blank surface. Warm wood, green and ice-blue palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
  },
  "src": [
   {
@@ -105,6 +105,11 @@
    "claim": "아픈 사람에게 줄 얼음도 두었다",
    "url": "https://encykorea.aks.ac.kr/Article/E0027792",
    "note": "'서빙고는 궁중, 문무백관 및 환자나 죄수들에게 나누어줄 얼음까지 저장하였다.'"
+  },
+  {
+   "claim": "왕겨와 짚으로 얼음을 덜 녹게 하고 더운 공기는 통풍구로 내보냈다",
+   "url": "https://serc.snu.ac.kr/wp-content/uploads/sites/80/2022/a/33_1_7_5_탐구의발전.pdf",
+   "note": "서울대 과학교육연구소 자료: '석빙고의 얼음들은 왕겨나 짚으로 쌓아 보관했다고 하는데', '내부의 높은 온도의 공기를 빠져나오게 하는 곳이 통풍구'"
   }
  ]
 }

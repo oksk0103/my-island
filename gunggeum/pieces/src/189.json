@@ -53,7 +53,7 @@
    ],
    [
     "애꿎다",
-    "잘못 없이<br>억울한 일을 겪다"
+    "아무 잘못 없이<br>억울하다"
    ]
   ]
  },
@@ -105,6 +105,11 @@
    "claim": "절지동물은 묵은 껍질을 가르고 나온다",
    "url": "https://evolution.berkeley.edu/the-basics-of-molting",
    "note": "UC버클리: 'puffing itself up and splitting the exoskeleton'"
+  },
+  {
+   "claim": "새우는 껍질이 갈라진 뒤 묵은 껍질에서 빠져나온다",
+   "url": "https://www.fao.org/4/ac740t/AC740T21.htm",
+   "note": "유엔식량농업기구(FAO): 'The active phase begins after the carapace has split, and the animal begins to withdraw from the exuvium.'"
   }
  ]
 }

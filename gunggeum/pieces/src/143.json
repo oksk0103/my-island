@@ -60,7 +60,7 @@
  "end": {
   "q": "가장 만들기 어려운 불꽃 색은?",
   "a": "바로 파란색이야. 구리는 온도가 꼭 맞아야 고운 파란빛을 내거든.",
-  "h": "사진이나 영상에서<br>파란 불꽃을<br>찾아 봐.",
+  "h": "사진이나 영상에서<br>파란 불꽃을<br>찾아봐.",
   "btn": "답 보기"
  },
  "quiz": {
@@ -103,8 +103,8 @@
   },
   {
    "claim": "구리는 전깃줄에 쓴다",
-   "url": "https://www.usgs.gov/news/featured-story/coloring-sky-powering-our-lives-0",
-   "note": "'The vast majority of copper today is used for electrical purposes.'"
+   "url": "https://geology.com/usgs/uses-of-copper",
+   "note": "USGS 자료를 옮긴 곳: 구리는 건물 배선과 전기 만들기·보내기에 쓰임. 'The average car contains 1.5 kilometers (0.9 mile) of copper wire.'"
   },
   {
    "claim": "파란색이 가장 어렵고, 구리는 알맞은 온도의 폭이 좁다",

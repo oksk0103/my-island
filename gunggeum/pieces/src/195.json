@@ -33,14 +33,14 @@
    "h": "물에 잠긴 나무는<br>잘 썩지 않는다",
    "b": "물과 진흙 속에는 <em>산소</em>가 아주 적어. 그래서 나무 말뚝이 오래오래 버티며 도시를 받쳐 줘.",
    "step": "물속 보기",
-   "cap": "물속에서 버티는 말뚝들"
+   "cap": "진흙 속에서 버티는 말뚝들"
   }
  ],
  "sum": {
   "lines": [
    "사람들은 안전한<br>섬을 찾아왔다.",
    "무른 진흙에 나무<br>말뚝을 빽빽이 박았다.",
-   "산소가 적은 물속에서<br>말뚝이 오래 버틴다."
+   "산소가 적은 진흙에서<br>말뚝이 오래 버틴다."
   ],
   "words": [
    [
@@ -77,7 +77,7 @@
   "cover": "Rich children's picture-book illustration, gouache with soft digital painting. A single narrow Venetian canal house with coral-pink plaster, pointed-arch white stone windows, green shutters and terracotta tile roof, standing on a compact patch of turquoise water with one small empty black gondola moored at its door, compact silhouette with crisp edges, centered, large, on a perfectly flat solid navy background #16234A with no gradient, no ground, no shadow, nothing else. No text, no letters, no people, no hands, no logos.",
   "s0": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Bird's-eye view of a calm shallow turquoise lagoon scattered with many small low green marshy islands with reeds, a few tiny thatched wooden huts on the largest island in the middle, two small empty wooden rowing boats at its shore, white egrets wading. Golden morning light, sage, turquoise and gold palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
   "s1": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Cutaway side view: a coral-pink Venetian canal house with pointed-arch white windows and green shutters stands on a flat white stone base at the waterline; below the base a dense row of many thick vertical brown wooden piles packed side by side, driven deep into soft brown mud, tips resting in a firmer pale clay layer. Turquoise water beside the house. Warm brown, coral and turquoise palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
-  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Underwater close view in quiet blue-green water: several thick old brown wooden piles standing upright in soft mud, strong and whole, holding up a white stone slab above, small silver fish swimming between them, gentle moonbeams slanting down. Deep teal, brown and silver palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
+  "s2": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. Underwater close view in quiet blue-green water: a cutaway of the soft brown lagoon bed shows a tight row of thick old brown wooden piles buried upright in the mud almost up to their tops, strong and whole, holding up a wide white stone slab that rests directly on them; small silver fish swimming in the clear water beside the slab, gentle moonbeams slanting down. Deep teal, brown and silver palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos.",
   "end": "Rich children's picture-book illustration, gouache with soft digital painting, gentle warm light and real depth, wondrous cozy mood, harmonious limited palette. Borderless vignette, no rectangular frame or border, no fog, no grey cloud or smoke shapes. Deep night-navy background (#172650) that fades to plain flat navy toward all four edges; keep every important element inside the central 80% of the frame. A Venetian canal at golden evening: in the foreground a small plain bright-orange and white rescue motorboat with a blue lamp on its roof, empty, completely blank without markings; behind it a wooden cargo boat; pastel canal houses on both sides and a small arched white stone bridge. Apricot, orange and teal palette. No text, no letters, no numbers, no labels, no arrows, no people, no hands, no faces, no logos."
  },
  "src": [
@@ -104,7 +104,7 @@
   {
    "claim": "물과 진흙 속에는 산소가 적어 말뚝이 잘 썩지 않는다",
    "url": "https://www.idealista.it/en/news/lifestyle-in-italy/2025/03/25/214370-how-venice-was-built-the-italian-masterpiece-of-lagoon-engineering",
-   "note": "'do not rot when submerged in an anaerobic environment' / 'the lagoon's muddy seabed, where oxygen is scarce'"
+   "note": "'do not rot when submerged in an anaerobic environment' / 'the lagoon's muddy seabed, where oxygen is scarce'. AOL 글: 세균이 나무를 아주 천천히 갉기는 함('it was a slow process') — 그래서 '안 썩는다'가 아니라 '잘 썩지 않는다'로 씀"
   },
   {
    "claim": "구급대원은 물길로 다니고 쓰레기도 배로 나른다",

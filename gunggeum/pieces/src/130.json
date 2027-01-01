@@ -15,7 +15,7 @@
  },
  "scenes": [
   {
-   "k": "목소리 집",
+   "k": "떨리는 목",
    "h": "골골 소리는<br>목에서 난다",
    "b": "목 속 <em>성대</em>가 부르르 떨리면 골골 소리가 나. 1초에 스무 번 넘게 떨린대!",
    "step": "귀 대 보기",
@@ -30,8 +30,8 @@
   },
   {
    "k": "골골 까닭",
-   "h": "좋을 때도 떨릴 때도<br>골골거린다",
-   "b": "편안하고 기분 좋을 때 골골거려. 낯설고 떨릴 때 <em>마음</em>을 달래려고 그러기도 한대.",
+   "h": "좋을 때도 겁날 때도<br>골골거린다",
+   "b": "편안하고 기분 좋을 때 골골거려. 낯설고 겁날 때 <em>마음</em>을 달래려고 그러기도 한대.",
    "step": "엿보기",
    "cap": "상자에서 마음을 달래는 고양이"
   }
@@ -102,7 +102,7 @@
    "note": "'The most obvious is that cats purr when they are relaxed and happy.'"
   },
   {
-   "claim": "낯설고 떨릴 때 스스로 마음을 달래려고 골골거리는 것으로 본다",
+   "claim": "낯설고 겁날 때 스스로 마음을 달래려고 골골거리는 것으로 본다",
    "url": "https://cfa.org/cat-talk/the-how-and-why-of-cats-purrs/",
    "note": "'cats also purr in stressful situations, such as during an examination.' 'Purring is also thought of as a way that cats self-calm in stressful situations.'"
   },
