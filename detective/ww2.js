@@ -23,7 +23,7 @@ version|n|one form of a story or thing|판, 버전|form/|I like the old {} of th
 brush|v|to clean with a tool made of short hairs|빗질하다|clean with bristles/|{} your teeth before bed.
 act|v|to do something, or play a part|행동하다, 연기하다|perform/|She will {} in the school play.
 surrender|v|to give up in a fight|항복하다|give up/fight on|The soldiers put up a white flag to {}.
-rely|v|to trust and depend|의지하다|depend/|You can {} on me to keep your secret.
+rely|v|to trust that someone will help you|의지하다|depend/|You can {} on me to keep your secret.
 boar|n|a wild pig|멧돼지|wild pig/|The {} dug up the potatoes with its tusks.
 tournament|n|a contest with many games|토너먼트, 대회|contest/|Our team won the chess {}.
 spine|n|the line of bones down your back|등뼈|backbone/|Sit up and keep your {} straight.
@@ -192,7 +192,7 @@ continent|n|one of the seven large lands|대륙|large land/|Africa is a {} with 
 girder|n|a strong beam in a building|(건물의) 대들보|steel beam/|The crane lifted a steel {} to the top of the tower.
 valley|n|low land between hills|계곡, 골짜기|low land/hilltop|A river runs through the {}.
 mallet|n|a hammer with a wooden head|나무망치|wooden hammer/|He hit the drum with a {}.
-skill|n|the ability to do something well|기술, 솜씨|know-how/|Cooking is a {} that you can learn.
+skill|n|something you can do well because you practiced|기술, 솜씨|know-how/|Cooking is a {} that you can learn.
 branch|n|an arm of a tree|나뭇가지|tree limb/|The bird sat on a {}.
 cylinder|n|a shape like a can|원기둥|can shape/|A soup can is a {}.
 spade|n|a tool for digging|삽|digging tool/|He dug a hole with a {}.`],
@@ -254,7 +254,7 @@ gust|n|a sudden strong wind|돌풍|blast of wind/|A {} blew off my hat.
 brain|n|the part of the body that thinks|뇌|thinking organ/|Your {} tells your body what to do.
 vessel|n|a ship|선박|ship/|The fishing {} came back full of crabs.`],
 ["2~3학년",`tangle|v|to twist into knots|엉키게 하다|knot/untie|The kitten will {} the yarn.
-urge|v|to try hard to persuade|강력히 권하다|push/discourage|I {} you to see a doctor today.
+urge|v|to ask someone strongly to do something|강력히 권하다|push/discourage|I {} you to see a doctor today.
 display|v|to show|진열하다|show/hide|Shops {} toys in the window.
 confess|v|to say that you did wrong|자백하다|admit/deny|I must {} that I ate your cookie.
 tread|v|to walk on|밟다, 걷다|step/|Do not {} on the flowers.
