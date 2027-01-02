@@ -51,7 +51,7 @@ svg{fill:currentColor;display:block}.ic{width:1.3em;height:1.3em;fill:currentCol
 .sm .cn,.sm .fin{margin:12px 0;gap:22px}.sm .cd{padding:14px 18px}.sm .td{padding-top:16px;padding-bottom:16px}.sm .q .t{padding:.2em 0}.sm .ex{margin-top:12px;padding-top:10px}.sm .ko{margin-top:8px}.wl{margin-top:calc(18*var(--k));font:700 calc(var(--w)*.28)/1.34 var(--cov);overflow:hidden}.ls .wl{font-size:calc(var(--w)*.34)}.wl b{opacity:.42;margin-right:.45em;display:inline-block}.wl b.y{opacity:1}.f .wl{font-size:calc(var(--w)*.34)}.sm .nb{padding-top:16px;padding-bottom:16px}.sm .nb h1{font-size:calc(var(--w)*.46)}.sm .nb .dots{margin-top:12px}.sm .nb .dots i{height:12px}.sm .nb .btn{flex:none}.sm .top{padding-top:10px;padding-bottom:10px;gap:14px}.sm .bar{padding-top:10px;padding-bottom:12px}
 </style></head><body>
 <div id="app"></div>
-<script src="cases.js?v=a037e87627"></script><script src="art.js?v=a037e87627"></script><script src="sets.js?v=a037e87627"></script><script src="ex.js?v=a037e87627"></script><script src="daechi.js?v=a037e87627"></script><script src="ww.js?v=a037e87627"></script><script src="ww2.js?v=a037e87627"></script><script src="books.js?v=a037e87627"></script><script src="more.js?v=a037e87627"></script><script src="fsrs.js?v=a037e87627"></script>
+<script src="cases.js?v=24f52fadd9"></script><script src="art.js?v=24f52fadd9"></script><script src="sets.js?v=24f52fadd9"></script><script src="ex.js?v=24f52fadd9"></script><script src="daechi.js?v=24f52fadd9"></script><script src="ww.js?v=24f52fadd9"></script><script src="ww2.js?v=24f52fadd9"></script><script src="books.js?v=24f52fadd9"></script><script src="more.js?v=24f52fadd9"></script><script src="fsrs.js?v=24f52fadd9"></script>
 <script>{
 const W=window.WORDS,C=window.CASES,app=document.getElementById('app'),root=document.documentElement;
 const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
@@ -128,9 +128,10 @@ const vow=w=>/^([aeiou]|hour|heir|hono)/i.test(w)&&!/^(uni(?!n|m)|unan|ubi|usu|u
 const hide=(t,f)=>t.replace(/\b(a)(n?) \{\}/i,(x,a,n)=>f.some(w=>vow(w)!==!!n)?a+'(n) {}':x);
 const cap1=(t,w)=>/^\s*\{\}/.test(t)?w[0].toUpperCase()+w.slice(1):w;
 const tries=id=>card(id)?.reps||0;
-const sent=(id,k=0)=>{const w=W[id],n=tries(id)+k;
-  if(w.set)return {t:[w.x,...(w.xs||[])][n%(1+(w.xs||[]).length)],f:w.w};
-  const s=C.flatMap(c=>c.s).find(t=>t.includes('{'+id+'}'));return n%2&&s?{t:s.replace('{'+id+'}','{}'),f:w.a||w.w,z:w.z}:{t:w.x,f:w.xa||w.w,z:w.zx}};
+// 빈칸 문제의 문장: 카드 뒷면에서 보지 않은 것부터 차례로 (본 문장으로 물으면 단어가 아니라 문장을 기억해서 맞힌다)
+const sent=(id,k=0)=>{const w=W[id],n=(rec[id]?.q||0)+k;
+  if(w.set){const l=[...(w.xs||[]),w.x];return {t:l[n%l.length],f:w.w}}
+  const s=C.flatMap(c=>c.s).find(t=>t.includes('{'+id+'}'));return n%2===0&&s?{t:s.replace('{'+id+'}','{}'),f:w.a||w.w,z:w.z}:{t:w.x,f:w.xa||w.w,z:w.zx}};
 const weak=i=>{const s=st(i);return s===1||s===3||rec[i]?.x||(s===2&&card(i).stability<14)?1:0};
 const quiz=id=>{const w=W[id],q=sent(id);let o;
   if(!w.set)o=[q.f,...q.z.split(' ')];
@@ -169,7 +170,7 @@ const grade=(id,g,ok,now=new Date(),miss=0,ck=0)=>{const was=st(id),c0=card(id)|
   // 하루에 세 번 틀린 카드는 내일 다시. 찍어서 넘어갈 때까지 붙들고 있지 않는다
   const fc=(rec[id]?.fd===t.d?rec[id].fc||0:0)+(g===R_.Again&&was?1:0);if(g===R_.Again&&leech(id,c0)){c.state=2;c.learning_steps=0;c.stability=Math.min(9,Math.max(c.stability,3));c.scheduled_days=21;c.due=new Date(mid(day(21)))}
   else if(fc>=3&&c.state!==2)c.due=new Date(mid(day(1)));
-  const known=was===0&&g===R_.Easy,r={...(rec[id]||{}),fd:t.d,fc,f:pack(c),due:day(0,+c.due),x:g===R_.Again?1:0,b:c.lapses,v:g===R_.Again?0:was===2?1:rec[id]?.v||0};delete r.n;save(id,r);
+  const known=was===0&&g===R_.Easy,r={...(rec[id]||{}),fd:t.d,fc,f:pack(c),due:day(0,+c.due),x:g===R_.Again?1:0,b:c.lapses,q:(rec[id]?.q||0)+(S.Q&&!S.Q.k?1:0),v:g===R_.Again?0:was===2?1:rec[id]?.v||0};delete r.n;save(id,r);
     save('day',{...t,nw:t.nw+(was===0&&!known?1:0),sn:t.sn+(was===0?1:0),rv:t.rv+(was===2?1:0),ok:t.ok+(ok?1:0),al:(t.al||0)+1,cf:(t.cf||0)+miss,ck:(t.ck||0)+ck});
   const b=C.find(c=>c.set&&c.set===SO[id].id);if(b&&!rec[b.id]?.op&&got(b)===wordsOf(b).length)save(b.id,{...(rec[b.id]||{}),op:1}); // 한 번 열린 책은 다시 잠기지 않는다
 
@@ -229,7 +230,7 @@ const nextSet=()=>{const f=fresh()[0];return f?SO[f]:SETS.find(s=>s.w.some(i=>!g
 const acol=c=>`--c:${ART[c.id].c};--i:${ART[c.id].i}`,art=c=>`<svg class="art" viewBox="-340 -400 680 800" preserveAspectRatio="xMidYMax meet" aria-hidden="true">${ART[c.id].art}</svg>`;
 const KEYS=['qwertyuiop','asdfghjkl','zxcvbnm'];
 // 카드 뒷면의 예문은 진짜 문장만 (‘…’ means ‘…’ 꼴은 문제에만 쓴다)
-const real=id=>{const w=W[id],l=w.set?[w.x,...(w.xs||[])].filter(t=>!/^“\{\}” means/.test(t)):0;return l?{t:l[tries(id)%l.length],f:w.w}:sent(id)};
+const real=id=>{const w=W[id];if(!w.set)return {t:w.x,f:w.xa||w.w};const l=[w.x,...(w.xs||[])].filter(t=>!/^“\{\}” means/.test(t));return {t:l[got1(id)?(rec[id].q||0)%l.length:0],f:w.w}};
 const exOf=id=>{const w=W[id],q=real(id),i=q.t.indexOf('{}');return esc(q.t.slice(0,i))+`<b>${esc(cap1(q.t,q.f))}</b>`+esc(q.t.slice(i+2))};
 const back=(id,x='')=>{const w=W[id];return `<div class="hd"><span class="w" style="font-size:calc(var(--w)*${Math.min(.74,8/w.w.length).toFixed(3)})">${w.w}</span><button class="btn" data-a="say" data-t="${w.w}" aria-label="소리 듣기">${ic('say')}</button></div><p class="ko">${w.k}</p><p class="en">${esc(w.d)}</p>${w.y?`<p class="syn">비슷한 말 ${esc(w.y)}${w.o?`, 반대말 ${esc(w.o)}`:''}</p>`:''}<p class="ex">${exOf(id)}</p>${x}`};
 const dk=id=>SO[id].i==='#FFFFFF'?' dk':'';
