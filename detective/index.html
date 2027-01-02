@@ -28,7 +28,7 @@ svg{fill:currentColor;display:block}.ic{width:1.3em;height:1.3em;fill:currentCol
 .bar{flex:none;display:flex;gap:calc(16*var(--k));padding:calc(20*var(--k)) var(--p) calc(30*var(--k))}
 .b{flex:1;min-height:var(--btn);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-size:calc(var(--b)*1.3);font-weight:800;line-height:1.2;background:var(--K);color:#fff;padding:.3em .5em}.b small{font-size:var(--s);font-weight:600;opacity:.85;margin-top:.15em}.b.o{background:#fff;color:var(--K);box-shadow:inset 0 0 0 3px var(--K)}
 .q{--c:#F4C63D;--i:#17181C}.q h2{font-size:calc(var(--b)*1.25)}.q .t{font:500 calc(var(--ex)*1.14)/1.42 var(--read);margin:auto 0;padding:.5em 0;text-wrap:pretty}.gap{display:inline-block;width:3.6em;border-bottom:.09em solid currentColor}
-.op{display:grid;grid-template-columns:1fr 1fr;gap:calc(14*var(--k));flex:none}.op button{background:var(--K);color:#fff;font:700 calc(var(--ex)*1.02)/1.1 var(--cov);padding:.4em .6em;min-height:calc(var(--btn)*.94)}.op button.lg{font-size:calc(var(--ex)*.82)}.op small{display:block;font:600 var(--s)/1.25 var(--ui);margin-top:.25em}.op .yes{background:#0F6B62}.op .no{background:#EB4D34;color:#17181C}.op .dim{opacity:.35}
+.op{display:grid;grid-template-columns:1fr 1fr;gap:calc(14*var(--k));flex:none}.op button{background:var(--K);color:#fff;font:700 calc(var(--ex)*1.02)/1.1 var(--cov);padding:.4em .6em;min-height:calc(var(--btn)*.94)}.op button.lg{font-size:calc(var(--ex)*.82)}.op small{display:block;font:600 var(--s)/1.25 var(--ui);margin-top:.25em}.op.df{grid-template-columns:1fr;gap:calc(9*var(--k))}.op.df button{font:600 calc(var(--ex)*.86)/1.2 var(--read);text-align:left;min-height:calc(var(--btn)*.7)}.q .t .w{display:block;font-size:calc(var(--w)*.62)}.q .t .ex{display:block;border:0;margin:.5em 0 0;padding:0;font-size:calc(var(--ex)*.9)}.f.ls .op.df button{min-height:30px;padding:.1em .6em}.f.ls .op.df{gap:4px}.f.ls .q .t .ex{font-size:15px}.op .yes{background:#0F6B62}.op .no{background:#EB4D34;color:#17181C}.op .dim{opacity:.35}
 .ln{font:700 calc(var(--w)*.5)/1.2 var(--cov);letter-spacing:.04em;border-bottom:4px solid;min-height:1.3em;margin-top:auto;padding-bottom:.08em;white-space:nowrap}.ln.bad{color:#B3261E}.keys{display:flex;flex-direction:column;gap:calc(8*var(--k));margin-top:auto;padding-top:calc(16*var(--k));flex:none}.keys div{display:flex;gap:calc(7*var(--k));justify-content:center}.keys button{flex:1;max-width:calc(74*var(--k));height:max(36px,calc(66*var(--k)));background:#fff;color:var(--K);text-align:center;font:700 calc(var(--b)*1.25)/1 var(--cov)}.keys .del{max-width:none;flex:1.6;font:700 var(--s)/1 var(--ui)}
 .hm{display:flex;flex-direction:column;flex:1;min-height:0}.td{background:var(--K);color:#fff;padding:calc(40*var(--k)) var(--p) calc(38*var(--k));flex:none}.td h2{font-size:calc(var(--ko)*1.04)}.td p{color:#C9C9CE;margin-top:.3em}.cn{display:flex;gap:calc(52*var(--k));margin:calc(34*var(--k)) 0}.cn b{display:block;font:700 calc(var(--w)*.72)/1 var(--cov)}.td .b{width:100%;background:#F4C63D;color:var(--K);flex:none}.td .b.o{background:none;color:#fff;box-shadow:inset 0 0 0 2px #fff}
 .nb{flex:1;min-height:0;position:relative;overflow:hidden;background:var(--c);color:var(--i);padding:calc(36*var(--k)) var(--p);display:flex;flex-direction:column;align-items:flex-start;width:100%}.nb>*{position:relative}.nb h1{font-size:calc(var(--w)*.55);width:min-content;margin-top:.2em}.nb .dots{display:flex;gap:calc(7*var(--k));width:56%;margin-top:calc(28*var(--k))}.dots i{flex:1;height:calc(20*var(--k));background:currentColor;opacity:.2}.dots i.y{opacity:1}.nb p{margin-top:.5em;max-width:60%}.nb .btn{margin-top:auto;background:var(--K);color:#fff;box-shadow:none;min-height:calc(var(--btn)*.8);font-size:var(--b)}.nb .art{position:absolute;right:-9%;bottom:0;height:92%;width:60%;overflow:visible}
@@ -126,9 +126,12 @@ const quiz=id=>{const w=W[id],q=sent(id);let o;
   else{const a=w.set.w.filter(i=>i!==id&&!NO.some(p=>p.includes(w.w)&&p.includes(W[i].w))),same=shuffle(a.filter(i=>W[i].p===w.p)).sort((x,y)=>weak(y)-weak(x));
     o=[id,...same,...shuffle(a.filter(i=>W[i].p!==w.p))].slice(0,4).map(i=>W[i].w)}
   return {t:q.t,f:q.f,o:shuffle(o),pick:null}};
-const quizK=id=>{const w=W[id],pool=(w.set?w.set.w:ALL.filter(i=>!W[i].set)).filter(i=>i!==id&&W[i].k!==w.k&&W[i].w!==w.y&&!NO.some(p=>p.includes(w.w)&&p.includes(W[i].w))),
-  l=[...shuffle(pool.filter(i=>W[i].p===w.p)),...shuffle(pool.filter(i=>W[i].p!==w.p))],o=[w.k];for(const i of l){if(o.length>3)break;if(!o.includes(W[i].k))o.push(W[i].k)}
-  return {k:1,f:w.k,o:shuffle(o),pick:null}};
+/* 단어를 보여 준 뒤에는 단어를 고르게 하지 않는다(방금 본 것을 고르면 되므로). 뜻을 고른다. k 1 우리말 뜻, 2 영어 풀이 */
+const toks=s=>s.replace(/\([^)]*\)/g,' ').split(/[^가-힣]+/).filter(x=>x.length>1),near=(a,b)=>toks(a).some(x=>toks(b).some(y=>x.slice(0,2)===y.slice(0,2)));
+const quizK=(id,k=1)=>{const w=W[id],v=i=>k===1?W[i].k:W[i].d,ok=i=>i!==id&&W[i].w!==w.w&&!near(W[i].k,w.k)&&!(w.y||'').split(/, ?/).includes(W[i].w)&&!(W[i].y||'').split(/, ?/).includes(w.w)&&!NO.some(p=>p.includes(w.w)&&p.includes(W[i].w)),
+  own=(w.set?w.set.w:ALL.filter(i=>!W[i].set)).filter(ok),l=[...shuffle(own.filter(i=>W[i].p===w.p)).sort((x,y)=>weak(y)-weak(x)),...shuffle(own.filter(i=>W[i].p!==w.p)),...shuffle(ALL.filter(i=>W[i].p===w.p&&ok(i))).slice(0,9)],o=[v(id)];
+  for(const i of l){if(o.length>3)break;if(!o.includes(v(i)))o.push(v(i))}
+  return {k,f:v(id),o:shuffle(o),pick:null}};
 const kor=o=>{const w=Object.values(W).find(w=>w.w===o||w.a===o);return w?w.k:window.KO?.[o]||''};
 
 /* 소리 */
@@ -139,7 +142,10 @@ const hush=()=>{try{tts?tts.stop():speechSynthesis.cancel()}catch{}};
 
 /* 상태. v: home card done shelf deck word read solve end */
 let S={v:'home',turn:0},UN=[],T=0,tick=0;
-const nextCard=()=>{const id=pick();if(!id){S.v='done';S.id=null;return}S={...S,v:'card',id,side:0,Q:null,sp:null,turn:S.turn+1};T=Date.now();speak(W[id].w)};
+const nextCard=()=>{const id=pick();if(!id){S.v='done';S.id=null;return}S={...S,v:'card',id,side:0,Q:null,sp:null,turn:S.turn+1};T=Date.now();
+  // 복습 카드 넷 중 하나는 단어를 보여 주지 않고 빈칸이나 철자로 바로 묻는다
+  if(st(id)===2&&Math.random()<.25){if(tries(id)>=4&&W[id].set&&Math.random()<.4)S.sp={t:'',bad:0};else S.Q=quiz(id);return}
+  speak(W[id].w)};
 const iv=(c,g)=>{const now=S.nt=new Date(),n=F.next(c,now,g).card,d=Math.round((n.due-now)/DAY);return n.state!==2?'오늘 다시':d<2?'내일 다시':d<30?d+'일 뒤에 다시':Math.round(d/30)+'달 뒤에 다시'};
 /* 채점. 한 장을 되돌릴 수 있게 앞 상태를 남긴다 */
 const grade=(id,g,ok,now=new Date(),miss=0,ck=0)=>{const was=st(id),c0=card(id)||FSRS.createEmptyCard(now),c=F.next(c0,now,g).card,t=today();
@@ -155,25 +161,25 @@ const grade=(id,g,ok,now=new Date(),miss=0,ck=0)=>{const was=st(id),c0=card(id)|
 
   S.last=id};
 /* 뒤집기 전에 정말 아는지 먼저 묻는 때 (답을 본 뒤에 물으면 소용이 없다)
-   - 외운 카드가 되기 바로 전에는 언제나  - 너무 빨리 누른 카드  - 복습 카드 넷 중 하나, 오늘 찍어서 틀릴수록 더 자주 */
+   - 외운 카드가 되기 바로 전에는 언제나  - 너무 빨리 누른 카드  - 오늘 찍어서 틀릴수록 복습 카드도 자주 */
 // 오늘 확인 문제를 찍어서 틀린 비율. '모르겠어'는 세지 않는다
 const bluff=()=>{const t=today();return (t.cf||0)<2?0:t.cf/Math.max(t.ck,4)};
 const last1=id=>{const s=st(id);return s===3||(s===1&&card(id).learning_steps>=1)};
-const doubt=()=>{const s=st(S.id);return last1(S.id)||Date.now()-T<900||(s===2&&Math.random()<.25+.75*bluff())};
+const doubt=()=>{const s=st(S.id);return last1(S.id)||Date.now()-T<900||(s===2&&Math.random()<bluff())};
 const two=id=>bluff()>.2&&(st(id)===0||last1(id)); // 찍는 것 같으면 뜻도 묻는다
 const typed=c=>{if(S.sp.bad)return;const p=S.sp;if(c==='<')p.t=p.t.slice(0,-1);else if(p.t.length<18)p.t+=c};
 
 const act={
   home(){S.v='home'},start(){nextCard()},shelf(){S.v='shelf'},deck(){S.v='deck'},
   flip(){if(S.side||S.Q||S.sp||Date.now()-T<250)return;
-    if(st(S.id)&&doubt()){if(st(S.id)===2&&tries(S.id)>=4&&W[S.id].set&&Math.random()<.4)S.sp={t:'',bad:0};else S.Q=quiz(S.id);T=Date.now();return}
+    if(st(S.id)&&doubt()){S.Q=quizK(S.id);T=Date.now();return}
     S.side=1;T=Date.now()},
-  known(){if(st(S.id)||S.Q||Date.now()-T<250)return;S.Q=quiz(S.id);T=Date.now()},
+  known(){if(st(S.id)||S.Q||Date.now()-T<250)return;S.Q=quizK(S.id);T=Date.now()},
   again(){if(Date.now()-T<400)return;grade(S.id,R_.Again,0);nextCard()},
   good(){if(Date.now()-T<400)return;grade(S.id,R_.Good,1,S.nt);nextCard()},
-  ans(e){if(S.Q.pick)return;const o=S.Q.o[+e.i];S.Q.pick=o;T=Date.now();if(o===S.Q.f){if(!S.Q.k)speak(o);const n=++tick;setTimeout(()=>{if(n===tick&&S.Q?.pick===S.Q?.f&&S.v==='card')run('pass')},800)}},
+  ans(e){if(S.Q.pick)return;const o=S.Q.o[+e.i];S.Q.pick=o;T=Date.now();if(o===S.Q.f){speak(W[S.id].w);const n=++tick;setTimeout(()=>{if(n===tick&&S.Q?.pick===S.Q?.f&&S.v==='card')run('pass')},800)}},
   dunno(){S.Q.pick='?';T=Date.now()},
-  pass(){tick++;if(S.Q&&!S.Q.k&&two(S.id)){S.Q=quizK(S.id);T=Date.now();return}grade(S.id,st(S.id)===0?R_.Easy:R_.Good,1,undefined,0,1);nextCard()},
+  pass(){tick++;if(S.Q?.k===1&&two(S.id)){S.Q=quizK(S.id,2);T=Date.now();return}grade(S.id,st(S.id)===0?R_.Easy:R_.Good,1,undefined,0,1);nextCard()},
   fail(){if(Date.now()-T<400)return;grade(S.id,R_.Again,0,undefined,S.sp||S.Q?.pick!=='?'?1:0,1);nextCard()},
   key(e){typed(e.i)},wrote(){const p=S.sp,w=W[S.id].w;if(!p.t)return;if(p.t===w)return act.pass();p.bad=1;T=Date.now();speak(w)},
   undo(){const u=UN.pop();if(!u)return;if(u.r)save(u.id,u.r);else save(u.id,{x:0});save('day',u.t);S={...S,v:'card',id:u.id,side:0,Q:null,sp:null,last:u.last,turn:u.turn};T=Date.now()},
@@ -214,8 +220,8 @@ function draw(){let h='';const fa=document.activeElement?.dataset;
     h=`<header class="top">${[['배울 단어',n],['다시',l],['복습',r]].map(([t,v],i)=>`<span class="n ${i===on?'on':''}"><b>${v}</b>${t}</span>`).join('')}<span class="r">${UN.length?'<button class="btn" data-a="undo">되돌리기</button>':''}<button class="btn" data-a="home">그만하기</button></span></header><div class="st">`;
     if(S.sp){const p=S.sp;h+=`<div class="cd q"><h2>철자를 써 볼까?</h2><p class="ko" style="margin-top:.3em">${w.k}</p><p class="syn">첫 글자 ${w.w[0]}, 모두 ${w.w.length}글자</p><div class="ln ${p.bad?'bad':''}">${esc(p.t)||'&nbsp;'}</div>${p.bad?`<p class="ko">정답은 ${w.w}</p>`:`<div class="keys">${KEYS.map((k,i)=>`<div>${[...k].map(c=>`<button data-a="key" data-i="${c}">${c}</button>`).join('')}${i===2?'<button class="del" data-a="key" data-i="&lt;">지우기</button>':''}</div>`).join('')}</div>`}</div><div class="bar">${p.bad?'<button class="b" data-a="fail">다음<small>오늘 다시</small></button>':'<button class="b" data-a="wrote">다 썼어</button>'}</div>`}
     else if(S.Q){const q=S.Q,t=q.k?'':q.pick?q.t:hide(q.t,q.o),i=t.indexOf('{}'),bad=q.pick&&q.pick!==q.f;
-      h+=`<div class="cd q"><h2>${!q.pick&&q.k?'뜻도 골라 볼까?':bad?(q.pick==='?'?'정답은 이거야.':'아쉽다. 정답은 이거야.'):q.pick?'맞았어!':'정말 아는지 볼까?'}</h2>${q.k?`<p class="t"><b>${w.w}</b></p>`:`<p class="t">${esc(t.slice(0,i))}${q.pick?`<b>${esc(cap1(q.t,q.f))}</b>`:'<span class="gap" role="img" aria-label="빈칸"></span>'}${esc(t.slice(i+2))}</p>`}<div class="op">${q.o.map((o,i)=>`<button data-a="ans" data-i="${i}" class="${o.length>11?'lg ':''}${!q.pick?'':o===q.f?'yes':o===q.pick?'no':'dim'}" ${q.pick?'disabled':''}>${esc(o)}${bad&&!q.k&&(o===q.f||o===q.pick)?`<small>${esc(kor(o))}</small>`:''}</button>`).join('')}</div></div><div class="bar">${bad?'<button class="b" data-a="fail">다음<small>오늘 다시</small></button>':q.pick?'<button class="b" data-a="pass">다음</button>':'<button class="b o" data-a="dunno">모르겠어</button>'}</div>`}
-    else if(!S.side)h+=`<button class="cd mid${dk(id)}" style="${col(id)}" data-a="flip" aria-label="${w.w}, 카드 뒤집기"><span class="w" style="font-size:calc(var(--w)*${Math.min(1,7.5/w.w.length).toFixed(3)})">${w.w}</span></button><div class="bar"><button class="b o" style="flex:0 0 ${root.classList.contains('ls')?'auto':'20%'}" data-a="say" data-t="${w.w}">${ic('say')}<small>소리</small></button>${s===0?'<button class="b o" data-a="flip">몰라<small>뜻 보기</small></button><button class="b" data-a="known">알아<small>한 문제 풀기</small></button>':'<button class="b" data-a="flip">뒤집기</button>'}</div>`;
+      h+=`<div class="cd q"><h2>${!q.pick?(q.k===2?'영어로는 무슨 뜻일까?':q.k?'무슨 뜻일까?':'빈칸에 들어갈 말은?'):bad?(q.pick==='?'?'정답은 이거야.':'아쉽다. 정답은 이거야.'):'맞았어!'}</h2>${q.k?`<p class="t${bad?' u':''}"><span class="w">${w.w}</span>${bad?`<span class="ex">${q.k===2?w.k:exOf(id)}</span>`:''}</p>`:`<p class="t">${esc(t.slice(0,i))}${q.pick?`<b>${esc(cap1(q.t,q.f))}</b>`:'<span class="gap" role="img" aria-label="빈칸"></span>'}${esc(t.slice(i+2))}</p>`}<div class="op${q.k===2?' df':''}">${q.o.map((o,i)=>`<button data-a="ans" data-i="${i}" class="${o.length>11?'lg ':''}${!q.pick?'':o===q.f?'yes':o===q.pick?'no':'dim'}" ${q.pick?'disabled':''}>${esc(o)}${bad&&!q.k&&(o===q.f||o===q.pick)?`<small>${esc(kor(o))}</small>`:''}</button>`).join('')}</div></div><div class="bar">${bad?'<button class="b" data-a="fail">다음<small>오늘 다시</small></button>':q.pick?'<button class="b" data-a="pass">다음</button>':'<button class="b o" data-a="dunno">모르겠어</button>'}</div>`}
+    else if(!S.side)h+=`<button class="cd mid${dk(id)}" style="${col(id)}" data-a="flip" aria-label="${w.w}, 카드 뒤집기"><span class="w" style="font-size:calc(var(--w)*${Math.min(1,7.5/w.w.length).toFixed(3)})">${w.w}</span></button><div class="bar"><button class="b o" style="flex:0 0 ${root.classList.contains('ls')?'auto':'20%'}" data-a="say" data-t="${w.w}">${ic('say')}<small>소리</small></button>${s===0?'<button class="b o" data-a="flip">몰라<small>뜻 보기</small></button><button class="b" data-a="known">알아<small>뜻 고르기</small></button>':'<button class="b" data-a="flip">뒤집기</button>'}</div>`;
     else{const c=card(id)||FSRS.createEmptyCard(new Date());h+=`<div class="cd flip${dk(id)}" style="${col(id)}">${back(id)}</div><div class="bar">${s===0?'<button class="b" data-a="again">다음<small>오늘 다시 나와</small></button>':`<button class="b o" data-a="again">몰랐어<small>오늘 다시</small></button><button class="b" data-a="good">알았어<small>${iv(c,R_.Good)}</small></button>`}</div>`}
     h+='</div>'}
   if(S.v==='done'){const t=today(),tm=ALL.filter(i=>st(i)===2&&dueDay(i)<=day(1)).length,b=nextBook();
