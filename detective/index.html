@@ -42,7 +42,7 @@ button:focus-visible{outline:4px solid currentColor;outline-offset:-8px}button:d
 .def{font-size:var(--m);line-height:1.32;text-wrap:pretty}.def small,.say,.note{color:var(--g);font-size:var(--s)}.def small{margin-right:.4em}
 .opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:calc(14*var(--k))}.opts button{min-height:var(--opt);padding:0 var(--gap);background:var(--K);color:#fff;display:flex;flex-wrap:wrap;align-items:center;align-content:center;gap:0 .6em}.opts b{font:700 calc(var(--opt)*.42)/1.1 var(--cov)}.p .opts b{font-size:calc(25*var(--k))}.opts .no{background:none;color:var(--g);box-shadow:inset 0 0 0 2px var(--line)}.opts .no b{text-decoration:line-through}.opts small{font-size:var(--s)}
 .bar{display:flex;align-items:center;gap:calc(var(--gap)*.6);flex-wrap:wrap}
-.prev{margin-left:auto;box-shadow:none;color:var(--g)}.say{flex:1 1 40%}.prog{position:absolute;left:0;right:0;top:0;height:calc(10*var(--k));min-height:5px}.prog i{display:block;height:100%;background:var(--c);transition:width .2s ease-out}
+.prev{margin-left:auto;box-shadow:none;color:var(--g)}.say{flex:1 1 40%}.prog{position:absolute;left:0;right:0;top:0;height:calc(10*var(--k));min-height:6px;background:#DADAE0}.prog i{display:block;height:100%;background:var(--K);transition:width .2s ease-out}
 .big{display:flex;align-items:center;gap:var(--gap);flex-wrap:wrap}.big b{font:700 var(--h2)/1 var(--cov)}.big span{font-size:var(--m);font-weight:700}.note{text-wrap:pretty}
 /* 추리 */
 .case{flex:0 0 42%}.plate{position:relative;flex:1;min-height:0;width:100%;margin:var(--gap) 0;fill:none;stroke:currentColor;stroke-width:3.5;stroke-linecap:square}
@@ -131,7 +131,7 @@ html.l{--h1:calc(84*var(--k));--h2:calc(46*var(--k));--story:calc(38*var(--k));-
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style></head><body>
 <div id="app"></div>
-<script src="cases.js"></script><script src="art.js"></script><script src="sets.js"></script><script src="ex.js"></script><script src="daechi.js"></script><script src="ww.js"></script><script src="ww2.js"></script>
+<script src="cases.js"></script><script src="art.js"></script><script src="sets.js"></script><script src="ex.js"></script><script src="daechi.js"></script><script src="ww.js"></script><script src="ww2.js"></script><script src="books.js"></script>
 <script>{
 const W=window.WORDS,C=window.CASES,app=document.getElementById('app'),root=document.documentElement;
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -170,7 +170,7 @@ const speak=t=>{const s=()=>{try{speechSynthesis.cancel();const u=new SpeechSynt
 
 /* 상태. v: home story solve end book review */
 let S={m:0,v:'home',c:Math.max(0,C.findIndex(c=>!rec[c.id])),s:0,card:false,no:[],w:null,q:[]},P=null;
-const ids=t=>[...t.matchAll(/\{(w\d+)\}/g)].map(m=>m[1]);
+const ids=t=>[...t.matchAll(/\{([vw]\d+)\}/g)].map(m=>m[1]);
 const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
 const cur=()=>S.v==='review'?S.q[0]:ids(C[S.c].s[S.s])[0];
 const form=id=>S.v==='review'?P.q.f:(W[id].a||W[id].w);
@@ -180,7 +180,7 @@ function puzzle(){const id=cur();
 function choose(o){if(o===form(cur()))return solved();if(!P.no.length)wrong(cur());P.no.push(o)}
 function solved(){const id=cur(),o=rec[id];
   if(S.v==='review'){const n=P.help||P.no.length?0:Math.min((o?.n||0)+1,5);wsave(id,{n,due:day(DAYS[n]),e:(o?.e||0)+1});if(!P.no.length&&!P.help)right(id)}
-  else{S.m=Math.max(S.m,S.s+1);if(!o?.due)wsave(id,{n:0,due:day(DAYS[0])})}
+  else{S.m=Math.max(S.m,S.s+1);if(!o?.due){const n=W[id].set&&!P.no.length&&!P.help?3:0;wsave(id,{n,due:day(DAYS[n])})}}
   S.card=true;speak(form(id))}
 function next(){S.card=false;
   if(S.v==='review'){S.q.shift();if(S.q.length)puzzle();else if(S.td){tdone('rev');act.tnx()}else go({v:'home'});return}
@@ -195,7 +195,7 @@ const side=(c,t=c.t)=>`<aside class="side">${big(c)}<h2>${t}</h2><button class="
 const from=id=>C.find(c=>c.s.some(s=>s.includes('{'+id+'}')));
 
 const keepb=id=>`<button class="btn keep" data-a="keep" data-i="${id}" aria-pressed="${inNote(id)}">${inNote(id)?'오답노트에 담았어':'오답노트에 담기'}</button>`;
-const plain=t=>t.replace(/\{(w\d+)\}/g,(_,i)=>W[i].a||W[i].w);
+const plain=t=>t.replace(/\{([vw]\d+)\}/g,(_,i)=>W[i].a||W[i].w);
 function work(back,full){const id=cur(),w=W[id],prev=back?'<button class="btn prev" data-a="prev">이전 문장</button>':'';
   if(S.card)return `<div class="work"><div class="big"><b>${w.w}</b><button class="btn i" data-a="say" data-t="${w.w}" aria-label="낱말 듣기">${ic('say')}</button><span>${w.k}</span></div><p class="note">${w.n||w.d+' · = '+w.y+(w.o?' · ↔ '+w.o:'')}</p><div class="bar"><button class="btn main" data-a="next">다음</button><button class="btn" data-a="say" data-t="${esc(full)}">문장 듣기</button>${keepb(id)}${prev}</div></div>`;
   return `<div class="work"><div class="opts">${P.opts.map((o,i)=>{const no=P.no.includes(o);return `<button data-a="choose" data-i="${i}" ${no?'class="no" disabled':''}><b>${o}</b>${no?`<small>${KO[o]||Object.values(W).find(w=>w.w===o)?.k||''}</small>`:''}</button>`}).join('')}</div><div class="bar">${P.help<2?`<button class="btn" data-a="hint">${P.help?'우리말 뜻 보기':'힌트 보기'}</button>`:''}<span class="say" role="status">${P.help?w.d+(P.help>1?' · ':''):''}${P.help>1?w.k:''}</span>${prev}</div></div>`}
@@ -203,16 +203,17 @@ function work(back,full){const id=cur(),w=W[id],prev=back?'<button class="btn pr
 function draw(){const c=C[S.c],f=document.activeElement?.dataset,fk=f?.a&&`[data-a="${f.a}"]${f.i?`[data-i="${f.i}"]`:''}`;
   let h='',st=col(c);
   if(S.v==='home'){
-    h=C.map((x,i)=>`<section class="bk ${i===S.c?'on':''}" style="${col(x)}"><button class="spine" data-a="pick" data-i="${i}"><h2>${x.t}</h2><svg viewBox="0 0 120 130" aria-hidden="true">${ART[x.id].s}</svg></button><div class="cover">${big(x)}<h1>${x.t}</h1><p>${x.h}</p><button class="btn main" data-a="open">${rec[x.id]?'다시 읽기':'이야기 읽기'}</button></div>${rec[x.id]?'<i class="rib" role="img" aria-label="다 읽은 책"></i>':''}</section>`).join('')
+    const vis=C.map((x,i)=>i).sort((a,b)=>!!rec[C[a].id]-!!rec[C[b].id]||a-b).slice(0,5).sort((a,b)=>a-b);if(!vis.includes(S.c))S.c=vis[0];
+    h=vis.map(i=>[C[i],i]).map(([x,i])=>`<section class="bk ${i===S.c?'on':''}" data-n="${i}" style="${col(x)}"><button class="spine" data-a="pick" data-i="${i}"><h2>${x.t}</h2><svg viewBox="0 0 120 130" aria-hidden="true">${ART[x.id].s}</svg></button><div class="cover">${big(x)}<h1>${x.t}</h1><p>${x.h}</p><button class="btn main" data-a="open">${rec[x.id]?'다시 읽기':'이야기 읽기'}</button></div>${rec[x.id]?'<i class="rib" role="img" aria-label="다 읽은 책"></i>':''}</section>`).join('')
     +`<nav class="tools">${(()=>{const t=plan(),n=t.l.filter(k=>!t.ok.includes(k)).length;return `<div class="w big1" data-a="today"><button data-a="today"><span>오늘 <br class="tb">할 일</span><small>${n?n+'개 남음':'다 했어'}</small></button>${n?`<button class="btn main" data-a="tgo">${t.ok.length||left(tnext())?'이어서':'시작'}</button>`:''}</div>`})()}<button class="g" data-a="sets">한꺼번에 외우기</button><button data-a="book">단어장<small>${note().length?'오답노트 '+note().length+'개':''}</small></button></nav>`}
-  if(S.v==='story'){const t=c.s[S.s],[a,b]=t.split(/\{w\d+\}/);
+  if(S.v==='story'){const t=c.s[S.s],[a,b]=t.split(/\{[vw]\d+\}/);
     h=side(c)+`<main class="pg"><span class="prog" aria-hidden="true"><i style="width:${(S.s+(S.card?1:0))/(c.s.length+1)*100}%"></i></span><div class="text"><div>${esc(a)}${S.card?`<span class="got">${form(cur())}</span>`:blank}${esc(b)}</div></div>${work(S.s>0,plain(t))}</main>`}
   if(S.v==='review'&&W[S.q[0]].set){const w=W[S.q[0]];st=col2(w.set);h=`<aside class="side vol">${step('rev')}<h2>복습하기</h2><button class="btn" data-a="today">오늘 할 일</button></aside>`+`<main class="pg"><div class="text"><div>${gapd(S.card?P.q.t:hide(P.q.t,P.opts),S.card&&`<span class="got">${cap1(P.q.t,w.w)}</span>`)}</div></div>${work(false,P.q.t.replace('{}',w.w))}</main>`}
   else if(S.v==='review'){const id=S.q[0],o=from(id),[a,b]=(S.card?P.q.t:hide(P.q.t,P.opts)).split('{}');st=col(o);
     h=`<aside class="side vol">${step('rev')}<h2>복습하기</h2><button class="btn" data-a="today">오늘 할 일</button></aside>`+`<main class="pg"><div class="text"><div>${esc(a)}${S.card?`<span class="got">${cap1(P.q.t,form(id))}</span>`:blank}${esc(b)}</div></div>${work(false,P.q.t.replace('{}',form(id)))}</main>`}
   if(BULK.includes(S.v)){h=drawBulk();st=M?col2(M.s):''}
   if(S.v==='solve')h=`<aside class="side case"><h2>${c.t}</h2><svg class="plate" viewBox="${c.v||'8 10 548 408'}" role="img" aria-label="증거 그림">${c.g}</svg><p>${c.f}</p><button class="btn" data-a="home">책장</button></aside><main class="pg"><div class="roll"><h2 class="q">${c.q}</h2><div class="who">${c.o.map((o,i)=>{const no=S.no.includes(i);return `<button data-a="who" data-i="${i}" ${no?'class="no" disabled':''}><b>${o.n}</b>${no?`<em style="font-style:normal">${o.y}</em>`:`<span>${o.l}</span>`}</button>`}).join('')}</div></div><div class="bar foot"><button class="btn" data-a="again">이야기 다시 읽기</button></div></main>`;
-  if(S.v==='end'){const o=c.o.find(o=>o.ok);h=side(c)+`<main class="pg"><div class="roll"><h2 class="q">${o.n}</h2><p class="end">${c.e}</p><p class="cl">이 책에서 배운 단어 ${c.s.flatMap(ids).length}개야. 누르면 소리가 나.</p><div class="chips">${c.s.flatMap(ids).map(i=>`<button class="btn" data-a="say" data-t="${W[i].w}">${ic('say')}${W[i].w}</button>`).join('')}</div></div><div class="bar foot"><button class="btn main" data-a="home">책 덮기</button><button class="btn" data-a="say" data-t="${esc(c.e)}">이야기 듣기</button><span class="say">${tnext()?"다음은 ‘오늘 할 일’이야.":"새로 배운 단어는 단어장에 있어."}</span></div></main>`}
+  if(S.v==='end'){const o=c.o.find(o=>o.ok);h=side(c)+`<main class="pg"><div class="roll"><h2 class="q">${o.n}</h2><p class="end">${c.e}</p><p class="cl">이 책에 나온 단어 ${c.s.flatMap(ids).length}개야. 누르면 소리가 나.</p><div class="chips">${c.s.flatMap(ids).map(i=>`<button class="btn" data-a="say" data-t="${W[i].w}">${ic('say')}${W[i].w}</button>`).join('')}</div></div><div class="bar foot">${S.tc?`<button class="btn main" data-a="tnx">${tnext()?TD[tnext()][0]:'오늘 끝내기'}</button>`:'<button class="btn main" data-a="home">책 덮기</button>'}<button class="btn" data-a="say" data-t="${esc(c.e)}">이야기 듣기</button><span class="say">${S.tc?"사건을 해결했어.":tnext()?"다음은 ‘오늘 할 일’이야.":"새로 배운 단어는 단어장에 있어."}</span></div></main>`}
   if(S.v==='book'){const nt=note(),all=known().sort((a,b)=>rec[b].at-rec[a].at||(a<b?1:-1)),N=S.tab!=='all',k=[...(N?nt:all)];
     // 노트에서 막 뺀 말은 자리를 떠날 때까지 보여 준다
     if(N&&S.w&&!k.includes(S.w)&&W[S.w])k.unshift(S.w);
@@ -226,21 +227,22 @@ function draw(){const c=C[S.c],f=document.activeElement?.dataset,fk=f?.a&&`[data
   const wl=document.querySelector('.words');if(wl){wl.scrollTop=sc[0];wl.scrollLeft=sc[1]}
   if(fk)document.querySelector(fk)?.focus({preventScroll:true});
 }
-const act={home(){go({td:0,v:'home',c:rec[C[S.c].id]?Math.max(0,C.findIndex(c=>!rec[c.id])):S.c})},
+const act={home(){go({td:0,tc:0,v:'home',c:rec[C[S.c].id]?Math.max(0,C.findIndex(c=>!rec[c.id])):S.c})},
   pick(e){S.c=+e.i},
   open(){const same=S.at===S.c&&!rec[C[S.c].id]&&S.pv&&(P||S.pv.card||S.pv.v==='solve');
-    if(same)go(S.pv);else go({v:'story',s:0,m:0,no:[],at:S.c});
+    let o=null;try{o=JSON.parse(localStorage.getItem('rua-pv'))}catch{}
+    if(same)go(S.pv);else if(o&&o.id===C[S.c].id&&!rec[o.id]&&o.s<C[S.c].s.length)go({v:o.v==='solve'?'solve':'story',s:o.s,m:o.s,no:[],at:S.c});else go({v:'story',s:0,m:0,no:[],at:S.c});
     if(S.v==='story'&&!S.card&&P?.id!==S.c+'-'+S.s){puzzle();P.id=S.c+'-'+S.s}},
   choose(e){choose(P.opts[+e.i])},hint(){P.help++},next,
   prev(){go({s:S.s-1,card:true})},
   keep(e){put(e.i,!inNote(e.i))},tab(e){S.tab=e.i;S.w=null},
   again(){go({v:'story',s:0,m:C[S.c].s.length,card:true})},
-  who(e){const i=+e.i;if(C[S.c].o[i].ok){if(!rec[C[S.c].id])save(C[S.c].id,{done:1});go({v:'end'})}else S.no=[...S.no,i]},
+  who(e){const i=+e.i;if(C[S.c].o[i].ok){if(!rec[C[S.c].id])save(C[S.c].id,{done:1});if(C[S.c].set)tdone('case');go({v:'end'})}else S.no=[...S.no,i]},
   review(){const q=shuffle(due()).slice(0,20);if(q.length){go({v:'review',q});puzzle()}},
   book(){go({td:0,v:'book',w:null,tab:note().length?'note':'all'});scrollTo(0,0)},word(e){S.w=e.i;scrollTo(0,0)},say(e){speak(e.t)}};
 function run(a,d={}){ // 하던 자리를 기억해 두었다가 사건을 다시 열 때 이어 간다
   if(a==='home'&&['story','solve'].includes(S.v))S.pv={v:S.v,s:S.s,card:S.card,no:S.no};
-  if(a==='who')S.pv=null;act[a](d);if(a==='pick'){document.querySelectorAll('.bk').forEach((x,i)=>x.classList.toggle('on',i===S.c));document.querySelector('.on [data-a=open]').focus({preventScroll:true})}else draw();if(a!=='say'){mind();snap()}if(a==='home'&&db&&Date.now()-PT>60000)pull(db).catch(()=>{})}
+  if(a==='who')S.pv=null;act[a](d);if(a==='pick'){document.querySelectorAll('.bk').forEach((x,i)=>x.classList.toggle('on',+x.dataset.n===S.c));document.querySelector('.on [data-a=open]').focus({preventScroll:true})}else draw();if(a!=='say'){mind();snap()}if(['story','solve'].includes(S.v)&&!rec[C[S.c].id])try{localStorage.setItem('rua-pv',JSON.stringify({id:C[S.c].id,v:S.v,s:S.s}))}catch{}if(a==='home'&&db&&Date.now()-PT>60000)pull(db).catch(()=>{})}
 app.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(b&&!b.disabled&&!(b.matches('.foot .btn,.big1 *')&&(M?.td||S.td||S.v==='today')&&Date.now()-T0<350))run(b.dataset.a,b.dataset)});
 addEventListener('keydown',e=>{if(e.metaKey||e.ctrlKey||e.altKey||!['story','review'].includes(S.v))return;
   if(S.card){if(e.key==='Enter'&&!e.target.closest('button')){e.preventDefault();run('next')}return}
@@ -250,8 +252,8 @@ addEventListener('keydown',e=>{if(e.metaKey||e.ctrlKey||e.altKey||!['story','rev
 const col2=s=>`--c:${s.c};--i:${s.i};--a:${s.c};--d:${s.c}`;
 const BULK=['today','sets','scan','study','drill','ready','result','spell','spelt'];
 let M=null,tick=0;
-/* 번호는 학년 차례로 매긴다. 오늘 할 일은 루아 수준인 5학년 교재 단어부터(ORD) 나온다 */
-const ORD=[...SETS],nextSet=()=>ORD.find(s=>!seen(s));
+/* 번호는 학년 차례로 매긴다. 오늘 할 일(ORD)도 루아 수준인 3~4학년부터 번호 차례로 나온다 */
+const ORD=[...SETS],nextSet=()=>SETS.find(s=>!seen(s));
 /* 31~40번째 묶음은 5권과 6권 낱말이 섞여 있다(바깥 목록과 대조해 확인). 표시를 사실대로 */
 SETS.forEach(s=>{const n=+s.id.slice(1);if(n>=31&&n<=40)s.g='5~6학년'});
 SETS.sort((a,b)=>{const g=s=>{const m=s.g.match(/\d+/g).map(Number);return m[0]+(m[1]?.5:0)};return g(a)-g(b)||ORD.indexOf(a)-ORD.indexOf(b)}).forEach((s,i)=>{s.n=i+1;[s.c,s.i]=[['#EB4D34','#17181C'],['#0F6B62','#FFFFFF'],['#F4C63D','#17181C'],['#2C50D8','#FFFFFF'],['#F2A9BC','#17181C']][(i%5+3*(i/5|0))%5]});
@@ -282,13 +284,16 @@ function advance(){const[id,m]=M.q.shift(),ok=M.a.pick===id;if(m==='s')wsave(id,
 const unspelt=()=>M.s.w.filter(i=>!(rec[M.s.id]?.sp||[]).includes(i));
 const turn=id=>wsave(id,{e:(rec[id]?.e||0)+1});
 const typed=(c)=>{if(M.bad)return;if(c==='<')M.t=M.t.slice(0,-1);else if(M.t.length<16)M.t+=c};
-const TD={rev:['복습하기','전에 배운 단어를 새 문장으로 풀어'],scan:['모르는 단어 고르기','새 묶음에서 모르는 단어만 눌러'],learn:['새 단어 외우기','먼저 외우고 문장으로 시험 봐'],spell:['철자 쓰기','오늘 외운 단어를 직접 써'],note:['오답노트 풀기','자주 틀린 단어만 다시 풀어']};
-const fresh=()=>Object.keys(W).filter(i=>W[i].set&&inNote(i)&&!rec[i]?.due);
+const TD={rev:['복습하기','전에 배운 단어를 새 문장으로 풀어'],scan:['모르는 단어 고르기','새 묶음에서 모르는 단어만 눌러'],learn:['새 단어 외우기','먼저 외우고 문장으로 시험 봐'],case:['범인 찾기','외운 단어로 이야기를 풀고 범인을 골라'],spell:['철자 쓰기','오늘 외운 단어를 직접 써'],note:['오답노트 풀기','자주 틀린 단어만 다시 풀어']};
+/* 끝까지 본 묶음의 단어만 새 단어로 친다 */
+const fresh=()=>Object.keys(W).filter(i=>W[i].set&&seen(W[i].set)&&inNote(i)&&!rec[i]?.due);
 const cap=()=>due().length>20?30:20;
-const plan=()=>{if(rec.today?.d===day())return rec.today;
+// 시작 학년을 바꾸기 전에 골라 둔 단어로 짠 계획이면 새로 짠다
+const stale=t=>!t.ok.includes('learn')&&t.ids.some(i=>W[i]?.set&&!seen(W[i].set));
+const plan=()=>{if(rec.today?.d===day()&&!stale(rec.today))return rec.today;
   const nx=nextSet(),l=[];if(due().length)l.push('rev');
   const f=fresh().length,u=due().length,nw=u>60?0:u>20?4:8;if(!nw||(!f&&!nx)){if(note().some(i=>rec[i]?.due))l.push('note')}
-  else{if(f<nw&&nx)l.push('scan');if(f||nx)l.push('learn','spell')}
+  else{if(f<nw&&nx)l.push('scan');if(f||nx)l.push('learn');if(C.some(c=>c.set&&!rec[c.id]&&(nx?.id===c.set||seen(SETS.find(s=>s.id===c.set)))))l.push('case');if(f||nx)l.push('spell')}
   return {d:day(),l,nw,ok:[],ids:[]}};
 const tsave=p=>save('today',{...plan(),...p});
 const tdone=k=>{if(rec.today?.d!==day())return;const t=plan();let ok=[...new Set([...t.ok,k])];if(k==='scan'&&!fresh().length)ok=[...new Set([...ok,'learn','spell'])];tsave({ok})};
@@ -304,9 +309,10 @@ const checked=()=>{M.chk=0;fade=true;if(M.miss.length&&!M.cr){M.cr=1;M.t0=Date.n
 const scanTd=(s,c)=>{M={s,all:s.w,mark:s.w.filter(inNote),td:'scan',c,t0:Date.now()};go({v:'scan'})};
 Object.assign(act,{
   today(){go({v:'today',td:0})},tnx(){rec.today?.d===day()&&tnext()?act.tgo():act.today()},
-  tgo(){const k=tnext(),t=plan();if(!k)return act.today();if(rec.today?.d!==day()){tsave({});}
+  tgo(){const k=tnext(),t=plan();if(!k)return act.today();if(rec.today?.d!==day()||stale(rec.today)){tsave({});}
     if(k==='rev'){const q=shuffle(due()).slice(0,cap());if(!q.length){tdone('rev');return act.tgo()}go({v:'review',q,td:1});puzzle();return}
     if(k==='scan'){const s=nextSet();if(!s||fresh().length>=(t.nw||8)){tdone(k);return act.tgo()}scanTd(s,1);return}
+    if(k==='case'){const i=C.findIndex(c=>c.set&&!rec[c.id]&&seen(SETS.find(s=>s.id===c.set)));if(i<0){tdone(k);return act.tgo()}S.c=i;S.tc=1;return act.open()}
     const o=left(k);if(o){M=o.M;go({v:o.v});if(o.v==='drill'&&M.a.pick)advance();return}
     if(k==='spell'){const w=t.ids;if(!w.length){tdone(k);return act.tgo()}M={s:tset(w,'오늘'),all:w,mark:[...w],td:k};act.spell();return}
     const w=k==='note'?note().filter(i=>rec[i]?.due).slice(0,20):t.ids.length?t.ids:fresh().slice(0,t.nw||8);if(!w.length){tdone(k);return act.tgo()}
