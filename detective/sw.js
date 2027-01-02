@@ -1,0 +1,8 @@
+// 루아 낱말 전용 저장 관리자. 인터넷이 되면 언제나 새 화면, 안 되면 저장해 둔 화면
+var V='dc27f29407',CACHE='detective-'+V,FILES=["./", "art.js?v=dc27f29407", "books.js?v=dc27f29407", "cases.js?v=dc27f29407", "daechi.js?v=dc27f29407", "ex.js?v=dc27f29407", "fsrs.js?v=dc27f29407", "sets.js?v=dc27f29407", "ww.js?v=dc27f29407", "ww2.js?v=dc27f29407", "fonts/ArchivoNarrow-Bold.woff2", "fonts/Newsreader-Medium.woff2", "fonts/Pretendard.woff2", "icon180.png", "manifest.webmanifest"];
+self.addEventListener('install',function(e){e.waitUntil(caches.open(CACHE).then(function(c){return c.addAll(FILES.map(function(f){return new Request(f,{cache:'reload'})}))}).then(function(){return self.skipWaiting()}))});
+self.addEventListener('activate',function(e){e.waitUntil(caches.keys().then(function(ks){return Promise.all(ks.filter(function(k){return /^detective-/.test(k)&&k!==CACHE}).map(function(k){return caches.delete(k)}))}).then(function(){return self.clients.claim()}))});
+self.addEventListener('fetch',function(e){var u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==location.origin)return;
+  if(e.request.mode==='navigate'){e.respondWith(new Promise(function(ok){var done=0,old=function(){return caches.match('./')},t=setTimeout(function(){old().then(function(r){if(r&&!done){done=1;ok(r)}})},2500);
+    fetch(e.request.url,{cache:'no-cache'}).then(function(r){clearTimeout(t);if(done)return;if(r.ok){done=1;ok(r)}else old().then(function(o){done=1;ok(o||r)})}).catch(function(){clearTimeout(t);if(!done)old().then(function(r){done=1;ok(r||Response.error())})})}));return}
+  e.respondWith(caches.match(e.request).then(function(hit){return hit||fetch(e.request)}))});

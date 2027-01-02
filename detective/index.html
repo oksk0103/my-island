@@ -2,6 +2,7 @@
 <html lang="ko"><head><meta charset="utf-8">
 <title>루아 낱말 탐정</title>
 <meta name="claude:search" content="An English vocabulary flashcard app for a child. One pile of cards a day: see the word, recall the meaning, flip, and press knew it or did not. Cards return just before they are forgotten (FSRS, as in Anki). Collecting all the cards of a picture-book cover opens a short story. Bold flat colours and large condensed type; also flash cards or a spaced repetition deck.">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon180.png"><link rel="icon" href="icon180.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="루아 낱말"><meta name="theme-color" content="#17181C">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <style>
 @font-face{font-family:AN;font-weight:700;src:url(fonts/ArchivoNarrow-Bold.woff2)}
@@ -36,7 +37,7 @@ svg{fill:currentColor;display:block}.ic{width:1.3em;height:1.3em;fill:currentCol
 .sh{flex:1;overflow-y:auto;min-height:0}.sh .row{display:flex;align-items:center;gap:1em;width:100%;background:var(--c);color:var(--i);padding:0 var(--p);min-height:calc(104*var(--k))}.sh .row h1{font-size:calc(var(--ex)*1.1)}.sh .row small{margin-left:auto;font-size:var(--s);white-space:nowrap}.sh .row svg{width:calc(52*var(--k));height:calc(56*var(--k));flex:none}.sh .row.lk{background:#E6E6EA;color:var(--g)}
 .hd0{flex:none;background:var(--K);color:#fff;display:flex;align-items:center;gap:1em;padding:calc(20*var(--k)) var(--p)}.hd0 h2{font-size:calc(var(--b)*1.4)}.hd0.c{background:var(--c);color:var(--i)}.hd0 h1{font-size:calc(var(--ex)*1.05)}
 .tb{width:100%;border-collapse:collapse}.tb th,.tb td{text-align:right;padding:calc(15*var(--k)) calc(10*var(--k));border-bottom:2px solid var(--line);white-space:nowrap;font-weight:600}.tb th{font-size:var(--s);color:var(--g)}.tb th:first-child,.tb td:first-child{text-align:left;padding-left:var(--p)}.tb th:last-child,.tb td:last-child{padding-right:var(--p)}.tb td b{font:700 1.3em/1 var(--cov)}.tb .btn.on{background:var(--K);color:#fff;box-shadow:none}
-.sec{padding:calc(28*var(--k)) var(--p) calc(10*var(--k))}.sec p{color:var(--g);font-size:var(--s)}.hl button{display:flex;gap:1em;align-items:baseline;width:100%;padding:calc(13*var(--k)) var(--p);border-bottom:2px solid var(--line)}.hl b{font:700 calc(var(--b)*1.35)/1.1 var(--cov);flex:0 0 36%}.hl small{margin-left:auto;color:var(--g);font-size:var(--s);white-space:nowrap}
+.sec{padding:calc(28*var(--k)) var(--p) calc(10*var(--k))}.sec p{color:var(--g);font-size:var(--s)}.bk p+p{margin:12px 0 24px;color:var(--K)}.hl button{display:flex;gap:1em;align-items:baseline;width:100%;padding:calc(13*var(--k)) var(--p);border-bottom:2px solid var(--line)}.hl b{font:700 calc(var(--b)*1.35)/1.1 var(--cov);flex:0 0 36%}.hl small{margin-left:auto;color:var(--g);font-size:var(--s);white-space:nowrap}
 .pg{flex:1;min-height:0;overflow-y:auto;padding:calc(36*var(--k)) var(--p)}.rd p{font:500 calc(var(--ex)*1)/1.5 var(--read);text-wrap:pretty}.rd p+p{margin-top:.7em}.rd b{box-shadow:inset 0 -.36em #F4C63D88}
 .pg .qh{font-size:calc(var(--ex)*1.35);line-height:1.12;margin-bottom:.6em}.who{display:flex;flex-direction:column;gap:calc(14*var(--k))}.who button{box-shadow:inset 0 0 0 2px var(--K);padding:calc(18*var(--k)) calc(22*var(--k));min-height:56px}.who b{display:block;font:700 calc(var(--ex)*.86)/1.2 var(--cov)}.who span{font:500 calc(var(--en)*1)/1.4 var(--read)}.who em{font-style:normal;font-size:var(--s)}.who .no{opacity:.6}.plate{background:var(--c);color:var(--i);padding:calc(16*var(--k)) var(--p);flex:none}.plate svg{width:100%;max-height:34vh}.plate p{font-family:var(--cov);margin-top:.3em}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:.8em}.chips .btn{font:700 var(--en)/1 var(--cov)}
@@ -50,7 +51,7 @@ svg{fill:currentColor;display:block}.ic{width:1.3em;height:1.3em;fill:currentCol
 .sm .cn,.sm .fin{margin:12px 0;gap:22px}.sm .cd{padding:14px 18px}.sm .td{padding-top:16px;padding-bottom:16px}.sm .q .t{padding:.2em 0}.sm .ex{margin-top:12px;padding-top:10px}.sm .ko{margin-top:8px}.wl{margin-top:calc(18*var(--k));font:700 calc(var(--w)*.28)/1.34 var(--cov);overflow:hidden}.ls .wl{font-size:calc(var(--w)*.34)}.wl b{opacity:.42;margin-right:.45em;display:inline-block}.wl b.y{opacity:1}.f .wl{font-size:calc(var(--w)*.34)}.sm .nb{padding-top:16px;padding-bottom:16px}.sm .nb h1{font-size:calc(var(--w)*.46)}.sm .nb .dots{margin-top:12px}.sm .nb .dots i{height:12px}.sm .nb .btn{flex:none}.sm .top{padding-top:10px;padding-bottom:10px;gap:14px}.sm .bar{padding-top:10px;padding-bottom:12px}
 </style></head><body>
 <div id="app"></div>
-<script src="cases.js"></script><script src="art.js"></script><script src="sets.js"></script><script src="ex.js"></script><script src="daechi.js"></script><script src="ww.js"></script><script src="ww2.js"></script><script src="books.js"></script><script src="fsrs.js"></script>
+<script src="cases.js?v=dc27f29407"></script><script src="art.js?v=dc27f29407"></script><script src="sets.js?v=dc27f29407"></script><script src="ex.js?v=dc27f29407"></script><script src="daechi.js?v=dc27f29407"></script><script src="ww.js?v=dc27f29407"></script><script src="ww2.js?v=dc27f29407"></script><script src="books.js?v=dc27f29407"></script><script src="fsrs.js?v=dc27f29407"></script>
 <script>{
 const W=window.WORDS,C=window.CASES,app=document.getElementById('app'),root=document.documentElement;
 const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
@@ -58,7 +59,9 @@ const IC={say:'<path d="M5 11v6h4l6 5V6L9 11zM19 10.5a5 5 0 0 1 0 7M22 7.5a9 9 0
 const ic=n=>`<svg class="ic" viewBox="0 0 28 28" aria-hidden="true">${IC[n]}</svg>`;
 /* 기록: 기기에 먼저, db가 되면 기기 사이에도. rec[단어]={f:FSRS 카드, due:날짜, at}, rec[책]={done}, rec.day={d,nw,rv,ok,sn,mo}, rec.cfg={g} */
 let rec={},db=null;
-try{const o=JSON.parse(localStorage.getItem('rua-det')||'{}');if(o&&typeof o==='object'&&!Array.isArray(o))for(const k in o)if(o[k]&&typeof o[k]==='object')rec[k]=o[k]}catch{}
+const num=x=>typeof x==='number'&&isFinite(x),sane=v=>!!v&&typeof v==='object'&&!Array.isArray(v)&&(!v.f||num(v.f.due)&&num(v.f.stability)&&v.f.stability>0&&num(v.f.difficulty)&&num(v.f.reps)&&num(v.f.last_review)&&[1,2,3].includes(v.f.state));
+try{const o=JSON.parse(localStorage.getItem('rua-det')||'{}');if(o&&typeof o==='object'&&!Array.isArray(o))for(const k in o)if(sane(o[k]))rec[k]=o[k]}catch{}
+if(!window.claude)try{navigator.storage?.persist?.().catch(()=>{})}catch{}
 const keep=()=>{try{localStorage.setItem('rua-det',JSON.stringify(rec))}catch{}};
 let kt=0;const keepSoon=()=>{if(!kt)kt=setTimeout(()=>{kt=0;keep()},0)};
 const save=(id,v)=>{rec[id]={...v,at:Math.max(Date.now(),(rec[id]?.at||0)+1)};keepSoon();send(id)};
@@ -100,11 +103,13 @@ const NEW=8,REV=40,SEE=30,MAX=120;
 const today=()=>{const t=rec.day;return t&&t.d===day()?t:{d:day(),nw:0,rv:0,ok:0,sn:0,mo:0}};
 const full=()=>{const t=today();return (t.al||0)>=MAX+(t.mo||0)*5}; // 아무리 틀려도 하루는 여기까지
 const learn=()=>full()?[]:ALL.filter(i=>(st(i)===1||st(i)===3)&&dueDay(i)<=day()).sort((a,b)=>rec[a].f.due-rec[b].f.due);
-const revAll=()=>ALL.filter(i=>st(i)===2&&dueDay(i)<=day()).sort((a,b)=>dueDay(a)<dueDay(b)?-1:dueDay(a)>dueDay(b)?1:a<b?-1:1);
+// 밀렸을 때는 아직 기억날 만한 것부터 (Anki가 밀린 복습에 권하는 차례). 오래된 것부터 하면 거의 다 틀려서 더 밀린다
+const rt=i=>{const c=card(i);return (Date.now()-c.last_review)/c.stability};
+const revAll=()=>ALL.filter(i=>st(i)===2&&dueDay(i)<=day()).sort((a,b)=>rt(a)-rt(b));
 const rev=()=>full()?[]:revAll().slice(0,Math.max(0,REV-today().rv));
 const startAt=()=>{const g=rec.cfg?.g;const i=SETS.findIndex(s=>s.g===g);return i<0?0:i};
 const fresh=()=>{const i=startAt();return [...SETS.slice(i),...SETS.slice(0,i)].flatMap(s=>s.w).filter(i=>!st(i))};
-const quota=()=>{const t=today(),b=revAll().length+t.rv+2*ALL.filter(i=>(st(i)===1||st(i)===3)&&(rec[i].fd!==t.d||rec[i].fc>=3)).length,cap=b>45?0:b>25?4:NEW;return full()||t.sn>=SEE+(t.mo||0)*5?0:Math.max(0,cap+(t.mo||0)-t.nw)};
+const quota=()=>{const t=today(),b=revAll().length+t.rv+2*ALL.filter(i=>(st(i)===1||st(i)===3)&&(rec[i].fd!==t.d||rec[i].fc>=3)).length,cap=b>80?0:b>45?2:b>25?4:NEW;return full()||t.sn>=SEE+(t.mo||0)*5?0:Math.max(0,cap+(t.mo||0)-t.nw)};
 const counts=()=>{const n=Math.min(quota(),fresh().length);return [n,learn().length,rev().length]};
 /* 다음 카드: 시간이 된 배우는 카드 → 복습 세 장에 새 카드 한 장 → 남은 배우는 카드는 조금 일찍 */
 const pick=()=>{const l=learn(),now=Date.now(),ready=l.filter(i=>rec[i].f.due<=now&&i!==S.last),r=rev().filter(i=>i!==S.last),n=quota()?fresh():[];
@@ -152,8 +157,8 @@ const nextCard=()=>{const id=pick();if(!id){S.v='done';S.id=null;return}S={...S,
 const iv=(c,g)=>{const now=S.nt=new Date(),n=F.next(c,now,g).card,d=Math.round((n.due-now)/DAY);return n.state!==2?'오늘 다시':d<2?'내일 다시':d<30?d+'일 뒤에 다시':Math.round(d/30)+'달 뒤에 다시'};
 /* 채점. 한 장을 되돌릴 수 있게 앞 상태를 남긴다 */
 const grade=(id,g,ok,now=new Date(),miss=0,ck=0)=>{const was=st(id),c0=card(id)||FSRS.createEmptyCard(now),c=F.next(c0,now,g).card,t=today();
-  // 처음부터 알던 단어는 한 달쯤 뒤에 한 번 더 확인한다 (날마다 복습에 쌓이지 않게)
-  if(was===0&&g===R_.Easy){const d=25+(Math.random()*11|0);c.stability=30;c.scheduled_days=d;c.due=new Date(Date.now()+d*DAY)}
+  // 처음부터 알던 단어는 두세 달 뒤에 한 번 더 확인한다 (날마다 복습에 쌓이지 않게)
+  if(was===0&&g===R_.Easy){const d=60+(Math.random()*91|0);c.stability=100;c.scheduled_days=d;c.due=new Date(Date.now()+d*DAY)}
   UN.push({id,r:rec[id]?{...rec[id]}:null,t:{...t},last:S.last,turn:S.turn});if(UN.length>20)UN.shift();
   // 하루에 세 번 틀린 카드는 내일 다시. 찍어서 넘어갈 때까지 붙들고 있지 않는다
   const fc=(rec[id]?.fd===t.d?rec[id].fc||0:0)+(g===R_.Again&&was?1:0);if(fc>=3&&c.state!==2)c.due=new Date(mid(day(1)));
@@ -174,7 +179,7 @@ const two=id=>bluff()>.2&&(st(id)===0||last1(id)); // 찍는 것 같으면 뜻�
 const typed=c=>{if(S.sp.bad)return;const p=S.sp;if(c==='<')p.t=p.t.slice(0,-1);else if(p.t.length<18)p.t+=c};
 
 const act={
-  home(){if(S.v==='card'&&(S.sp?.bad||S.Q?.pick&&S.Q.pick!==S.Q.f))grade(S.id,R_.Again,0,undefined,S.Q?.pick==='?'?0:1,1);S.v='home'},start(){nextCard()},shelf(){S.v='shelf'},deck(){S.v='deck'},
+  home(){if(S.v==='card'&&(S.sp?.bad||S.Q?.pick&&S.Q.pick!==S.Q.f))grade(S.id,R_.Again,0,undefined,S.Q?.pick==='?'?0:1,1);S.v='home'},start(){nextCard()},shelf(){S.v='shelf'},deck(){S.v='deck';S.msg=''},
   flip(){if(S.side||S.Q||S.sp||Date.now()-T<250)return;
     if(st(S.id)&&doubt()){S.Q=quizK(S.id);T=Date.now();return}
     if(!st(S.id))peek.add(S.id);S.side=1;T=Date.now()},
@@ -190,6 +195,10 @@ const act={
   more(){const t=today();save('day',{...t,mo:(t.mo||0)+NEW,sn:0});nextCard()},
   say(e){speak(e.t)},
   grade(e){save('cfg',{...(rec.cfg||{}),g:GR[+e.i]})},
+  out(){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({app:'rua-det',d:day(),rec})],{type:'application/json'}));a.download='루아 낱말 기록 '+day()+'.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),9e3)},
+  into(){const f=document.createElement('input');f.type='file';f.accept='.json,application/json';f.onchange=async()=>{let m='이 파일에서는 기록을 찾지 못했어.';
+    try{const o=JSON.parse(await f.files[0].text()),r=o?.app==='rua-det'&&o.rec;if(r&&typeof r==='object'){let n=0;for(const k in r)if(mine(k)&&sane(r[k])){rec[k]=rec[k]?{...mix(k,rec[k],r[k]),at:Date.now()}:{...r[k]};if(W[k])n++;send(k)}keep();m=`카드 ${n}장의 기록을 되살렸어.`}}catch{}
+    S.msg=m;draw()};f.click()},
   word(e){S={...S,v:'word',wd:e.i,bk:S.v}},back(){S.v=S.bk||'home'},
   book(e){hush();S={...S,v:'read',c:+e.i,no:[]}},
   solve(){hush();S.v='solve';S.no=[]},
@@ -234,7 +243,7 @@ function draw(){let h='';const fa=document.activeElement?.dataset;
     h=`<header class="hd0"><h2>오늘 카드 끝</h2></header><div class="pg"><div class="fin"><div><b>${t.al||0}</b>넘긴 횟수</div><div><b>${t.al?Math.round(t.ok/t.al*100):0}%</b>알았던 비율</div><div><b>${tm}</b>내일 복습</div></div>${b&&open(b)?`<p class="ko">${b.t} 책이 열렸어!</p>`:''}</div><div class="bar">${b&&open(b)?`<button class="b" data-a="book" data-i="${C.indexOf(b)}">책 읽기</button><button class="b o" data-a="home">처음으로</button>`:'<button class="b" data-a="home">처음으로</button>'}</div>`}
   if(S.v==='shelf')h=`<header class="hd0"><button class="btn" data-a="home">처음으로</button><h2>책장</h2></header><div class="sh">${C.map((c,i)=>[c,i]).sort(([a],[b])=>!!open(b)-!!open(a)).map(([c,i])=>open(c)?`<button class="row" style="${acol(c)}" data-a="book" data-i="${i}"><svg viewBox="0 0 120 130" aria-hidden="true">${ART[c.id].s}</svg><h1>${c.t}</h1><small>${rec[c.id]?.done?'다 읽었어':'읽기'}</small></button>`:`<div class="row lk"><h1>${c.t}</h1><small>${wordsOf(c).length}장 중 ${got(c)}장</small></div>`).join('')}</div>`;
   if(S.v==='deck'){const g=SETS[startAt()].g,hard=ALL.filter(i=>st(i)&&(rec[i].b||0)>=2).sort((a,b)=>rec[b].b-rec[a].b).slice(0,60);
-    h=`<header class="hd0"><button class="btn" data-a="home">처음으로</button><h2>모든 카드</h2></header><div class="sh"><table class="tb"><tr><th>학년</th><th>새 카드</th><th>배우는 중</th><th>외운 카드</th><th></th></tr>${GR.map((x,i)=>{const l=SETS.filter(s=>s.g===x).flatMap(s=>s.w),a=[0,0,0];l.forEach(j=>{a[!st(j)?0:got1(j)?2:1]++});return `<tr><td>${x}</td>${a.map(v=>`<td><b>${v}</b></td>`).join('')}<td><button class="btn ${x===g?'on':''}" data-a="grade" data-i="${i}" aria-pressed="${x===g}">${x===g?'여기부터':'고르기'}</button></td></tr>`}).join('')}</table><div class="sec"><h2>자주 틀린 카드</h2><p>${hard.length?'두 번 이상 잊은 카드야. 누르면 크게 보여.':'아직 없어.'}</p></div><div class="hl">${hard.map(i=>`<button data-a="word" data-i="${i}"><b>${W[i].w}</b><span>${W[i].k}</span><small>${rec[i].b}번</small></button>`).join('')}</div></div>`}
+    h=`<header class="hd0"><button class="btn" data-a="home">처음으로</button><h2>모든 카드</h2></header><div class="sh"><table class="tb"><tr><th>학년</th><th>새 카드</th><th>배우는 중</th><th>외운 카드</th><th></th></tr>${GR.map((x,i)=>{const l=SETS.filter(s=>s.g===x).flatMap(s=>s.w),a=[0,0,0];l.forEach(j=>{a[!st(j)?0:got1(j)?2:1]++});return `<tr><td>${x}</td>${a.map(v=>`<td><b>${v}</b></td>`).join('')}<td><button class="btn ${x===g?'on':''}" data-a="grade" data-i="${i}" aria-pressed="${x===g}">${x===g?'여기부터':'고르기'}</button></td></tr>`}).join('')}</table><div class="sec"><h2>자주 틀린 카드</h2><p>${hard.length?'두 번 이상 잊은 카드야. 누르면 크게 보여.':'아직 없어.'}</p></div><div class="hl">${hard.map(i=>`<button data-a="word" data-i="${i}"><b>${W[i].w}</b><span>${W[i].k}</span><small>${rec[i].b}번</small></button>`).join('')}</div>${window.claude?'':`<div class="sec bk"><h2>기록 보관</h2><p>${S.msg||'기록은 이 기기에만 있어. 가끔 파일로 저장해 두면 다른 기기에서도 이어서 할 수 있어.'}</p><p><button class="btn" data-a="out">파일로 저장</button> <button class="btn" data-a="into">파일에서 되살리기</button></p></div>`}</div>`}
   if(S.v==='word')h=`<header class="hd0"><button class="btn" data-a="back">돌아가기</button></header><div class="st" style="padding-top:var(--p)"><div class="cd${dk(S.wd)}" style="${col(S.wd)};margin-bottom:var(--p)">${back(S.wd)}</div></div>`;
   if(['read','solve','end'].includes(S.v)){const c=C[S.c],done=rec[c.id]?.done,hd=`<header class="hd0 c" style="${acol(c)}"><button class="btn" data-a="close">처음으로</button><h1>${c.t}</h1></header>`;
     if(S.v==='read'){const g=c.s.map((t,i)=>[t,i]).reduce((r,[t,i])=>{(!i||(c.pg||[]).includes(i))?r.push([t]):r[r.length-1].push(t);return r},[]);
@@ -260,7 +269,7 @@ const mix=(i,a,b)=>{const[o,n]=(b.at||0)>=(a.at||0)?[a,b]:[b,a],z={...o,...n};
 const mine=i=>!!W[i]||i==='day'||i==='cfg'||C.some(c=>c.id===i)||SETS.some(s=>s.id===i);
 let PT=0;
 const pull=async(d,last)=>{PT=Date.now();const q=await d.collection('progress').get(),at={};
-  q.docs.forEach(x=>{const v=x.data(),i=x.id,m=rec[i];if(!v||typeof v!=='object')return;at[i]=v.at||0;if(!mine(i))return;if(!m){rec[i]={...v};return}
+  q.docs.forEach(x=>{const v=x.data(),i=x.id,m=rec[i];if(!sane(v))return;at[i]=v.at||0;if(!mine(i))return;if(!m){rec[i]={...v};return}
     const z=mix(i,m,v);if(same(z,v))rec[i]={...v};else if(!same(z,m))rec[i]={...z,at:Math.max(Date.now(),(v.at||0)+1,(m.at||0)+1)};else if((m.at||0)<=(v.at||0))rec[i]={...m,at:(v.at||0)+1}});
   keep();const raw=!!q.metadata?.fromCache;if(raw&&!last)return;db=d;if(!raw)for(const i in rec)if(mine(i)&&(rec[i].at||0)>(at[i]||0))send(i);
   if(['home','shelf','deck'].includes(S.v))draw()};
@@ -268,4 +277,4 @@ document.addEventListener('visibilitychange',()=>{if(document.hidden)return;if(S
 draw();
 if(window.claude?.use){claude.use('tts').then(t=>tts=t).catch(()=>{});
   claude.use('db').then(async d=>{if(!d)return;for(let k=0;!db;k++){try{await pull(d,k>2)}catch{}if(!db)await new Promise(r=>setTimeout(r,Math.min(60,3*2**k)*1000))}}).catch(()=>{})}
-}</script></body></html>
+}</script><script>if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{})</script></body></html>

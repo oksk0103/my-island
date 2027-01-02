@@ -1,0 +1,1 @@
+{"name": "루아 낱말 탐정", "short_name": "루아 낱말", "id": "./", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#17181C", "theme_color": "#17181C", "lang": "ko", "icons": [{"src": "icon180.png", "sizes": "180x180", "type": "image/png"}, {"src": "icon512.png", "sizes": "512x512", "type": "image/png"}]}
