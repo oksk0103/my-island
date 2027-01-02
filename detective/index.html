@@ -92,15 +92,16 @@ const pack=c=>({...c,stability:r3(c.stability),difficulty:r3(c.difficulty),due:+
 const st=id=>{const r=rec[id];return r?.f?r.f.state:r?.due?2:0}; // 0 새 카드 1 배우는 중 2 외운 카드 3 다시 배우는 중
 const dueDay=id=>rec[id].f?day(0,rec[id].f.due):rec[id].due;
 const ALL=Object.keys(W);
-/* 하루 양: 모르던 새 카드 8장, 복습 40장까지. 복습이 밀리면 새 카드를 줄인다 */
-const NEW=8,REV=40,SEE=30;
+/* 하루 양: 모르던 새 카드 8장, 복습 40장까지. 복습이나 못 외운 카드가 밀리면 새 카드를 줄인다 */
+const NEW=8,REV=40,SEE=30,MAX=120;
 const today=()=>{const t=rec.day;return t&&t.d===day()?t:{d:day(),nw:0,rv:0,ok:0,sn:0,mo:0}};
-const learn=()=>ALL.filter(i=>st(i)===1||st(i)===3).sort((a,b)=>rec[a].f.due-rec[b].f.due);
+const full=()=>{const t=today();return (t.al||0)>=MAX+(t.mo||0)*5}; // 아무리 틀려도 하루는 여기까지
+const learn=()=>full()?[]:ALL.filter(i=>(st(i)===1||st(i)===3)&&dueDay(i)<=day()).sort((a,b)=>rec[a].f.due-rec[b].f.due);
 const revAll=()=>ALL.filter(i=>st(i)===2&&dueDay(i)<=day()).sort((a,b)=>dueDay(a)<dueDay(b)?-1:dueDay(a)>dueDay(b)?1:a<b?-1:1);
-const rev=()=>revAll().slice(0,Math.max(0,REV-today().rv));
+const rev=()=>full()?[]:revAll().slice(0,Math.max(0,REV-today().rv));
 const startAt=()=>{const g=rec.cfg?.g;const i=SETS.findIndex(s=>s.g===g);return i<0?0:i};
 const fresh=()=>{const i=startAt(),l=[...SETS.slice(i),...SETS.slice(0,i)].flatMap(s=>s.w).filter(i=>!st(i));return l};
-const quota=()=>{const t=today(),b=revAll().length+t.rv,cap=b>45?0:b>25?4:NEW;return t.sn>=SEE+(t.mo||0)*5?0:Math.max(0,cap+(t.mo||0)-t.nw)};
+const quota=()=>{const t=today(),b=revAll().length+t.rv+2*ALL.filter(i=>(st(i)===1||st(i)===3)&&(rec[i].fd!==t.d||rec[i].fc>=3)).length,cap=b>45?0:b>25?4:NEW;return full()||t.sn>=SEE+(t.mo||0)*5?0:Math.max(0,cap+(t.mo||0)-t.nw)};
 const counts=()=>{const n=Math.min(quota(),fresh().length);return [n,learn().length,rev().length]};
 /* 다음 카드: 시간이 된 배우는 카드 → 복습 세 장에 새 카드 한 장 → 남은 배우는 카드는 조금 일찍 */
 const pick=()=>{const l=learn(),now=Date.now(),ready=l.filter(i=>rec[i].f.due<=now&&i!==S.last),r=rev().filter(i=>i!==S.last),n=quota()?fresh():[];
@@ -125,6 +126,9 @@ const quiz=id=>{const w=W[id],q=sent(id);let o;
   else{const a=w.set.w.filter(i=>i!==id&&!NO.some(p=>p.includes(w.w)&&p.includes(W[i].w))),same=shuffle(a.filter(i=>W[i].p===w.p)).sort((x,y)=>weak(y)-weak(x));
     o=[id,...same,...shuffle(a.filter(i=>W[i].p!==w.p))].slice(0,4).map(i=>W[i].w)}
   return {t:q.t,f:q.f,o:shuffle(o),pick:null}};
+const quizK=id=>{const w=W[id],pool=(w.set?w.set.w:ALL.filter(i=>!W[i].set)).filter(i=>i!==id&&W[i].k!==w.k&&W[i].w!==w.y&&!NO.some(p=>p.includes(w.w)&&p.includes(W[i].w))),
+  l=[...shuffle(pool.filter(i=>W[i].p===w.p)),...shuffle(pool.filter(i=>W[i].p!==w.p))],o=[w.k];for(const i of l){if(o.length>3)break;if(!o.includes(W[i].k))o.push(W[i].k)}
+  return {k:1,f:w.k,o:shuffle(o),pick:null}};
 const kor=o=>{const w=Object.values(W).find(w=>w.w===o||w.a===o);return w?w.k:window.KO?.[o]||''};
 
 /* 소리 */
@@ -136,33 +140,42 @@ const hush=()=>{try{tts?tts.stop():speechSynthesis.cancel()}catch{}};
 /* 상태. v: home card done shelf deck word read solve end */
 let S={v:'home',turn:0},UN=[],T=0,tick=0;
 const nextCard=()=>{const id=pick();if(!id){S.v='done';S.id=null;return}S={...S,v:'card',id,side:0,Q:null,sp:null,turn:S.turn+1};T=Date.now();speak(W[id].w)};
-const iv=(c,g)=>{const n=F.next(c,new Date(),g).card,d=Math.round((n.due-Date.now())/DAY);return n.state!==2?'오늘 다시':d<2?'내일 다시':d<30?d+'일 뒤에 다시':Math.round(d/30)+'달 뒤에 다시'};
+const iv=(c,g)=>{const now=S.nt=new Date(),n=F.next(c,now,g).card,d=Math.round((n.due-now)/DAY);return n.state!==2?'오늘 다시':d<2?'내일 다시':d<30?d+'일 뒤에 다시':Math.round(d/30)+'달 뒤에 다시'};
 /* 채점. 한 장을 되돌릴 수 있게 앞 상태를 남긴다 */
-const grade=(id,g,ok)=>{const was=st(id),c0=card(id)||FSRS.createEmptyCard(new Date()),c=F.next(c0,new Date(),g).card,t=today();
+const grade=(id,g,ok,now=new Date(),miss=0,ck=0)=>{const was=st(id),c0=card(id)||FSRS.createEmptyCard(now),c=F.next(c0,now,g).card,t=today();
   // 처음부터 알던 단어는 한 달쯤 뒤에 한 번 더 확인한다 (날마다 복습에 쌓이지 않게)
   if(was===0&&g===R_.Easy){const d=25+(Math.random()*11|0);c.stability=30;c.scheduled_days=d;c.due=new Date(Date.now()+d*DAY)}
   UN.push({id,r:rec[id]?{...rec[id]}:null,t:{...t},last:S.last,turn:S.turn});if(UN.length>20)UN.shift();
-  const r={...(rec[id]||{}),f:pack(c),due:day(0,+c.due),x:g===R_.Again?1:0,b:c.lapses};delete r.n;save(id,r);
+  // 하루에 세 번 틀린 카드는 내일 다시. 찍어서 넘어갈 때까지 붙들고 있지 않는다
+  const fc=(rec[id]?.fd===t.d?rec[id].fc||0:0)+(g===R_.Again&&was?1:0);if(fc>=3&&c.state!==2)c.due=new Date(mid(day(1)));
+  const r={...(rec[id]||{}),fd:t.d,fc,f:pack(c),due:day(0,+c.due),x:g===R_.Again?1:0,b:c.lapses};delete r.n;save(id,r);
   const known=was===0&&g===R_.Easy;
-  save('day',{...t,nw:t.nw+(was===0&&!known?1:0),sn:t.sn+(was===0?1:0),rv:t.rv+(was===2?1:0),ok:t.ok+(ok?1:0),al:(t.al||0)+1});
+  save('day',{...t,nw:t.nw+(was===0&&!known?1:0),sn:t.sn+(was===0?1:0),rv:t.rv+(was===2?1:0),ok:t.ok+(ok?1:0),al:(t.al||0)+1,cf:(t.cf||0)+miss,ck:(t.ck||0)+ck});
+  const b=C.find(c=>c.set&&c.set===W[id].set?.id);if(b&&!rec[b.id]?.op&&got(b)===wordsOf(b).length)save(b.id,{...(rec[b.id]||{}),op:1}); // 한 번 열린 책은 다시 잠기지 않는다
+
   S.last=id};
-// 뒤집기 전에 정말 아는지 먼저 묻는 때: 너무 빨리 누른 카드, 복습 카드 넷 중 하나 (답을 본 뒤에 물으면 소용이 없다)
-const doubt=()=>{const s=st(S.id);return Date.now()-T<900||(s===2&&Math.random()<.25)};
+/* 뒤집기 전에 정말 아는지 먼저 묻는 때 (답을 본 뒤에 물으면 소용이 없다)
+   - 외운 카드가 되기 바로 전에는 언제나  - 너무 빨리 누른 카드  - 복습 카드 넷 중 하나, 오늘 찍어서 틀릴수록 더 자주 */
+// 오늘 확인 문제를 찍어서 틀린 비율. '모르겠어'는 세지 않는다
+const bluff=()=>{const t=today();return (t.cf||0)<2?0:t.cf/Math.max(t.ck,4)};
+const last1=id=>{const s=st(id);return s===3||(s===1&&card(id).learning_steps>=1)};
+const doubt=()=>{const s=st(S.id);return last1(S.id)||Date.now()-T<900||(s===2&&Math.random()<.25+.75*bluff())};
+const two=id=>bluff()>.2&&(st(id)===0||last1(id)); // 찍는 것 같으면 뜻도 묻는다
 const typed=c=>{if(S.sp.bad)return;const p=S.sp;if(c==='<')p.t=p.t.slice(0,-1);else if(p.t.length<18)p.t+=c};
 
 const act={
   home(){S.v='home'},start(){nextCard()},shelf(){S.v='shelf'},deck(){S.v='deck'},
-  flip(){if(S.side||S.Q||S.sp)return;
+  flip(){if(S.side||S.Q||S.sp||Date.now()-T<250)return;
     if(st(S.id)&&doubt()){if(st(S.id)===2&&tries(S.id)>=4&&W[S.id].set&&Math.random()<.4)S.sp={t:'',bad:0};else S.Q=quiz(S.id);T=Date.now();return}
     S.side=1;T=Date.now()},
-  known(){if(st(S.id))return;S.Q=quiz(S.id);T=Date.now()},
-  again(){grade(S.id,R_.Again,0);nextCard()},
-  good(){if(Date.now()-T<300)return;grade(S.id,R_.Good,1);nextCard()},
-  ans(e){if(S.Q.pick)return;const o=S.Q.o[+e.i];S.Q.pick=o;if(o===S.Q.f){speak(o);const n=++tick;setTimeout(()=>{if(n===tick&&S.Q?.pick===S.Q?.f&&S.v==='card')run('pass')},800)}},
-  dunno(){S.Q.pick='?'},
-  pass(){tick++;grade(S.id,st(S.id)===0?R_.Easy:R_.Good,1);nextCard()},
-  fail(){grade(S.id,R_.Again,0);nextCard()},
-  key(e){typed(e.i)},wrote(){const p=S.sp,w=W[S.id].w;if(!p.t)return;if(p.t===w)return act.pass();p.bad=1;speak(w)},
+  known(){if(st(S.id)||S.Q||Date.now()-T<250)return;S.Q=quiz(S.id);T=Date.now()},
+  again(){if(Date.now()-T<400)return;grade(S.id,R_.Again,0);nextCard()},
+  good(){if(Date.now()-T<400)return;grade(S.id,R_.Good,1,S.nt);nextCard()},
+  ans(e){if(S.Q.pick)return;const o=S.Q.o[+e.i];S.Q.pick=o;T=Date.now();if(o===S.Q.f){if(!S.Q.k)speak(o);const n=++tick;setTimeout(()=>{if(n===tick&&S.Q?.pick===S.Q?.f&&S.v==='card')run('pass')},800)}},
+  dunno(){S.Q.pick='?';T=Date.now()},
+  pass(){tick++;if(S.Q&&!S.Q.k&&two(S.id)){S.Q=quizK(S.id);T=Date.now();return}grade(S.id,st(S.id)===0?R_.Easy:R_.Good,1,undefined,0,1);nextCard()},
+  fail(){if(Date.now()-T<400)return;grade(S.id,R_.Again,0,undefined,S.sp||S.Q?.pick!=='?'?1:0,1);nextCard()},
+  key(e){typed(e.i)},wrote(){const p=S.sp,w=W[S.id].w;if(!p.t)return;if(p.t===w)return act.pass();p.bad=1;T=Date.now();speak(w)},
   undo(){const u=UN.pop();if(!u)return;if(u.r)save(u.id,u.r);else save(u.id,{x:0});save('day',u.t);S={...S,v:'card',id:u.id,side:0,Q:null,sp:null,last:u.last,turn:u.turn};T=Date.now()},
   more(){const t=today();save('day',{...t,mo:(t.mo||0)+NEW,sn:0});nextCard()},
   say(e){speak(e.t)},
@@ -170,7 +183,7 @@ const act={
   word(e){S={...S,v:'word',wd:e.i,bk:S.v}},back(){S.v=S.bk||'home'},
   book(e){hush();S={...S,v:'read',c:+e.i,no:[]}},
   solve(){hush();S.v='solve';S.no=[]},
-  who(e){const i=+e.i,c=C[S.c];if(c.o[i].ok){if(!rec[c.id]?.done)save(c.id,{done:1});S.v='end'}else S.no=[...S.no,i]},
+  who(e){const i=+e.i,c=C[S.c];if(c.o[i].ok){if(!rec[c.id]?.done)save(c.id,{...(rec[c.id]||{}),done:1});S.v='end'}else S.no=[...S.no,i]},
   readall(){const c=C[S.c],l=c.s.map(plain);if(rec[c.id]?.done)l.push(c.e);if(tts)tts.speak(l.map(text=>({text,language:'en',rate:.95}))).catch(()=>{});else speak(l.join(' '))},
   close(){hush();S.v='home'}
 };
@@ -183,7 +196,7 @@ addEventListener('keydown',e=>{if(e.metaKey||e.ctrlKey||e.altKey||S.v!=='card')r
   if(k===' '||k==='Enter'){e.preventDefault();run(!S.side?'flip':st(S.id)?'good':'again')}else if(S.side&&k==='1')run('again');else if(S.side&&k==='2')run('good')});
 
 /* 책 */
-const wordsOf=c=>c.set?SETS.find(s=>s.id===c.set).w:[],got=c=>wordsOf(c).filter(i=>st(i)===2).length,open=c=>!c.set||got(c)===wordsOf(c).length||rec[c.id]?.done;
+const wordsOf=c=>c.set?SETS.find(s=>s.id===c.set).w:[],got=c=>wordsOf(c).filter(i=>st(i)===2).length,open=c=>!c.set||got(c)===wordsOf(c).length||rec[c.id]?.op||rec[c.id]?.done;
 const nextBook=()=>{const l=C.filter(c=>c.set&&!rec[c.id]?.done);return l.find(open)||l.find(c=>got(c))||l[0]};
 const acol=c=>`--c:${ART[c.id].c};--i:${ART[c.id].i}`,art=c=>`<svg class="art" viewBox="-340 -400 680 800" preserveAspectRatio="xMidYMax meet" aria-hidden="true">${ART[c.id].art}</svg>`;
 const KEYS=['qwertyuiop','asdfghjkl','zxcvbnm'];
@@ -192,16 +205,16 @@ const back=(id,x='')=>{const w=W[id];return `<div class="hd"><span class="w" sty
 const dk=id=>W[id].set?.i==='#FFFFFF'?' dk':'';
 
 function draw(){let h='';const fa=document.activeElement?.dataset;
-  if(S.v==='home'){const [n,l,r]=counts(),t=n+l+r,b=nextBook(),did=today().al||0;
-    h=`<div class="hm"><section class="td"><h2>${t?`오늘 카드 ${t}장`:'오늘 카드를 다 봤어'}</h2><p>${t?'뜻을 먼저 떠올린 다음에 뒤집어 봐.':did?`${did}번 넘겼어. 내일 또 만나자.`:'내일 또 만나자.'}</p><div class="cn"><div><b>${n}</b>새 카드</div><div><b>${l}</b>다시 볼 카드</div><div><b>${r}</b>복습 카드</div></div>${t?`<button class="b" data-a="start">${did?'이어서':'시작'}</button>`:fresh().length?'<button class="b o" data-a="more">새 카드 더 보기</button>':''}</section>`;
+  if(S.v==='home'){const [n,l,r]=counts(),t=n+l+r,b=nextBook();if(b&&open(b)&&!rec[b.id]?.op)save(b.id,{...(rec[b.id]||{}),op:1});const did=today().al||0;
+    h=`<div class="hm"><section class="td"><h2>${n?`오늘 배울 단어 ${n}개`:t?`오늘 카드 ${t}장`:'오늘 카드를 다 봤어'}</h2><p>${n?'아는 단어도 섞여 나와. 그건 세지 않아.':t?'뜻을 먼저 떠올린 다음에 뒤집어 봐.':did?`${did}번 넘겼어. 내일 또 만나자.`:'내일 또 만나자.'}</p><div class="cn"><div><b>${n}</b>배울 단어</div><div><b>${l}</b>다시 볼 카드</div><div><b>${r}</b>복습 카드</div></div>${t?`<button class="b" data-a="start">${did?'이어서':'시작'}</button>`:fresh().length?'<button class="b o" data-a="more">새 카드 더 보기</button>':''}</section>`;
     if(b){const ws=wordsOf(b),g=got(b),o=open(b);h+=`<section class="nb" style="${acol(b)}">${art(b)}<span>${o?'책이 열렸어':'카드를 다 외우면 열리는 책'}</span><h1>${b.t}</h1><div class="dots" aria-hidden="true">${ws.map((_,i)=>`<i class="${i<g?'y':''}"></i>`).join('')}</div><p>${ws.length}장 중 ${g}장을 외웠어</p>${o?`<button class="btn" data-a="book" data-i="${C.indexOf(b)}">책 읽기</button>`:''}</section>`}
     else h+='<section class="nb"></section>';
     h+=`</div><nav class="nv"><button data-a="shelf">책장</button><button data-a="deck">모든 카드</button></nav>`}
   if(S.v==='card'){const id=S.id,w=W[id],s=st(id),[n,l,r]=counts(),on=s===0?0:s===2?2:1;
-    h=`<header class="top">${[['새 카드',n],['다시',l],['복습',r]].map(([t,v],i)=>`<span class="n ${i===on?'on':''}"><b>${v}</b>${t}</span>`).join('')}<span class="r">${UN.length?'<button class="btn" data-a="undo">되돌리기</button>':''}<button class="btn" data-a="home">그만하기</button></span></header><div class="st">`;
+    h=`<header class="top">${[['배울 단어',n],['다시',l],['복습',r]].map(([t,v],i)=>`<span class="n ${i===on?'on':''}"><b>${v}</b>${t}</span>`).join('')}<span class="r">${UN.length?'<button class="btn" data-a="undo">되돌리기</button>':''}<button class="btn" data-a="home">그만하기</button></span></header><div class="st">`;
     if(S.sp){const p=S.sp;h+=`<div class="cd q"><h2>철자를 써 볼까?</h2><p class="ko" style="margin-top:.3em">${w.k}</p><p class="syn">첫 글자 ${w.w[0]}, 모두 ${w.w.length}글자</p><div class="ln ${p.bad?'bad':''}">${esc(p.t)||'&nbsp;'}</div>${p.bad?`<p class="ko">정답은 ${w.w}</p>`:`<div class="keys">${KEYS.map((k,i)=>`<div>${[...k].map(c=>`<button data-a="key" data-i="${c}">${c}</button>`).join('')}${i===2?'<button class="del" data-a="key" data-i="&lt;">지우기</button>':''}</div>`).join('')}</div>`}</div><div class="bar">${p.bad?'<button class="b" data-a="fail">다음<small>오늘 다시</small></button>':'<button class="b" data-a="wrote">다 썼어</button>'}</div>`}
-    else if(S.Q){const q=S.Q,t=q.pick?q.t:hide(q.t,q.o),i=t.indexOf('{}'),bad=q.pick&&q.pick!==q.f;
-      h+=`<div class="cd q"><h2>${bad?(q.pick==='?'?'정답은 이거야.':'아쉽다. 정답은 이거야.'):q.pick?'맞았어!':'정말 아는지 볼까?'}</h2><p class="t">${esc(t.slice(0,i))}${q.pick?`<b>${esc(cap1(q.t,q.f))}</b>`:'<span class="gap" role="img" aria-label="빈칸"></span>'}${esc(t.slice(i+2))}</p><div class="op">${q.o.map((o,i)=>`<button data-a="ans" data-i="${i}" class="${o.length>11?'lg ':''}${!q.pick?'':o===q.f?'yes':o===q.pick?'no':'dim'}" ${q.pick?'disabled':''}>${esc(o)}${bad&&(o===q.f||o===q.pick)?`<small>${esc(kor(o))}</small>`:''}</button>`).join('')}</div></div><div class="bar">${bad?'<button class="b" data-a="fail">다음<small>오늘 다시</small></button>':q.pick?'<button class="b" data-a="pass">다음</button>':'<button class="b o" data-a="dunno">모르겠어</button>'}</div>`}
+    else if(S.Q){const q=S.Q,t=q.k?'':q.pick?q.t:hide(q.t,q.o),i=t.indexOf('{}'),bad=q.pick&&q.pick!==q.f;
+      h+=`<div class="cd q"><h2>${!q.pick&&q.k?'뜻도 골라 볼까?':bad?(q.pick==='?'?'정답은 이거야.':'아쉽다. 정답은 이거야.'):q.pick?'맞았어!':'정말 아는지 볼까?'}</h2>${q.k?`<p class="t"><b>${w.w}</b></p>`:`<p class="t">${esc(t.slice(0,i))}${q.pick?`<b>${esc(cap1(q.t,q.f))}</b>`:'<span class="gap" role="img" aria-label="빈칸"></span>'}${esc(t.slice(i+2))}</p>`}<div class="op">${q.o.map((o,i)=>`<button data-a="ans" data-i="${i}" class="${o.length>11?'lg ':''}${!q.pick?'':o===q.f?'yes':o===q.pick?'no':'dim'}" ${q.pick?'disabled':''}>${esc(o)}${bad&&!q.k&&(o===q.f||o===q.pick)?`<small>${esc(kor(o))}</small>`:''}</button>`).join('')}</div></div><div class="bar">${bad?'<button class="b" data-a="fail">다음<small>오늘 다시</small></button>':q.pick?'<button class="b" data-a="pass">다음</button>':'<button class="b o" data-a="dunno">모르겠어</button>'}</div>`}
     else if(!S.side)h+=`<button class="cd mid${dk(id)}" style="${col(id)}" data-a="flip" aria-label="${w.w}, 카드 뒤집기"><span class="w" style="font-size:calc(var(--w)*${Math.min(1,7.5/w.w.length).toFixed(3)})">${w.w}</span></button><div class="bar"><button class="b o" style="flex:0 0 ${root.classList.contains('ls')?'auto':'20%'}" data-a="say" data-t="${w.w}">${ic('say')}<small>소리</small></button>${s===0?'<button class="b o" data-a="flip">몰라<small>뜻 보기</small></button><button class="b" data-a="known">알아<small>한 문제 풀기</small></button>':'<button class="b" data-a="flip">뒤집기</button>'}</div>`;
     else{const c=card(id)||FSRS.createEmptyCard(new Date());h+=`<div class="cd flip${dk(id)}" style="${col(id)}">${back(id)}</div><div class="bar">${s===0?'<button class="b" data-a="again">다음<small>오늘 다시 나와</small></button>':`<button class="b o" data-a="again">몰랐어<small>오늘 다시</small></button><button class="b" data-a="good">알았어<small>${iv(c,R_.Good)}</small></button>`}</div>`}
     h+='</div>'}
@@ -209,7 +222,7 @@ function draw(){let h='';const fa=document.activeElement?.dataset;
     h=`<header class="hd0"><h2>오늘 카드 끝</h2></header><div class="pg"><div class="fin"><div><b>${t.al||0}</b>넘긴 횟수</div><div><b>${t.al?Math.round(t.ok/t.al*100):0}%</b>알았던 비율</div><div><b>${tm}</b>내일 복습</div></div>${b&&open(b)?`<p class="ko">${b.t} 책이 열렸어!</p>`:''}</div><div class="bar">${b&&open(b)?`<button class="b" data-a="book" data-i="${C.indexOf(b)}">책 읽기</button><button class="b o" data-a="home">처음으로</button>`:'<button class="b" data-a="home">처음으로</button>'}</div>`}
   if(S.v==='shelf')h=`<header class="hd0"><button class="btn" data-a="home">처음으로</button><h2>책장</h2></header><div class="sh">${C.map((c,i)=>[c,i]).sort(([a],[b])=>!!open(b)-!!open(a)).map(([c,i])=>open(c)?`<button class="row" style="${acol(c)}" data-a="book" data-i="${i}"><svg viewBox="0 0 120 130" aria-hidden="true">${ART[c.id].s}</svg><h1>${c.t}</h1><small>${rec[c.id]?.done?'다 읽었어':'읽기'}</small></button>`:`<div class="row lk"><h1>${c.t}</h1><small>${wordsOf(c).length}장 중 ${got(c)}장</small></div>`).join('')}</div>`;
   if(S.v==='deck'){const g=SETS[startAt()].g,hard=ALL.filter(i=>st(i)&&(rec[i].b||0)>=2).sort((a,b)=>rec[b].b-rec[a].b).slice(0,60);
-    h=`<header class="hd0"><button class="btn" data-a="home">처음으로</button><h2>모든 카드</h2></header><div class="sh"><table class="tb"><tr><th>학년</th><th>새 카드</th><th>배우는 중</th><th>외운 카드</th><th></th></tr>${GR.map((x,i)=>{const l=SETS.filter(s=>s.g===x).flatMap(s=>s.w),a=[0,0,0];l.forEach(j=>{const s=st(j);a[s===0?0:s===2?2:1]++});return `<tr><td>${x}</td>${a.map(v=>`<td><b>${v}</b></td>`).join('')}<td><button class="btn ${x===g?'on':''}" data-a="grade" data-i="${i}" aria-pressed="${x===g}">${x===g?'여기부터':'고르기'}</button></td></tr>`}).join('')}</table><div class="sec"><h2>자주 틀린 카드</h2><p>${hard.length?'두 번 넘게 잊은 카드야. 누르면 크게 보여.':'아직 없어.'}</p></div><div class="hl">${hard.map(i=>`<button data-a="word" data-i="${i}"><b>${W[i].w}</b><span>${W[i].k}</span><small>${rec[i].b}번</small></button>`).join('')}</div></div>`}
+    h=`<header class="hd0"><button class="btn" data-a="home">처음으로</button><h2>모든 카드</h2></header><div class="sh"><table class="tb"><tr><th>학년</th><th>새 카드</th><th>배우는 중</th><th>외운 카드</th><th></th></tr>${GR.map((x,i)=>{const l=SETS.filter(s=>s.g===x).flatMap(s=>s.w),a=[0,0,0];l.forEach(j=>{const s=st(j);a[s===0?0:s===2?2:1]++});return `<tr><td>${x}</td>${a.map(v=>`<td><b>${v}</b></td>`).join('')}<td><button class="btn ${x===g?'on':''}" data-a="grade" data-i="${i}" aria-pressed="${x===g}">${x===g?'여기부터':'고르기'}</button></td></tr>`}).join('')}</table><div class="sec"><h2>자주 틀린 카드</h2><p>${hard.length?'두 번 이상 잊은 카드야. 누르면 크게 보여.':'아직 없어.'}</p></div><div class="hl">${hard.map(i=>`<button data-a="word" data-i="${i}"><b>${W[i].w}</b><span>${W[i].k}</span><small>${rec[i].b}번</small></button>`).join('')}</div></div>`}
   if(S.v==='word')h=`<header class="hd0"><button class="btn" data-a="back">돌아가기</button></header><div class="st" style="padding-top:var(--p)"><div class="cd${dk(S.wd)}" style="${col(S.wd)};margin-bottom:var(--p)">${back(S.wd)}</div></div>`;
   if(['read','solve','end'].includes(S.v)){const c=C[S.c],done=rec[c.id]?.done,hd=`<header class="hd0 c" style="${acol(c)}"><button class="btn" data-a="close">처음으로</button><h1>${c.t}</h1></header>`;
     if(S.v==='read'){const g=c.s.map((t,i)=>[t,i]).reduce((r,[t,i])=>{(!i||(c.pg||[]).includes(i))?r.push([t]):r[r.length-1].push(t);return r},[]);
@@ -227,10 +240,10 @@ addEventListener('resize',()=>{fit();draw()});fit();
 /* 기기 사이 기록 합치기: 카드는 더 많이 본 쪽, 오늘 수는 큰 쪽, 책은 읽은 쪽 */
 const same=(a,b)=>{const f=o=>JSON.stringify(Object.keys(o).filter(k=>k!=='at').sort().map(k=>[k,o[k]]));return f(a)===f(b)};
 const mix=(i,a,b)=>{const[o,n]=(b.at||0)>=(a.at||0)?[a,b]:[b,a],z={...o,...n};
-  if(i==='day'){if(a.d!==b.d)return a.d>b.d?{...a}:{...b};for(const k of['nw','rv','ok','sn','mo','al'])z[k]=Math.max(a[k]||0,b[k]||0)}
+  if(i==='day'){if(a.d!==b.d)return a.d>b.d?{...a}:{...b};for(const k of['nw','rv','ok','sn','mo','al','cf','ck'])z[k]=Math.max(a[k]||0,b[k]||0)}
   else if(W[i]){const p=x=>[x.f?.reps||0,x.f?.last_review||0],A=p(a),B=p(b);if(a.f||b.f){const w=B[0]>A[0]||(B[0]===A[0]&&B[1]>A[1])?b:a; // 더 많이 본 쪽. 기록이 늦게 온 새 기기가 오래 외운 카드를 처음으로 되돌리지 않게
     z.f=w.f;z.due=w.due;z.b=w.b||0;z.x=w.x||0}}
-  else if(o.done||n.done)z.done=1;
+  else for(const k of['done','op'])if(o[k]||n[k])z[k]=1;
   return z};
 const mine=i=>!!W[i]||i==='day'||i==='cfg'||C.some(c=>c.id===i)||SETS.some(s=>s.id===i);
 let PT=0;
